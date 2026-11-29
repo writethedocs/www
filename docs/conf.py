@@ -99,6 +99,7 @@ extensions = [
     'notfound.extension',
     'sphinxemoji.sphinxemoji',
     'myst_parser',
+    'sphinx.ext.autosectionlabel',
     'sphinxext.opengraph',
     'sphinx_sitemap',
     # Local build-speed fixes; must come after ablog, which it patches.
@@ -109,8 +110,14 @@ extensions = [
     '_ext.markdown',
 ]
 
+autosectionlabel_prefix_document = True
+
 myst_heading_anchors = 4
-myst_enable_extensions = ['attrs_block', 'deflist']
+# linkify turns a bare email address or URL in Markdown into a link, as
+# reStructuredText already does. Fuzzy links are off so that plain domain
+# names in text, like writethedocs.org, stay text.
+myst_enable_extensions = ['attrs_block', 'deflist', 'linkify']
+myst_linkify_fuzzy_links = False
 # Treat markdown links as plain URLs. Without this, myst tries to resolve
 # relative links like `../foo/#anchor` as cross-references and mangles them.
 myst_all_links_external = True
@@ -213,7 +220,7 @@ texinfo_documents = [
      'Miscellaneous'),
 ]
 
-suppress_warnings = ['image.nonlocal_uri', 'myst.header']
+suppress_warnings = ['image.nonlocal_uri', 'myst.header', 'autosectionlabel.*']
 
 # Our additions
 
