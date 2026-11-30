@@ -72,8 +72,8 @@ def expand_conference_days(data, page, year):
 
     Pages then refer to days by what they are instead of by position:
     ``date.hike``, ``date.community_day``, ``date.talk_days[0]``. Also sets
-    ``date.total_talk_days``, ``date.ends`` and ``date.conference``, the
-    combined talk days card on the index page.
+    ``date.total_talk_days``, ``date.ends``, ``date.conference`` (the talk
+    days as one card) and ``date.overview``, the index page's cards.
 
     Configs without ``days`` (2026 and earlier) are left untouched; from 2027
     on ``days`` is required.
@@ -119,6 +119,10 @@ def expand_conference_days(data, page, year):
             'summary': CONFERENCE_SUMMARY,
             'icon': TALKS_ICON,
         })
+    # The index page's cards: each day that isn't a talk day, then the talk
+    # days as one card. A conference with only talk days gets a card for each.
+    other_days = [day for day in days if day['kind'] != 'talks']
+    date['overview'] = other_days + [date['conference']] if other_days else talk_days
 
 
 def load_conference_page_context(app, page):
