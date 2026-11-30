@@ -633,6 +633,16 @@ body .page-content {
         margin-right: 8px;
     }
 
+    // The testimonials stand alone, with no photo beside them, so the
+    // column sits in the middle and gets a little more room.
+    &.testimonials .uk-container {
+        justify-content: center;
+
+        .about-content {
+            max-width: 720px;
+        }
+    }
+
 }
 
 .schedule-overview {
