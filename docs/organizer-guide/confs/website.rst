@@ -128,6 +128,89 @@ To choose the buttons by hand instead, add a ``buttons`` block to the config
 (see below). Conferences up to 2026 do this.
 
 
+After the conference
+~~~~~~~~~~~~~~~~~~~~
+
+The site switches to post-conference mode by itself the day after
+``date.ends``. The steps below put the recap, the photos and the videos in
+front of attendees, and record the videos in the repository so later tooling
+can find them. Do them in this order; the video steps need the recordings
+from the AV team, which usually arrive a week or two after the event.
+
+1. **Publish the recap.** Write the thanks post in ``conf/<shortcode>/<year>/news/``
+   (see :doc:`communication` for what goes in it) and link it from
+   ``buttons`` if the conference still picks its buttons by hand. Send it as
+   the thank-you email to attendees, and the volunteer thank-you email from
+   :doc:`volunteer-coordination`.
+2. **Add the photos.** Put the Flickr album URL in ``photos.album``. The
+   "Browse the photos" button appears on the next build.
+3. **Match the videos to the sessions.** Once the talk recordings are uploaded
+   to the Write the Docs YouTube channel (private or unlisted is fine), run
+   the matcher from the repository root. It fuzzy-matches each upload to a
+   talk by title and writes the ``youtubeId`` into the sessions file::
+
+       uv run python docs/_scripts/sync-youtube-metadata.py match --dry-run \
+           --sessions docs/_data/<shortcode>-<year>-sessions.yaml
+       uv run python docs/_scripts/sync-youtube-metadata.py match \
+           --sessions docs/_data/<shortcode>-<year>-sessions.yaml
+
+   Check the dry run first: every talk should match one upload, and the
+   lightning-talk recordings should be the only unmatched uploads. Fix any
+   wrong match by editing the ``youtubeId`` by hand. The script needs a
+   Google OAuth client for the channel; its docstring says where to put the
+   credentials, and the first run opens a browser to authorize it.
+4. **Describe the lightning talks.** Copy
+   ``_data/portland-2026-lightning-talks.yaml`` to
+   ``_data/<shortcode>-<year>-lightning-talks.yaml`` and fill in each day's
+   recording ID, sponsor and the talks in running order, from the lightning
+   talk wrangler's list.
+5. **Push titles and descriptions to YouTube.** The titles become
+   "Talk title - Speaker" and the descriptions carry the abstract, the
+   speaker and a link to the conference site::
+
+       uv run python docs/_scripts/sync-youtube-metadata.py sync --dry-run \
+           --sessions docs/_data/<shortcode>-<year>-sessions.yaml \
+           --conf-url https://www.writethedocs.org/conf/<shortcode>/<year>/
+       uv run python docs/_scripts/sync-youtube-metadata.py sync \
+           --sessions docs/_data/<shortcode>-<year>-sessions.yaml \
+           --conf-url https://www.writethedocs.org/conf/<shortcode>/<year>/
+       uv run python docs/_scripts/sync-youtube-metadata.py lt \
+           --lt-yaml docs/_data/<shortcode>-<year>-lightning-talks.yaml
+
+   Read the dry run before the real run: it prints every title and
+   description as YouTube will show them.
+6. **Build the playlist.** This finds or creates the conference playlist and
+   adds the videos in schedule order, lightning talks on their day::
+
+       uv run python docs/_scripts/sync-youtube-metadata.py playlist --reorder \
+           --sessions docs/_data/<shortcode>-<year>-sessions.yaml \
+           --schedule docs/_data/<shortcode>-<year>-schedule.yaml \
+           --lt-yaml docs/_data/<shortcode>-<year>-lightning-talks.yaml \
+           --title "Write the Docs <City> <year>" \
+           --description "Talks from Write the Docs <City> <year>, ... https://www.writethedocs.org/conf/<shortcode>/<year>/"
+
+7. **Make everything public.** ``publish`` sets the privacy of every tracked
+   video and the playlist in one go::
+
+       uv run python docs/_scripts/sync-youtube-metadata.py publish \
+           --sessions docs/_data/<shortcode>-<year>-sessions.yaml \
+           --lt-yaml docs/_data/<shortcode>-<year>-lightning-talks.yaml \
+           --title "Write the Docs <City> <year>"
+
+8. **Link the videos from the site.** Put the playlist URL in
+   ``videos.playlist`` and switch on ``flagvideos``. Add the playlist ID to
+   ``KNOWN_PLAYLISTS`` in ``docs/_scripts/create-rtd-video-redirects.py`` so
+   the old ``/videos/<region>/<year>/`` URLs redirect to it, then run that
+   script with a Read the Docs API token::
+
+       RTD_TOKEN=<token> uv run python docs/_scripts/create-rtd-video-redirects.py --dry-run
+       RTD_TOKEN=<token> uv run python docs/_scripts/create-rtd-video-redirects.py
+
+9. **Open a pull request** with the sessions file, the lightning-talks file,
+   the config and the redirect script, so the repository matches the channel.
+   Announce the videos in the newsletter and on social media once it is live.
+
+
 General conference config file
 ------------------------------
 
