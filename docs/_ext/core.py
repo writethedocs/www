@@ -69,8 +69,6 @@ def expand_conference_days(data, page, year):
     * ``event``, the title: the kind spelled out (``Community Day``), or
       ``Conference Day 1`` and so on for talk days.
     * ``icon``: the icon named after the kind, or the conference icon.
-    * ``schedule``, the key in the schedule YAML: the kind, or
-      ``talks_day1`` and so on for talk days.
 
     Pages then refer to days by what they are instead of by position:
     ``date.hike``, ``date.community_day``, ``date.talk_days[0]``. Also sets
@@ -100,11 +98,9 @@ def expand_conference_days(data, page, year):
         if kind == 'talks':
             talk_days.append(day)
             day.setdefault('event', 'Conference Day %d' % len(talk_days))
-            day.setdefault('schedule', 'talks_day%d' % len(talk_days))
             day.setdefault('icon', TALKS_ICON)
         else:
             day.setdefault('event', kind.replace('_', ' ').title())
-            day.setdefault('schedule', kind)
             has_own_icon = os.path.exists(ICON_PATH % (kind, color))
             day.setdefault('icon', kind if has_own_icon else TALKS_ICON)
             date[kind] = day
@@ -198,11 +194,18 @@ def load_conference_context_from_yaml(shortcode, year, year_str, page):
     # Do some additional contextual validation that can't be done by a YAML schema validator.
     # This aims to produce clear warnings rather than unexplained empty schedule output.
     if data['date'].get('days'):
-        # Every day listed in the config must have a schedule to render.
-        for day in data['date']['days']:
-            if day['schedule'] not in schedule:
-                raise Exception('ERROR Missing key "%s" for %s, %s while reading schedule from %s' %
-                                (day['schedule'], day.get('dotw'), day.get('date'), schedule_yaml_file))
+        # The schedule lists the same days as the config, in the same order.
+        days = data['date']['days']
+        scheduled = schedule.get('days', [])
+        if [d['kind'] for d in scheduled] != [d['kind'] for d in days]:
+            raise Exception('ERROR: days in %s (%s) do not match date.days in the config (%s)' % (
+                schedule_yaml_file,
+                ', '.join(d['kind'] for d in scheduled),
+                ', '.join(d['kind'] for d in days)))
+        for day, scheduled_day in zip(days, scheduled):
+            day['sessions'] = scheduled_day['sessions']
+        # Keyed by day for show-conf-schedule.py; pages use day.sessions.
+        schedule = {'%s, %s' % (day['dotw'], day['date']): day['sessions'] for day in days}
     else:
         # Writing Day until 2026, Community Day from 2027: the flag and the
         # schedule key use the same name.

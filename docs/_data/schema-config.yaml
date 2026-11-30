@@ -161,9 +161,6 @@ conference-day:
   # Title and icon on the index page; default per kind.
   event: str(required=False)
   icon: str(required=False)
-  # Key in the schedule YAML to render for this day. Defaults to the kind,
-  # or talks_day1, talks_day2, ... for talk days.
-  schedule: str(required=False)
   # Times shown on pages until the full schedule is published.
   hours: str(required=False)
   reception: str(required=False)

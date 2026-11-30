@@ -15,7 +15,7 @@
 {% if flaghasschedule %}
 
 ```{raw} html
-{% with day_schedule=schedule[day.schedule] %}
+{% with day_schedule=day.sessions %}
 {% include "include/schedule2026.md" %}
 {% endwith %}
 ```

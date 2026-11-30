@@ -238,9 +238,8 @@ The items in the general conference config file are:
     * ``days``: the conference days, in order, one per calendar day starting
       on ``first_day``. Each day has a ``kind``: ``talks`` for a day of
       talks, or a name of its own for any other day, such as ``hike`` or
-      ``community_day``. Talk days render ``talks_day1``, ``talks_day2`` and
-      so on from the schedule YAML; the others render the key named after
-      their kind. Optional keys:
+      ``community_day``. The schedule YAML lists the same days in the
+      same order, each with its ``kind`` and its ``sessions``. Optional keys:
 
         * ``summary``: a human readable summary of the event that day.
         * ``event``: the title shown on the index page. Defaults to the kind
@@ -251,7 +250,6 @@ The items in the general conference config file are:
           icon named after the kind, or else the conference icon. The file
           ``_static/conf/images/icons/<icon>-<color>.svg`` must exist for
           the conference ``color``.
-        * ``schedule``: the schedule YAML key to render, if not the default.
         * Times shown before the full schedule is published, as needed:
           ``hours``, ``unconference``, ``social``, ``reception`` and
           ``job_fair``.
@@ -352,12 +350,25 @@ If you're writing a new conference schedule, it may be easier to start from
 a copy of the schedule file of the same conference as last year, as they tend
 to be quite similar.
 
-For conferences with a writing day, you must add a ``writing_day`` key
-(``community_day`` from 2027, when the day is called Community Day). Then,
-a schedule for each main conference day, in the form of ``talks-day1``,
-``talks-day2``,
-and more if needed. There must be one for each ``talks`` day in ``date.days``
-(``date.total_talk_days`` in configs up to 2026).
+From 2027 the file has one ``days`` list: the same days as ``date.days`` in
+the config, in the same order, each with its ``kind`` and its ``sessions``:
+
+.. code-block:: yaml
+
+   days:
+     - kind: community_day
+       sessions:
+         - time: "09:00"
+           title: Doors open
+     - kind: talks
+       sessions:
+         - time: "09:00"
+           title: Welcome
+
+Up to 2026, for conferences with a writing day, you must add a
+``writing_day`` key. Then, a schedule for each main conference day, in the
+form of ``talks_day1``, ``talks_day2``, and more if needed. There must be
+one for each of the ``date.total_talk_days``.
 
 Each item must have either a ``title`` or a ``slug``.
 A title is used for free text schedule items, like "Snack Break". A slug is
