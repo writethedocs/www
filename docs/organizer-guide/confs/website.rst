@@ -228,37 +228,40 @@ The items in the general conference config file are:
       e.g. ``"**May 3-5, 2020, in Portland, Oregon**"``.
     * ``short``: the short human readable dates, e.g. ``May 3-5, 2020``.
     * ``ends``: the last day of the conference as a date, e.g. ``2027-05-04``.
+      Taken from the last of ``days`` when left out.
       The site switches to post-conference mode the day after.
     * ``tickets_live``: a human readable date to indicate the month when tickets go on sale,
       e.g. ``January 2020``.
     * ``month``: the month in which the conference is held, e.g. ``May``.
     * ``days``: the conference days, in order. Each day is a calendar
-      ``date`` (``2027-05-03``) and a ``kind``: ``outing`` (a hike or boat
-      ride), ``community_day`` (``writing_day`` for a conference that still
-      calls it Writing Day) or ``talks``. Talk days render ``talks_day1``,
-      ``talks_day2`` and so on from the schedule YAML; the others render the
-      key named after their kind. Optional keys:
+      ``date`` (``2027-05-03``) and a ``kind``: ``talks`` for a day of
+      talks, or a name of its own for any other day, such as ``hike`` or
+      ``community_day``. Talk days render ``talks_day1``, ``talks_day2`` and
+      so on from the schedule YAML; the others render the key named after
+      their kind. Optional keys:
 
         * ``summary``: a human readable summary of the event that day.
-        * ``event``: the title shown on the index page. Defaults to
-          ``Community Day``, ``Conference Day 1`` and so on; an outing needs
-          one, like ``Hike``.
+        * ``event``: the title shown on the index page. Defaults to the kind
+          spelled out (``Community Day``), or ``Conference Day 1`` and so on
+          for talk days.
         * ``icon``: the icon shown on the index page, e.g. ``hike``,
-          ``writing``, ``conference`` or ``conversation``. Defaults per kind.
-          The file ``_static/conf/images/icons/<icon>-<color>.svg`` must
-          exist for the conference ``color``.
+          ``writing``, ``conference`` or ``conversation``. Defaults to the
+          icon named after the kind, or else the conference icon. The file
+          ``_static/conf/images/icons/<icon>-<color>.svg`` must exist for
+          the conference ``color``.
         * ``schedule``: the schedule YAML key to render, if not the default.
         * Times shown before the full schedule is published, as needed:
           ``hours``, ``unconference``, ``social``, ``reception`` and
           ``job_fair``.
 
-      The site derives the weekday (``dotw``), the display date (``May 3``)
-      and the combined ``conference`` entry for the index page from the
-      list. Pages refer to days by role rather than by position, so the same
-      page works for every conference: ``date.outing``,
-      ``date.community_day`` and ``date.talk_days[0]``, ``date.talk_days[1]`` and so on. For
-      example, ``date.talk_days[0].dotw`` is the weekday of the first talk
-      day. The schedule and virtual schedule pages include
+      The site derives the weekday (``dotw``), the display date (``May 3``),
+      the combined ``conference`` entry for the index page and ``ends`` from
+      the list. Pages refer to days by kind rather than by position, so the
+      same page works for every conference: ``date.hike``,
+      ``date.community_day`` and ``date.talk_days[0]``,
+      ``date.talk_days[1]`` and so on. For example,
+      ``date.talk_days[0].dotw`` is the weekday of the first talk day. The
+      schedule and virtual schedule pages include
       ``include/schedule-days.md`` and ``include/schedule-days-virtual.md``,
       which render every day from this list.
 

@@ -91,7 +91,7 @@ Sponsor branding at the Monday evening party, including branded bar menu and ent
 
 A dinner for attendees that the sponsor hosts at a restaurant of their choice, on an evening around the conference. Write the Docs lists the dinner alongside the official social events and helps spread the word, and the sponsor invites attendees. Dinners run outside the conference program, so they don't overlap with talks.
 
-- **Time:** Any evening from {{ date.outing.dotw }} to {{ date.talk_days[1].dotw }}. On {{ date.talk_days[0].dotw }}, the evening social runs {{ date.talk_days[0].social }}, so plan the dinner before or after it
+- **Time:** Any evening from {{ date.hike.dotw }} to {{ date.talk_days[1].dotw }}. On {{ date.talk_days[0].dotw }}, the evening social runs {{ date.talk_days[0].social }}, so plan the dinner before or after it
 - **Location:** A restaurant or venue near the conference, booked by the sponsor
 - **Available to:** Keystone and Patron sponsors (packages with a booth)
 

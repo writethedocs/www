@@ -155,7 +155,8 @@ date-details:
 conference-day:
   # A calendar date, e.g. 2027-05-03. The weekday and display date come from it.
   date: day()
-  kind: enum('outing', 'writing_day', 'community_day', 'talks')
+  # talks for a day of talks, or a name of its own: hike, community_day, ...
+  kind: str()
   summary: str(required=False)
   # Title and icon on the index page; default per kind.
   event: str(required=False)

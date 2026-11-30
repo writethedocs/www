@@ -40,22 +40,14 @@ TIMEZONE_TRANSLATION_PYTZ = {
     'EDT': 'US/Eastern',
 }
 
-# Kinds of conference days a config can list under ``date.days``, with the
-# default title and icon for each on the conference index page.
-DAY_KINDS = {
-    'outing': {'event': 'Outing', 'icon': 'hike'},
-    'writing_day': {'event': 'Writing Day', 'icon': 'writing'},
-    'community_day': {'event': 'Community Day', 'icon': 'writing'},
-    'talks': {'event': 'Conference Day %d', 'icon': 'conference'},
-}
+# Default icon on the conference index page for a kind of day listed under
+# ``date.days``. Any other kind uses the icon named after it, if there is one.
+TALKS_ICON = 'conference'
 
 CONFERENCE_SUMMARY = ('The main days of the conference. Listen to a diverse panel '
                       'of speakers share their insights and experience.')
 
-ICON_DIR = '_static/conf/images/icons'
-
-# The pre-2027 way of describing conference days, replaced by ``date.days``.
-LEGACY_DAY_KEYS = ('day_one', 'day_two', 'day_three', 'day_four', 'total_talk_days')
+ICON_PATH = '_static/conf/images/icons/%s-%s.svg'
 
 
 def format_day(day):
@@ -63,34 +55,26 @@ def format_day(day):
     return '%s %d' % (day.strftime('%B'), day.day)
 
 
-def format_day_range(first, last):
-    """Format a date range as e.g. ``May 3-4`` or ``April 30-May 1``."""
-    if first == last:
-        return format_day(first)
-    if first.month == last.month:
-        return '%s-%d' % (format_day(first), last.day)
-    return '%s-%s' % (format_day(first), format_day(last))
-
-
 def expand_conference_days(data, page, year):
     """
     Fill in everything pages need about the days listed under ``date.days``.
 
-    A day in the config is a ``date`` and a ``kind`` (``outing``,
-    ``writing_day``, ``community_day`` or ``talks``), plus a ``summary`` and
-    whatever times the pages show. From those this derives, on each day:
+    A day in the config is a ``date`` and a ``kind``: ``talks`` for a day of
+    talks, or any other name (``hike``, ``community_day``) for a day of its
+    own. From those this derives, on each day:
 
     * ``dotw`` (``Monday``) and a display ``date`` (``May 3``); the date
       itself moves to ``day``.
-    * ``event`` and ``icon`` defaults for the kind.
-    * ``schedule``: the key rendered from the schedule YAML (``outing``,
-      ``writing_day``, ``community_day``, ``talks_day1``, ...).
+    * ``event``, the title: the kind spelled out (``Community Day``), or
+      ``Conference Day 1`` and so on for talk days.
+    * ``icon``: the icon named after the kind, or the conference icon.
+    * ``schedule``, the key in the schedule YAML: the kind, or
+      ``talks_day1`` and so on for talk days.
 
-    It also exposes the days by role, so pages don't need to know which
-    position a day has in a given conference: ``date.outing``,
-    ``date.writing_day``, ``date.community_day``, ``date.talk_days`` and
-    ``date.total_talk_days``, and builds ``date.conference``, the combined
-    talk days card on the index page.
+    Pages then refer to days by what they are instead of by position:
+    ``date.hike``, ``date.community_day``, ``date.talk_days[0]``. Also sets
+    ``date.total_talk_days``, ``date.ends`` and ``date.conference``, the
+    combined talk days card on the index page.
 
     Configs without ``days`` (2026 and earlier) are left untouched; from 2027
     on ``days`` is required.
@@ -99,68 +83,45 @@ def expand_conference_days(data, page, year):
     if not isinstance(date, dict) or not date.get('days'):
         if year >= 2027:
             raise Exception(
-                'ERROR: %s needs date.days in its config; day_one..day_four and '
-                'total_talk_days are only for 2026 and earlier. See '
+                'ERROR: %s needs date.days in its config, see '
                 'organizer-guide/confs/website.rst' % page)
         return
     days = date['days']
-    old_keys = [key for key in LEGACY_DAY_KEYS if key in date]
-    if old_keys:
-        raise Exception(
-            'ERROR: %s mixes date.days with %s; drop the old keys' %
-            (page, ', '.join(old_keys)))
-
-    talk_days = []
-    previous = None
-    for number, day in enumerate(days, start=1):
-        kind = day.get('kind')
-        if kind not in DAY_KINDS:
-            raise Exception(
-                'ERROR: day %d in date.days for %s has kind %r, expected one of %s' %
-                (number, page, kind, ', '.join(sorted(DAY_KINDS))))
-        if not isinstance(day.get('date'), datetime_date):
-            raise Exception(
-                'ERROR: day %d in date.days for %s needs a date like 2027-05-03, got %r' %
-                (number, page, day.get('date')))
-        if previous is not None and day['date'] <= previous:
-            raise Exception(
-                'ERROR: day %d in date.days for %s (%s) is not after the day before it' %
-                (number, page, day['date']))
-        previous = day['date']
+    color = data['color']
+    talk_days = date['talk_days'] = []
+    for day in days:
+        kind = day['kind']
         day['day'] = day['date']
         day['date'] = format_day(day['day'])
         day['dotw'] = day['day'].strftime('%A')
-        day.setdefault('icon', DAY_KINDS[kind]['icon'])
         if kind == 'talks':
             talk_days.append(day)
-            day.setdefault('event', DAY_KINDS[kind]['event'] % len(talk_days))
+            day.setdefault('event', 'Conference Day %d' % len(talk_days))
             day.setdefault('schedule', 'talks_day%d' % len(talk_days))
+            day.setdefault('icon', TALKS_ICON)
         else:
-            if kind in date:
-                raise Exception(
-                    'ERROR: date.days for %s lists more than one %s day' % (page, kind))
-            day.setdefault('event', DAY_KINDS[kind]['event'])
+            day.setdefault('event', kind.replace('_', ' ').title())
             day.setdefault('schedule', kind)
+            has_own_icon = os.path.exists(ICON_PATH % (kind, color))
+            day.setdefault('icon', kind if has_own_icon else TALKS_ICON)
             date[kind] = day
-    date['talk_days'] = talk_days
-    date['total_talk_days'] = len(talk_days)
-    if talk_days and 'conference' not in date:
-        date['conference'] = {
-            'event': 'Speaker Talks',
-            'date': format_day_range(talk_days[0]['day'], talk_days[-1]['day']),
-            'summary': CONFERENCE_SUMMARY,
-            'icon': 'conference',
-        }
+        if not os.path.exists(ICON_PATH % (day['icon'], color)):
+            raise Exception('ERROR: no %s icon in %s for %s' % (day['icon'], color, page))
+    if [day['day'] for day in days] != sorted({day['day'] for day in days}):
+        raise Exception('ERROR: date.days for %s must be in date order, one per date' % page)
 
-    color = data.get('color')
-    for day in days + [date.get('conference') or {}]:
-        icon = day.get('icon')
-        if icon and color:
-            icon_file = os.path.join(ICON_DIR, '%s-%s.svg' % (icon, color))
-            if not os.path.exists(icon_file):
-                raise Exception(
-                    'ERROR: icon %r is not available in color %r for %s (expected %s)' %
-                    (icon, color, page, icon_file))
+    date['total_talk_days'] = len(talk_days)
+    date.setdefault('ends', days[-1]['day'])
+    if talk_days:
+        first, last = talk_days[0], talk_days[-1]
+        same_month = first['day'].month == last['day'].month
+        date.setdefault('conference', {
+            'event': 'Speaker Talks',
+            'date': first['date'] if first is last else '%s-%s' % (
+                first['date'], last['day'].day if same_month else last['date']),
+            'summary': CONFERENCE_SUMMARY,
+            'icon': TALKS_ICON,
+        })
 
 
 def load_conference_page_context(app, page):
