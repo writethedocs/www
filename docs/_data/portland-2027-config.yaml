@@ -57,11 +57,11 @@ date: # how do we handle these? human readable would be nice.
   tickets_live: "December 2026"
   month: May
 
-  # The conference days in order, one per calendar day from first_day. The
-  # dates, weekdays, titles, icons and schedule keys are derived, so only the
+  # The conference days in order, one per calendar day from starts. The
+  # dates, weekdays, titles and icons are derived, so only the
   # summary and the times shown before the full schedule is published are
   # written here.
-  first_day: 2027-05-01
+  starts: 2027-05-01
   days:
     - kind: hike
       summary: If you're in town early, join us for the Hike. Portland has excellent access to the woods right in the city.

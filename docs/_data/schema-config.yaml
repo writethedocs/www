@@ -145,7 +145,7 @@ date-details:
   conference: include('day-details', required=False)
   # 2027 and newer: the date of the first of the days, e.g. 2027-05-01, and
   # the days in order, one per calendar day. Dates and weekdays come from these.
-  first_day: day(required=False)
+  starts: day(required=False)
   days: list(include('conference-day'), required=False)
   # 2026 and earlier: positional days. Which day holds talks differs per conference.
   day_one: include('day-details', required=False)

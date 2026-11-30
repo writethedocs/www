@@ -59,7 +59,7 @@ def expand_conference_days(data, page, year):
     """
     Fill in everything pages need about the days listed under ``date.days``.
 
-    The days follow each other from ``date.first_day``. A day in the config
+    The days follow each other from ``date.starts``. A day in the config
     is a ``kind``: ``talks`` for a day of talks, or any other name (``hike``,
     ``community_day``) for a day of its own. From those this derives, on each
     day:
@@ -88,11 +88,11 @@ def expand_conference_days(data, page, year):
     days = date['days']
     color = data['color']
     talk_days = date['talk_days'] = []
-    if 'first_day' not in date:
-        raise Exception('ERROR: %s lists date.days but has no date.first_day' % page)
+    if 'starts' not in date:
+        raise Exception('ERROR: %s lists date.days but has no date.starts' % page)
     for offset, day in enumerate(days):
         kind = day['kind']
-        day['day'] = date['first_day'] + timedelta(days=offset)
+        day['day'] = date['starts'] + timedelta(days=offset)
         day['date'] = format_day(day['day'])
         day['dotw'] = day['day'].strftime('%A')
         if kind == 'talks':

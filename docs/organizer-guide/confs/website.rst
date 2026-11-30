@@ -233,10 +233,10 @@ The items in the general conference config file are:
     * ``tickets_live``: a human readable date to indicate the month when tickets go on sale,
       e.g. ``January 2020``.
     * ``month``: the month in which the conference is held, e.g. ``May``.
-    * ``first_day``: the date of the first of the ``days``, e.g.
+    * ``starts``: the date of the first of the ``days``, e.g.
       ``2027-05-01``.
     * ``days``: the conference days, in order, one per calendar day starting
-      on ``first_day``. Each day has a ``kind``: ``talks`` for a day of
+      on ``starts``. Each day has a ``kind``: ``talks`` for a day of
       talks, or a name of its own for any other day, such as ``hike`` or
       ``community_day``. The schedule YAML lists the same days in the
       same order, each with its ``kind`` and its ``sessions``. Optional keys:
