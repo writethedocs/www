@@ -10,7 +10,7 @@ og:image: _static/conf/images/headers/{{shortcode}}-{{year}}-opengraph.jpg
 ## Essential info
 
 **Location**  
-{{ about.venue }}, {{ about.venue_address }}
+{{ about.venue }}, [{{ about.venue_address }}]({{ about.venue_map_url }})
 
 **Date**  
 {{ date.short }}
@@ -57,9 +57,9 @@ Folks start giving talks on stage!
 
 ## Conference Schedule
 
-### {{ date.writing_day.dotw | upper }}
+### {{ date.community_day.dotw | upper }}
 
-There are no speaker-specific requirements this day but we encourage you to join us for Writing Day and our Welcome Reception.
+There are no speaker-specific requirements this day but we encourage you to join us for Community Day and our Welcome Reception.
 
 ### {{ date.talk_days[0].dotw | upper }}
 

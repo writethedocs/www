@@ -26,7 +26,8 @@ photos: include('photo-default')
 buttons: include('buttons', required=False)
 videos: include('videos-details', required=False)
 
-tickets: include('ticket-details')
+# Ticket prices; add them when tickets go on sale.
+tickets: include('ticket-details', required=False)
 
 sponsorship: include('sponsorship-details')
 
@@ -40,10 +41,15 @@ cfp: include('cfp-details')
 grants: include('grants-details')
 shirts: include('shirts-details')
 unconf: include('unconf-details')
+# Writing Day until 2026; Community Day from 2027, in writethedocs/www as in the
+# event. A config uses one or the other, with the matching flag.
 writing_day: include('writing_day-details', required=False)
+community_day: include('writing_day-details', required=False)
 lightning_talks: include('lightning_talks-details', required=False)
 qa: include('qa-details', required=False)
 hike: include('hike-details', required=False)
+social_events: include('social_events-details', required=False)
+attendee_guide: include('attendee_guide-details', required=False)
 volunteer: include('volunteer-details')
 
 # TODO: the Australia 2026 config (#2699) doesn't yet set these, so they're
@@ -57,7 +63,8 @@ flagsoldout: bool()
 flagspeakersannounced: bool()
 flaghasschedule: bool()
 flagscheduleincomplete: bool(required=False)
-flaghaswritingday: bool()
+flaghaswritingday: bool(required=False)
+flaghascommunityday: bool(required=False)
 flagwelcomewagon: bool(required=False)
 flaglivestreaming: bool()
 flagvideos: bool()
@@ -116,6 +123,8 @@ ticket-details:
   virtual_independent: include('price-type', required=False)
   virtual_corporate: include('price-type', required=False)
   button: str(required=False)
+  # Tito waiting list URL, shown on the tickets page once tickets are sold out.
+  waiting_list: str(required=False)
 
 price-type:
   price: str()
@@ -146,7 +155,7 @@ date-details:
 conference-day:
   # A calendar date, e.g. 2027-05-03. The weekday and display date come from it.
   date: day()
-  kind: enum('outing', 'writing_day', 'talks')
+  kind: enum('outing', 'writing_day', 'community_day', 'talks')
   summary: str(required=False)
   # Title and icon on the index page; default per kind.
   event: str(required=False)
@@ -168,6 +177,7 @@ day-details:
   icon: str(required=False)
   dotw: str(required=False)
   writing_day_time: str(required=False)
+  community_day_time: str(required=False)
   talk_time: str(required=False)
   unconference_time: str(required=False)
   reception_time: str(required=False)
@@ -183,6 +193,7 @@ sponsorship-details:
   job_fair: include('price2', required=False)
   lanyard: include('price2', required=False)
   writing_day: include('price2', required=False)
+  community_day: include('price2', required=False)
   lightning_talks: include('price2', required=False)
   opportunity_grants: include('price2', required=False)
   extra_ticket: include('price2', required=False)
@@ -200,6 +211,7 @@ sponsors-details:
   job_fair: list(include('sponsor-detail'), required=False)
   lanyard: list(include('sponsor-detail'), required=False)
   writing_day: list(include('sponsor-detail'), required=False)
+  community_day: list(include('sponsor-detail'), required=False)
   in_kind: list(include('sponsor-detail'), required=False)
 
 sponsor-detail:
@@ -250,6 +262,7 @@ cfp-details:
 
 grants-details:
   url: str(required=True)
+  opens: str(required=False)
   ends: str(required=True)
   notification: str(required=True)
   total: str(required=False)
@@ -262,6 +275,17 @@ unconf-details:
   url: str(required=True)
   virtual_url: str(required=False)
   date: str(required=False)
+  sponsor: str(required=False)  # name of an entry in the sponsors block
+
+# Sponsors of the social events, each the name of an entry in the sponsors block.
+social_events-details:
+  reception_sponsor: str(required=False)
+  social_sponsor: str(required=False)
+
+# Sponsors named on the attendee guide, each the name of an entry in the sponsors block.
+attendee_guide-details:
+  lounge_sponsor: str(required=False)
+  headshots_sponsor: str(required=False)
 
 writing_day-details:
   url: str(required=False)
@@ -288,5 +312,6 @@ qa-details:
 
 volunteer-details:
   form_url: str(required=False)
+  opens: str(required=False)
   applications_close: str(required=False)
   schedule_signup_close: str(required=False)

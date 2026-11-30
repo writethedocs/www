@@ -234,13 +234,14 @@ The items in the general conference config file are:
     * ``month``: the month in which the conference is held, e.g. ``May``.
     * ``days``: the conference days, in order. Each day is a calendar
       ``date`` (``2027-05-03``) and a ``kind``: ``outing`` (a hike or boat
-      ride), ``writing_day`` or ``talks``. Talk days render ``talks_day1``,
+      ride), ``community_day`` (``writing_day`` for a conference that still
+      calls it Writing Day) or ``talks``. Talk days render ``talks_day1``,
       ``talks_day2`` and so on from the schedule YAML; the others render the
       key named after their kind. Optional keys:
 
         * ``summary``: a human readable summary of the event that day.
         * ``event``: the title shown on the index page. Defaults to
-          ``Writing Day``, ``Conference Day 1`` and so on; an outing needs
+          ``Community Day``, ``Conference Day 1`` and so on; an outing needs
           one, like ``Hike``.
         * ``icon``: the icon shown on the index page, e.g. ``hike``,
           ``writing``, ``conference`` or ``conversation``. Defaults per kind.
@@ -254,8 +255,8 @@ The items in the general conference config file are:
       The site derives the weekday (``dotw``), the display date (``May 3``)
       and the combined ``conference`` entry for the index page from the
       list. Pages refer to days by role rather than by position, so the same
-      page works for every conference: ``date.outing``, ``date.writing_day``
-      and ``date.talk_days[0]``, ``date.talk_days[1]`` and so on. For
+      page works for every conference: ``date.outing``,
+      ``date.community_day`` and ``date.talk_days[0]``, ``date.talk_days[1]`` and so on. For
       example, ``date.talk_days[0].dotw`` is the weekday of the first talk
       day. The schedule and virtual schedule pages include
       ``include/schedule-days.md`` and ``include/schedule-days-virtual.md``,
@@ -346,7 +347,8 @@ If you're writing a new conference schedule, it may be easier to start from
 a copy of the schedule file of the same conference as last year, as they tend
 to be quite similar.
 
-For conferences with a writing day, you must add a ``writing_day`` key. Then,
+For conferences with a writing day, you must add a ``writing_day`` key
+(``community_day`` from 2027, when the day is called Community Day). Then,
 a schedule for each main conference day, in the form of ``talks-day1``,
 ``talks-day2``,
 and more if needed. There must be one for each ``talks`` day in ``date.days``

@@ -45,6 +45,7 @@ TIMEZONE_TRANSLATION_PYTZ = {
 DAY_KINDS = {
     'outing': {'event': 'Outing', 'icon': 'hike'},
     'writing_day': {'event': 'Writing Day', 'icon': 'writing'},
+    'community_day': {'event': 'Community Day', 'icon': 'writing'},
     'talks': {'event': 'Conference Day %d', 'icon': 'conference'},
 }
 
@@ -76,20 +77,20 @@ def expand_conference_days(data, page, year):
     Fill in everything pages need about the days listed under ``date.days``.
 
     A day in the config is a ``date`` and a ``kind`` (``outing``,
-    ``writing_day`` or ``talks``), plus a ``summary`` and whatever times the
-    pages show. From those this derives, on each day:
+    ``writing_day``, ``community_day`` or ``talks``), plus a ``summary`` and
+    whatever times the pages show. From those this derives, on each day:
 
     * ``dotw`` (``Monday``) and a display ``date`` (``May 3``); the date
       itself moves to ``day``.
     * ``event`` and ``icon`` defaults for the kind.
     * ``schedule``: the key rendered from the schedule YAML (``outing``,
-      ``writing_day``, ``talks_day1``, ...).
+      ``writing_day``, ``community_day``, ``talks_day1``, ...).
 
     It also exposes the days by role, so pages don't need to know which
     position a day has in a given conference: ``date.outing``,
-    ``date.writing_day``, ``date.talk_days`` and ``date.total_talk_days``,
-    and builds ``date.conference``, the combined talk days card on the
-    index page.
+    ``date.writing_day``, ``date.community_day``, ``date.talk_days`` and
+    ``date.total_talk_days``, and builds ``date.conference``, the combined
+    talk days card on the index page.
 
     Configs without ``days`` (2026 and earlier) are left untouched; from 2027
     on ``days`` is required.
@@ -241,9 +242,13 @@ def load_conference_context_from_yaml(shortcode, year, year_str, page):
                 raise Exception('ERROR Missing key "%s" for %s, %s while reading schedule from %s' %
                                 (day['schedule'], day.get('dotw'), day.get('date'), schedule_yaml_file))
     else:
-        if data['flaghaswritingday'] and 'writing_day' not in schedule and shortcode != 'australia':
-            raise Exception('ERROR Missing key "writing_day" while reading schedule from %s' %
-                            schedule_yaml_file)
+        # Writing Day until 2026, Community Day from 2027: the flag and the
+        # schedule key use the same name.
+        for day in ('writing_day', 'community_day'):
+            flag = 'flaghas' + day.replace('_', '')
+            if data.get(flag) and day not in schedule and shortcode != 'australia':
+                raise Exception('ERROR Missing key "%s" while reading schedule from %s' %
+                                (day, schedule_yaml_file))
         for day in range(1, data['date']['total_talk_days'] + 1):
             key = 'talks_day' + str(day)
             if key not in schedule:
