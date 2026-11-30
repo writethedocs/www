@@ -59,12 +59,13 @@ def expand_conference_days(data, page, year):
     """
     Fill in everything pages need about the days listed under ``date.days``.
 
-    A day in the config is a ``date`` and a ``kind``: ``talks`` for a day of
-    talks, or any other name (``hike``, ``community_day``) for a day of its
-    own. From those this derives, on each day:
+    The days follow each other from ``date.first_day``. A day in the config
+    is a ``kind``: ``talks`` for a day of talks, or any other name (``hike``,
+    ``community_day``) for a day of its own. From those this derives, on each
+    day:
 
-    * ``dotw`` (``Monday``) and a display ``date`` (``May 3``); the date
-      itself moves to ``day``.
+    * ``day``, its date, with ``dotw`` (``Monday``) and a display ``date``
+      (``May 3``).
     * ``event``, the title: the kind spelled out (``Community Day``), or
       ``Conference Day 1`` and so on for talk days.
     * ``icon``: the icon named after the kind, or the conference icon.
@@ -89,9 +90,11 @@ def expand_conference_days(data, page, year):
     days = date['days']
     color = data['color']
     talk_days = date['talk_days'] = []
-    for day in days:
+    if 'first_day' not in date:
+        raise Exception('ERROR: %s lists date.days but has no date.first_day' % page)
+    for offset, day in enumerate(days):
         kind = day['kind']
-        day['day'] = day['date']
+        day['day'] = date['first_day'] + timedelta(days=offset)
         day['date'] = format_day(day['day'])
         day['dotw'] = day['day'].strftime('%A')
         if kind == 'talks':
@@ -107,8 +110,6 @@ def expand_conference_days(data, page, year):
             date[kind] = day
         if not os.path.exists(ICON_PATH % (day['icon'], color)):
             raise Exception('ERROR: no %s icon in %s for %s' % (day['icon'], color, page))
-    if [day['day'] for day in days] != sorted({day['day'] for day in days}):
-        raise Exception('ERROR: date.days for %s must be in date order, one per date' % page)
 
     date['total_talk_days'] = len(talk_days)
     date.setdefault('ends', days[-1]['day'])

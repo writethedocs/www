@@ -57,27 +57,25 @@ date: # how do we handle these? human readable would be nice.
   tickets_live: "December 2026"
   month: May
 
-  # The conference days in order. The weekday, display date, title, icon and
-  # schedule key are derived from the date and kind, so only the summary and
-  # the times shown before the full schedule is published are written here.
+  # The conference days in order, one per calendar day from first_day. The
+  # dates, weekdays, titles, icons and schedule keys are derived, so only the
+  # summary and the times shown before the full schedule is published are
+  # written here.
+  first_day: 2027-05-01
   days:
-    - date: 2027-05-01
-      kind: hike
+    - kind: hike
       summary: If you're in town early, join us for the Hike. Portland has excellent access to the woods right in the city.
-    - date: 2027-05-02
-      kind: community_day
+    - kind: community_day
       icon: writing
       summary: Kick off the conference with Community Day. Work with fellow documentarians on a project, join a workshop or a discussion. Followed by the opening reception.
       hours: 9 AM-5 PM
       reception: 5-7 PM
-    - date: 2027-05-03
-      kind: talks
+    - kind: talks
       summary: This is the main event! Hear from lots of interesting folks about all things documentation. We will have talks all day, and unconference sessions running in parallel.
       hours: 9 AM-5 PM
       unconference: 9:45 AM-5 PM
       social: 7-9 PM
-    - date: 2027-05-04
-      kind: talks
+    - kind: talks
       summary: And the conference goes on! More talks and unconference today!
       hours: 9 AM-4 PM
       unconference: 9:45 AM-4 PM
