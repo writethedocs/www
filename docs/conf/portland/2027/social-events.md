@@ -18,7 +18,7 @@ This is a great chance to meet other attendees,
 and make sure you know your way around the conference venue.
 
 **Where**: {{about.venue}}, {{about.unconfroom}} and Show Bar  
-**When**: {{ date.day_two.reception_time }}
+**When**: {{ date.community_day.reception }}
 
 *Both alcoholic and non-alcoholic drinks and snacks will be provided.*
 
@@ -39,7 +39,7 @@ Join us for our Monday night social event! This is a great chance to meet more o
 and chat about the conference in a relaxed atmosphere.
 
 **Where**: {{about.social_venue}}  
-**When**: {{ date.day_three.social_time }}
+**When**: {{ date.talk_days[0].social }}
 
 *Both alcoholic and non-alcoholic drinks and snacks will be provided.*
 

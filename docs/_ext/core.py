@@ -6,8 +6,9 @@ from yaml import YAMLError
 from .utils import conference_config_path, load_yaml
 
 import logging
+import os
 import sys
-from datetime import date, datetime, time, timedelta
+from datetime import date as datetime_date, datetime, time, timedelta
 
 try:
     from pathlib import PurePath
@@ -38,6 +39,91 @@ TIMEZONE_TRANSLATION_PYTZ = {
     'CEST': 'CET',
     'EDT': 'US/Eastern',
 }
+
+# Default icon on the conference index page for a kind of day listed under
+# ``date.days``. Any other kind uses the icon named after it, if there is one.
+TALKS_ICON = 'conference'
+
+CONFERENCE_SUMMARY = ('The main days of the conference. Listen to a diverse panel '
+                      'of speakers share their insights and experience.')
+
+ICON_PATH = '_static/conf/images/icons/%s-%s.svg'
+
+
+def format_day(day):
+    """Format a date as e.g. ``May 3``."""
+    return '%s %d' % (day.strftime('%B'), day.day)
+
+
+def expand_conference_days(data, page, year):
+    """
+    Fill in everything pages need about the days listed under ``date.days``.
+
+    The days follow each other from ``date.starts``. A day in the config
+    is a ``kind``: ``talks`` for a day of talks, or any other name (``hike``,
+    ``community_day``) for a day of its own. From those this derives, on each
+    day:
+
+    * ``day``, its date, with ``dotw`` (``Monday``) and a display ``date``
+      (``May 3``).
+    * ``event``, the title: the kind spelled out (``Community Day``), or
+      ``Conference Day 1`` and so on for talk days.
+    * ``icon``: the icon named after the kind, or the conference icon.
+
+    Pages then refer to days by what they are instead of by position:
+    ``date.hike``, ``date.community_day``, ``date.talk_days[0]``. Also sets
+    ``date.total_talk_days``, ``date.ends``, ``date.conference`` (the talk
+    days as one card) and ``date.overview``, the index page's cards.
+
+    Configs without ``days`` (2026 and earlier) are left untouched; from 2027
+    on ``days`` is required.
+    """
+    date = data.get('date')
+    if not isinstance(date, dict) or not date.get('days'):
+        if year >= 2027:
+            raise Exception(
+                'ERROR: %s needs date.days in its config, see '
+                'organizer-guide/confs/website.rst' % page)
+        return
+    days = date['days']
+    color = data['color']
+    talk_days = date['talk_days'] = []
+    if 'starts' not in date:
+        raise Exception('ERROR: %s lists date.days but has no date.starts' % page)
+    for offset, day in enumerate(days):
+        kind = day['kind']
+        day['day'] = date['starts'] + timedelta(days=offset)
+        day['date'] = format_day(day['day'])
+        day['dotw'] = day['day'].strftime('%A')
+        if kind == 'talks':
+            talk_days.append(day)
+            day.setdefault('event', 'Conference Day %d' % len(talk_days))
+            day.setdefault('icon', TALKS_ICON)
+        else:
+            day.setdefault('event', kind.replace('_', ' ').title())
+            has_own_icon = os.path.exists(ICON_PATH % (kind, color))
+            day.setdefault('icon', kind if has_own_icon else TALKS_ICON)
+            date[kind] = day
+        if not os.path.exists(ICON_PATH % (day['icon'], color)):
+            raise Exception('ERROR: no %s icon in %s for %s' % (day['icon'], color, page))
+
+    date['total_talk_days'] = len(talk_days)
+    date.setdefault('ends', days[-1]['day'])
+    if talk_days:
+        first, last = talk_days[0], talk_days[-1]
+        same_month = first['day'].month == last['day'].month
+        date.setdefault('conference', {
+            'event': 'Speaker Talks',
+            'date': first['date'] if first is last else '%s-%s' % (
+                first['date'], last['day'].day if same_month else last['date']),
+            'summary': CONFERENCE_SUMMARY,
+            'icon': TALKS_ICON,
+        })
+    # The index page's cards: each day that isn't a talk day, then the talk
+    # days as one card. A conference with only talk days gets a card for each.
+    other_days = [day for day in days if day['kind'] != 'talks']
+    date['overview'] = other_days + [date['conference']] if other_days else talk_days
+
 
 def load_conference_page_context(app, page):
     """
@@ -78,6 +164,7 @@ def load_conference_context_from_yaml(shortcode, year, year_str, page):
     """
     data = {}
     data.update(load_yaml_log_error(page, conference_config_path(shortcode, year)))
+    expand_conference_days(data, page, year)
 
     # Single source for the conference home-page social/meta description (2026
     # onwards), so the same sentence doesn't have to be copy-pasted into the
@@ -93,7 +180,7 @@ def load_conference_context_from_yaml(shortcode, year, year_str, page):
     # unless the config says otherwise. Only takes effect when the site is
     # rebuilt.
     if 'flagpostconf' not in data and 'ends' in data['date']:
-        data['flagpostconf'] = date.today() > data['date']['ends']
+        data['flagpostconf'] = datetime_date.today() > data['date']['ends']
 
     if year < 2020 or not data['flagspeakersannounced']:
         return data
@@ -110,18 +197,32 @@ def load_conference_context_from_yaml(shortcode, year, year_str, page):
 
     # Do some additional contextual validation that can't be done by a YAML schema validator.
     # This aims to produce clear warnings rather than unexplained empty schedule output.
-    # Writing Day until 2026, Community Day from 2027: the flag and the
-    # schedule key use the same name.
-    for day in ('writing_day', 'community_day'):
-        flag = 'flaghas' + day.replace('_', '')
-        if data.get(flag) and day not in schedule and shortcode != 'australia':
-            raise Exception('ERROR Missing key "%s" while reading schedule from %s' %
-                            (day, schedule_yaml_file))
-    for day in range(1, data['date']['total_talk_days'] + 1):
-        key = 'talks_day' + str(day)
-        if key not in schedule:
-            raise Exception('ERROR Missing key "%s" while reading schedule from %s' %
-                            (key, schedule_yaml_file))
+    if data['date'].get('days'):
+        # The schedule lists the same days as the config, in the same order.
+        days = data['date']['days']
+        scheduled = schedule.get('days', [])
+        if [d['kind'] for d in scheduled] != [d['kind'] for d in days]:
+            raise Exception('ERROR: days in %s (%s) do not match date.days in the config (%s)' % (
+                schedule_yaml_file,
+                ', '.join(d['kind'] for d in scheduled),
+                ', '.join(d['kind'] for d in days)))
+        for day, scheduled_day in zip(days, scheduled):
+            day['sessions'] = scheduled_day['sessions']
+        # Keyed by day for show-conf-schedule.py; pages use day.sessions.
+        schedule = {'%s, %s' % (day['dotw'], day['date']): day['sessions'] for day in days}
+    else:
+        # Writing Day until 2026, Community Day from 2027: the flag and the
+        # schedule key use the same name.
+        for day in ('writing_day', 'community_day'):
+            flag = 'flaghas' + day.replace('_', '')
+            if data.get(flag) and day not in schedule and shortcode != 'australia':
+                raise Exception('ERROR Missing key "%s" while reading schedule from %s' %
+                                (day, schedule_yaml_file))
+        for day in range(1, data['date']['total_talk_days'] + 1):
+            key = 'talks_day' + str(day)
+            if key not in schedule:
+                raise Exception('ERROR Missing key "%s" while reading schedule from %s' %
+                                (key, schedule_yaml_file))
 
     # The schedule contains a time and a slug or title for each session.
     # Slugs reference the speakers/talk info (abstract, name, etc.), and that

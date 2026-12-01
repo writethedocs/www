@@ -56,48 +56,30 @@ date: # how do we handle these? human readable would be nice.
   short: May 2-4, 2027
   tickets_live: "December 2026"
   month: May
-  ends: 2027-05-04  # Last day; the site switches to post-conference the day after
 
-  # Conference is special for the index to show the combined conference days
-  conference:
-    event: Speaker Talks
-    date: May 3-4
-    summary: The main days of the conference. Listen to a diverse panel of speakers share their insights and experience.
-    icon: conference
-
-  # These are listed in the schedule
-  day_one:
-    event: Hike
-    date: May 1
-    summary: If you're in town early, join us for the Hike. Portland has excellent access to the woods right in the city.
-    icon: hike
-    dotw: Saturday
-  day_two:
-    event: Community Day
-    date: May 2
-    summary: Kick off the conference with Community Day. Work with fellow documentarians on a project, join a workshop or a discussion. Followed by the opening reception.
-    icon: writing
-    dotw: Sunday
-    community_day_time: 9 AM-5 PM
-    reception_time: 5-7 PM
-  day_three:
-    event: Conference Day 1
-    date: May 3
-    summary: This is the main event! Hear from lots of interesting folks about all things documentation. We will have talks all day, and unconference sessions running in parallel.
-    dotw: Monday
-    talk_time: 9 AM-5 PM
-    unconference_time: 9:45 AM-5 PM
-    social_time: 7-9 PM
-    icon: conference
-  day_four:
-    event: Conference Day 2
-    date: May 4
-    summary: And the conference goes on! More talks and unconference today!
-    dotw: Tuesday
-    talk_time: 9 AM-4 PM
-    unconference_time: 9:45 AM-4 PM
-    icon: conversation
-  total_talk_days: 2
+  # The conference days in order, one per calendar day from starts. The
+  # dates, weekdays, titles and icons are derived, so only the
+  # summary and the times shown before the full schedule is published are
+  # written here.
+  starts: 2027-05-01
+  days:
+    - kind: hike
+      summary: If you're in town early, join us for the Hike. Portland has excellent access to the woods right in the city.
+    - kind: community_day
+      icon: writing
+      summary: Kick off the conference with Community Day. Work with fellow documentarians on a project, join a workshop or a discussion. Followed by the opening reception.
+      hours: 9 AM-5 PM
+      reception: 5-7 PM
+    - kind: talks
+      summary: This is the main event! Hear from lots of interesting folks about all things documentation. We will have talks all day, and unconference sessions running in parallel.
+      hours: 9 AM-5 PM
+      unconference: 9:45 AM-5 PM
+      social: 7-9 PM
+    - kind: talks
+      summary: And the conference goes on! More talks and unconference today!
+      hours: 9 AM-4 PM
+      unconference: 9:45 AM-4 PM
+      icon: conversation
 
 about:
   summary: Write the Docs Portland 2027 is a 3-day conference in Portland, Oregon. The program includes a Community Day with collaborative documentation projects, two days of speaker talks, lightning talks, and an attendee-led unconference. It also features a sponsor expo, a pre-conference hike, and social events.

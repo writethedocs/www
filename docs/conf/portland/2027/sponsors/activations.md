@@ -15,7 +15,7 @@ Activations give sponsors a more experiential presence at the conference. They'r
 
 Sponsor branding at Community Day, the opening day of the conference where attendees collaborate on documentation projects. Community Day draws about one third of total conference attendance.
 
-- **Time:** {{ date.day_two.community_day_time }}, {{ date.day_two.dotw }}
+- **Time:** {{ date.community_day.hours }}, {{ date.community_day.dotw }}
 - **Location:** Conference venue
 
 ### What Write the Docs provides
@@ -54,7 +54,7 @@ Sponsor branding for the Unconference track, which runs in parallel with speaker
 
 Sponsor branding at the Sunday pre-conference Welcome Reception. Can be combined with a [branded food and dessert station](#branded-food-and-dessert-station) for additional presence and signage.
 
-- **Time:** {{ date.day_two.reception_time }}, {{ date.day_two.dotw }}
+- **Time:** {{ date.community_day.reception }}, {{ date.community_day.dotw }}
 - **Location:** Conference venue
 
 ### What Write the Docs provides
@@ -72,7 +72,7 @@ Sponsor branding at the Sunday pre-conference Welcome Reception. Can be combined
 
 Sponsor branding at the Monday evening party, including branded bar menu and entrance signage. Can be combined with a [branded food and dessert station](#branded-food-and-dessert-station) for additional presence and signage.
 
-- **Time:** {{ date.day_three.social_time }}, {{ date.day_three.dotw }}
+- **Time:** {{ date.talk_days[0].social }}, {{ date.talk_days[0].dotw }}
 - **Location:** {{ about.social_venue }}
 
 ### What Write the Docs provides
@@ -91,7 +91,7 @@ Sponsor branding at the Monday evening party, including branded bar menu and ent
 
 A dinner for attendees that the sponsor hosts at a restaurant of their choice, on an evening around the conference. Write the Docs lists the dinner alongside the official social events and helps spread the word, and the sponsor invites attendees. Dinners run outside the conference program, so they don't overlap with talks.
 
-- **Time:** Any evening from {{ date.day_one.dotw }} to {{ date.day_four.dotw }}. On {{ date.day_three.dotw }}, the evening social runs {{ date.day_three.social_time }}, so plan the dinner before or after it
+- **Time:** Any evening from {{ date.hike.dotw }} to {{ date.talk_days[1].dotw }}. On {{ date.talk_days[0].dotw }}, the evening social runs {{ date.talk_days[0].social }}, so plan the dinner before or after it
 - **Location:** A restaurant or venue near the conference, booked by the sponsor
 - **Available to:** Keystone and Patron sponsors (packages with a booth)
 

@@ -24,7 +24,7 @@ Submit your Community Day project
 
 ## Community Day Schedule
 
-**{{date.day_two.dotw}}, {{date.day_two.date}}, {{date.day_two.community_day_time}} {{tz}}**
+**{{date.community_day.dotw}}, {{date.community_day.date}}, {{date.community_day.hours}} {{tz}}**
 
 Exact times will be posted on our [schedule page](/conf/{{shortcode}}/{{year}}/schedule/).
 
