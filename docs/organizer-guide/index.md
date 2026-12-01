@@ -48,15 +48,15 @@ newsletter/editorial-guidelines
 newsletter/newsletter-process
 ```
 
-## Picks
+## Showcase
 
-Information about curating Write the Docs Picks.
+Information about curating the quarterly Community Showcase.
 
 ```{toctree}
 :maxdepth: 2
 
-picks/editorial-guidelines
-picks/picks-process
+showcase/editorial-guidelines
+showcase/showcase-process
 ```
 
 ## Conferences
