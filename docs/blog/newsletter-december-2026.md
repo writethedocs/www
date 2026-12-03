@@ -17,7 +17,7 @@ A participant in last year's [Salary Survey](https://salary-survey.writethedocs.
 
 In conference news, the Australia conference is happening as I write this and I can feel the ideas bubbling around (and see some hints in Slack) all the way over in Europe. If you too are feeling conference envy, we have more coming up next year. The Portland conference has released its [call for papers](/conf/portland/2027/news/announcing-cfp/), so get your ideas in by 28 January.
 
-This month we have articles on communicating what you're doing to your manager, evaluating different documentation sets effectiveness for AI agents, using writing exercises when hiring, and using AI to automate your screenshot-taking process. I hope that you find something useful, that you have a wonderful close to the year, and that you come into 2027 full of energy to tackle documentation.
+This month we have articles on communicating what you're doing to your manager, evaluating different documentation sets effectiveness for AI agents, using writing exercises when hiring, and using AI to automate your screenshot-taking process. I hope that you find something useful, that you have a wonderful close to the year, and that you come into 2027 full of energy to tackle documentation. The newsletter will be back again in February.
 
 ## Communicating your work to managers
 
