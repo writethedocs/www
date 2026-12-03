@@ -1,14 +1,17 @@
+---
+og:image: _static/logo-opengraph.png
+---
+
 ```{post} December 3, 2026
 ---
 tags: newsletter
-og:image: https://www.writethedocs.org/_static/logo-opengraph.png
 author: Aaron Collier
 ---
 ```
 
 # Write the Docs Newsletter – December 2026
 
-Greetings, documentarians. Aaron back with the rest of the newletter team to bring you insights from the Write the Docs community. I hope you are all wrapping up your projects for the year to great success and finding time to spend with people you care about.
+Greetings, documentarians. Aaron back with the rest of the newsletter team to bring you insights from the Write the Docs community. I hope you are all wrapping up your projects for the year to great success and finding time to spend with people you care about.
 
 A participant in last year's [Salary Survey](https://salary-survey.writethedocs.org/) wrote, "I've been completing this survey for years, but the results for my country are not published, so I'm unable to use them to negotiate anything. Market the survey more, please!" We only publish a median for a country or US state when we have submissions from at least 10 full-time employees there, so the results are only as detailed as the number of people who respond. We'll keep promoting the survey, but we can't reach your local network the way you can: Please help us by sharing the link with your colleagues and any local groups or channels you participate in. It's open until 31 January: https://salary-survey.writethedocs.org/
 
