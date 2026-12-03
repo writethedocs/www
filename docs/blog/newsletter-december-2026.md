@@ -83,27 +83,29 @@ See more Write the Docs resources about [hiring](/topics/#hiring).
 
 ## Using AI to automate screenshots
 
-Can AI tools be used to automate screenshots for docs? One documentarian was considering this possibility when embarking on a screenshot-heavy assignment and invited the WTD community to share their experiences. The subsequent response was that while AI tools, such as in-browser LLMs, are competent at navigating UIs and grabbing screenshots, they require a certain investment in maintaining a tailored system to reach the desired quality outcome.
+Can you use AI tools to automate screenshots for docs? One documentarian was considering this possibility when embarking on a screenshot-heavy assignment and invited the WTD community to share their experiences. AI tools (such as in-browser LLMs) are competent at navigating UIs and grabbing screenshots. But the community indicated that such tools require a certain investment in maintaining a tailored system to reach the desired quality outcome.
 
 Generating a large volume of screenshots manually is a time-consuming process. Some respondents discussed the use of a frontend workshop environment tool to generate screenshots for QA purposes, thereby expediting the process.
 
 AI may simplify the screenshot grabbing process through automation, but there are several challenges that you need to consider.
 
-- Maintaining and verifying the starting state: Tools and instructions have to be precisely set for the AI agent to be authenticated and ready.
-- Screen resolution fidelity needs to be maintained and may require continuous
+- Starting state: You need to verify and maintain the state the AI tool starts at. Tools and instructions have to be precisely set for the AI agent to be authenticated and ready.
+- Screen resolution fidelity: This needs to be maintained and may require continuous
 management.
-- The system has to be set to update the screenshots and any pertinent data over time to prevent stale information.
-- Translation: the workflow may need to accommodate translation into supporting
+- Handling changes: The system has to be set to update the screenshots and any pertinent data over time to prevent stale information.
+- Translation: The workflow may need to accommodate translation into supporting
 languages.
-- Finding the correct UI paths to base the working script on is tedious work.
+- Changing UIs: Finding the correct UI paths to base the working script on is tedious work.
 
-Another respondent shared how pasting screenshots and service manuals into an LLM led to successful results. vLLMs are effective at parsing rich media, while in-browser LLMs also have proven capability to perform well with screenshots.
+A respondent shared how pasting screenshots and service manuals into an LLM led to successful results. vLLMs are effective at parsing rich media, while in-browser LLMs also have proven capability to perform well with screenshots.
 
 To aid screenshot capture, respondents suggested an off-the-shelf tool might suffice or one could implement an open-source browser automation tool to support wireframe mode. There was also conversation about gauging the relevancy of UI screenshots and animations in a world where AI delivers products.
 
 Computer/browser use (tools some LLMs use) can also drive screenshot capture. For example, some computer-use plugins allow users to set up a skill which then uses a screenshot tool to capture screen content. The LLM can write a image formatting script that can manipulate the image, thus tying screenshot grabs into the LLM’s language requests.
 
 Overall, AI-assisted screenshots presents itself as a viable option that still requires experimentation and oversight to obtain accurate, up-to-date information conveyed visually to audiences.
+
+See more Write the Docs resources about [screenshots](/topics/#screenshots).
 
 ## Write the Docs resources
 
