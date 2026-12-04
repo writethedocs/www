@@ -96,6 +96,7 @@ One word vs another, using abbreviations, etc.
 
 ### Screenshots
 
+- 📰 [Using AI to automate screenshots](/blog/newsletter-december-2026/#using-ai-to-automate-screenshots)
 - 📰 [To include screenshots or not](/blog/newsletter-november-2026/#to-include-screenshots-or-not)
 - 📰 [Create a screenshot style guide](/blog/newsletter-november-2025/#create-a-screenshot-style-guide)
 - 📰 [Automating screenshot capture or translation](/blog/newsletter-june-2025/#automating-screenshot-capture-or-translation)
@@ -301,6 +302,7 @@ Including how-tos, reference docs, tutorials, and books.
 ### Hiring
 
 - 📖 Guide: [Guide to hiring and getting hired](/hiring-guide/)
+- 📰 [Using writing exercises when hiring ](/blog/newsletter-december-2026/#using-writing-exercises-when-hiring )
 - 📰 [Questions To Ask as an Interviewer](/blog/newsletter-april-2024/#questions-to-ask-as-an-interviewer)
 - 🎥 [Fostering Technical Writing in Developing Nations](https://www.youtube.com/watch?v=DpYFUeeL3KY)
 - 📰 [Using writing tests when hiring](/blog/newsletter-august-2019/#using-writing-tests-when-hiring)
@@ -657,6 +659,7 @@ Gathering it and acting on it.
 
 ### Measuring docs success
 
+- 📰 [Testing how much documentation helps AI agents](/blog/newsletter-december-2026/#testing-how-much-documentation-helps-ai-agents)
 - 📰 [Measuring Docs Effect on User Experience](/blog/newsletter-february-2024/#measuring-docs-effect-on-user-experience)
 - 📰 [Measuring productivity of docs teams](/blog/newsletter-april-2023/#measuring-productivity-of-docs-teams)
 - 🎥 [Measuring Documentation Success in Open Source: Findings from Google’s Season of Docs Program](https://www.youtube.com/watch?v=HCYJB23Gj2M)
@@ -797,6 +800,7 @@ Including review, editing, and teaching.
 
 Including product managers, higher-ups, etc.
 
+- 📰 [Communicating your work to managers](/blog/newsletter-december-2026/#communicating-your-work-to-managers)
 - 📰 [Getting others involved in docs](/blog/newsletter-october-2026/#getting-others-involved-in-docs)
 - 📰 [Making your workload visible to others](/blog/newsletter-july-2026/#making-your-workload-visible-to-others)
 - 📰 [Documenting features that don’t exist yet](/blog/newsletter-december-2025/#documenting-features-that-don-t-exist-yet)
