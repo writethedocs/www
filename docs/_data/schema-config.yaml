@@ -296,7 +296,11 @@ writing_day-details:
 
 hike-details:
   date: str(required=True)
+  time: str(required=False)
   register_url: str(required=False)
+  # The urban walk, on the same day as the hike (2026 on).
+  walk_time: str(required=False)
+  walk_register_url: str(required=False)
 
 lightning_talks-details:
   signup_url: str(required=True)

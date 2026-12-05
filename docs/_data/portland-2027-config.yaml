@@ -149,7 +149,6 @@ cfp:
 unconf:
   url: ""
   sponsor: ""  # name of an entry in the sponsors block
-  date: "All day, Monday, May 3 and Tuesday, May 4"
 
 lightning_talks:
   signup_url: ""
@@ -180,7 +179,10 @@ volunteer:
 
 hike:
   date: Saturday, May 1
+  time: 2 PM
   register_url: "https://ti.to/writethedocs/write-the-docs-portland-2027/with/hike-ticket"
+  walk_time: Time TBD
+  walk_register_url: "https://ti.to/writethedocs/write-the-docs-portland-2027/with/nature-walk"
 
 sponsors:
   keystone:

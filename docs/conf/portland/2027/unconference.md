@@ -10,30 +10,37 @@ The Unconference consists of attendee-driven sessions that provide the opportuni
 
 The Unconference is a second track: sessions run at the same time as the talks, so throughout the day you can choose whichever you prefer.
 
-## Schedule & Logistics
+## Schedule & logistics
 
 - **When:** {{date.talk_days[0].dotw}}, {{date.talk_days[0].date}} and {{date.talk_days[1].dotw}}, {{date.talk_days[1].date}}, all day
 - **Length:** 35-minute sessions
 - **Format:** Two separate unconferences, based on whether you're attending in-person or virtually
   - In-person: 4-6 concurrent sessions
   - Virtual: 1 track
-- **Who can participate:** Anyone can lead or attend a session.
+- **Where:** {{about.venue}}, {{about.unconfroom}}, and the virtual unconference track in Venueless
+- **Who can take part:** Anyone can lead or attend a session.
+- **Cost:** Included in your ticket, in person or virtual
 - **Please note:** Unconference sessions are not recorded or streamed.
+
+See the [Schedule](/conf/{{shortcode}}/{{year}}/schedule/) page for exact times.
+
+{% if unconf.url %}
+```{button-link} {{ unconf.url }}
+:year: {{ year }}
+View the Unconference schedule
+```
+{% endif %}
 
 {% if unconf.sponsor %}
 {% set sponsor = sponsors|find_sponsor(unconf.sponsor) %}
 ### Sponsored by
 
-<p style="text-align: center; margin-top: 1em;">
-<a href="{{ sponsor.link }}" style="border-bottom: none;"><img src="{{ sponsor.name|sponsor_photo }}" alt="{{ sponsor.brand }}" style="max-width: 250px;"></a>
-</p>
-
-*The Unconference is sponsored by [{{ sponsor.brand }}]({{ sponsor.link }}).*
+{% with sponsored = "The Unconference is" %}{% include "include/sponsored-by.md" %}{% endwith %}
 {% endif %}
 
-## Virtual Unconference
+## Virtual unconference
 
-[Virtual attendees](/conf/{{shortcode}}/{{year}}/virtual/) can join and lead sessions in the virtual unconference. From the Venueless platform, look for the virtual unconference track. View [Leading a Session](#leading-a-session) below for helpful tips on structuring your unconference.
+[Virtual attendees](/conf/{{shortcode}}/{{year}}/virtual/) can join and lead sessions in the virtual unconference. From the Venueless platform, look for the virtual unconference track. View [Leading a session](#leading-a-session) below for helpful tips on structuring your unconference.
 
 **Lead a session:**
 
@@ -46,7 +53,7 @@ The Unconference is a second track: sessions run at the same time as the talks, 
 - View the {% if unconf.url %}[virtual unconference schedule]({{ unconf.url }}){% else %}virtual unconference schedule{% endif %}
 - Join the virtual unconference track in the Venueless platform
 
-## In-Person Unconference
+## In-person unconference
 
 In-person sessions take place at tables and focus on small group interaction. There is no stage or slides at an Unconference session.
 
@@ -64,7 +71,7 @@ In-person sessions take place at tables and focus on small group interaction. Th
 - Listen or contribute to the discussion.
 - You're welcome to change sessions mid-slot! Please make sure you leave politely.
 
-## Leading a Session
+## Leading a session
 
 **How do I structure my Unconference session?**
 
