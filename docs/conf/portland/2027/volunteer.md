@@ -6,12 +6,20 @@ og:image: _static/conf/images/headers/{{shortcode}}-{{year}}-opengraph.jpg
 
 # Volunteer Information
 
-Our volunteer sign up form {% if volunteer.form_url %}is open{% else %}will open soon{% endif %}.
-We are looking for volunteers to provide support with a variety of conference roles - registration, Community Day, Unconference, float, catering, load out, and more.
+We are looking for volunteers to provide support with a variety of conference roles - registration, Community Day, Unconference, and talk timer.
 
-Completing this form signs you up to volunteer. We will close the form once volunteer capacity is reached. Another form will be sent out once the speaker schedule is released.
+Each individual must volunteer for two or more 3-4 hour shifts to receive a **free ticket** to the conference.
 
-Each individual must volunteer for two or more 3-4 hour shifts and receives a **free ticket** to the conference.
+{% if volunteer.form_url %}
+Complete the form below to sign up to volunteer. We will close the form once volunteer capacity is reached. Another form will be sent out once the speaker schedule is released.
+
+```{button-link} {{ volunteer.form_url }}
+:year: {{ year }}
+Sign up to volunteer
+```
+{% else %}
+Our volunteer sign up form will open soon. We will close the form once volunteer capacity is reached. Another form will be sent out once the speaker schedule is released.
+{% endif %}
 
 ## Key dates
 
@@ -42,15 +50,6 @@ Each individual must volunteer for two or more 3-4 hour shifts and receives a **
   </ol>
 </div>
 
-{% if volunteer.form_url %}
-## Apply to Volunteer
-
-```{button-link} {{ volunteer.form_url }}
-:year: {{ year }}
-Sign up to be a volunteer
-```
-{% endif %}
-
 ## Volunteer Roles
 
 Community Day
@@ -62,11 +61,8 @@ Registration
 Unconference
 : Assist the Unconference coordinator, help folks sign up to host a session, maintain an updated schedule, direct individuals and groups to their tables, and keep tables looking neat.
 
-Float
-: Provide support where needed. Be a runner. Support staff with catering set up.
-
-Venue Load Out
-: What's more fun than setting things up? Taking them down! Load out conference set up and leave the conference hall better than we found it.
+Talk Timer
+: Keep time for the speaker. Sit in the audience and use signs to signal remaining time.
 
 ## Will travel assistance be provided?
 

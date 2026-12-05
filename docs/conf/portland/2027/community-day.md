@@ -3,17 +3,33 @@ template: {{year}}/generic.html
 og:image: _static/conf/images/headers/{{shortcode}}-{{year}}-opengraph.jpg
 banner: _static/conf/images/photos/writing-day-laptops-55246770841.jpg
 ---
-# What is Community Day?
+# Community Day
 
 Held on Sunday, Community Day marks the official start of the conference.
 
-Community Day is what we used to call Writing Day. The day started as a [code sprint](https://en.wikipedia.org/wiki/Sprint_%28software_development%29) for documentation, with attendees bringing a project to lead and/or contributing to someone else's project in half-day or full-day sessions. Those projects are still at the heart of the day.
+Community Day is what we used to call Writing Day, which started as a [code sprint](https://en.wikipedia.org/wiki/Sprint_%28software_development%29) for documentation, with attendees bringing a project to lead and/or contributing to someone else's project in half-day or full-day sessions. Those projects are still at the heart of the day.
 
-## How to Participate in Community Day in {{year}}
+In {{year-1}}, to create more ways for attendees to participate, we expanded the day to include shorter-format options including workshops and roundtable discussions. We had wonderful feedback from these additions and for {{year}} are planning similar programming.
 
-Community Day is available to in-person attendees only. The [virtual conference](/conf/{{shortcode}}/{{year}}/virtual/) component runs **{{date.conference.date}}**.
+## Schedule
 
-Attendees can lead a project or join and contribute to a project, for a half day or the full day. No additional sign up is required. Ready to submit a Community Day project? Click the link below.
+**Date: {{date.community_day.dotw}}, {{date.community_day.date}}, {{date.community_day.hours}} {{tz}}**
+
+See the [Schedule](/conf/{{shortcode}}/{{year}}/schedule/) page for exact times.
+
+## How to Participate in Community Day
+
+There will be programming scheduled throughout the day including:
+
+- Writing Day projects
+- Attendees can lead a project or join and contribute to a project
+- New to Git and GitHub workshops
+- Resume writing session or portfolio review
+- A pre-scheduled roundtable discussion track
+
+More details to be shared as the conference approaches.
+
+Community Day is available to in-person attendees only.
 
 {% if community_day.url %}
 ```{button-link} {{ community_day.url }}
@@ -21,12 +37,6 @@ Attendees can lead a project or join and contribute to a project, for a half day
 Submit your Community Day project
 ```
 {% endif %}
-
-## Community Day Schedule
-
-**{{date.community_day.dotw}}, {{date.community_day.date}}, {{date.community_day.hours}} {{tz}}**
-
-Exact times will be posted on our [schedule page](/conf/{{shortcode}}/{{year}}/schedule/).
 
 {% if community_day.sponsor %}
 {% set sponsor = sponsors|find_sponsor(community_day.sponsor) %}
@@ -38,14 +48,6 @@ Exact times will be posted on our [schedule page](/conf/{{shortcode}}/{{year}}/s
 
 *Community Day is sponsored by [{{ sponsor.brand }}]({{ sponsor.link }}).*
 {% endif %}
-
-## How to Prepare
-
-**Come prepared with the following tools:**
-
-- Laptop, tablet, or other device
-- [GitHub](https://github.com/) account (or an account on another git-based platform)
-- Text editor of your choice for coding or content creation
 
 ## How to Participate in a Community Day Project
 
@@ -92,6 +94,14 @@ Some projects also request project assistants to help answer questions. Serving 
 - **Explore our guide to writing documentation.** Our [beginner's guide](https://www.writethedocs.org/guide/writing/beginners-guide-to-docs/) is designed to help you get started and spark ideas for how you can contribute to a project.
 - **Ask questions.** If you encounter challenges with new concepts and tools, you are in a room surrounded by friendly people from diverse backgrounds and experiences. You can always ask the Welcome Wagon or Registration staff and volunteers. We will help you connect with the right person.
 - **View the project list.** Check out the projects that have been submitted in advance. This will be shared in April. Reminder that some projects are submitted day of.
+
+## How to Prepare
+
+**Come prepared with the following tools:**
+
+- Laptop, tablet, or other device
+- [GitHub](https://github.com/) account (or an account on another git-based platform)
+- Text editor of your choice for coding or content creation
 
 ## Project List
 

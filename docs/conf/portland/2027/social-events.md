@@ -17,7 +17,7 @@ We encourage everyone to drop by on Sunday evening for the conference reception.
 This is a great chance to meet other attendees,
 and make sure you know your way around the conference venue.
 
-**Where**: {{about.venue}}, {{about.unconfroom}} and Show Bar  
+**Where**: {{about.venue}}, 1st floor  
 **When**: {{ date.community_day.reception }}
 
 *Both alcoholic and non-alcoholic drinks and snacks will be provided.*

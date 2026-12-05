@@ -4,37 +4,21 @@ og:image: _static/conf/images/headers/{{shortcode}}-{{year}}-opengraph.jpg
 banner: _static/conf/images/photos/unconference-circle-55273867859.jpg
 ---
 
-# What is an Unconference?
+# Unconference
 
 The Unconference consists of attendee-driven sessions that provide the opportunity for anyone who is attending the conference to lead, contribute, share ideas, and discuss problems in an organized setting away from the main stage talks. Many attendees consider this one of their favorite aspects of the conference.
 
 The Unconference is a second track: sessions run at the same time as the talks, so throughout the day you can choose whichever you prefer.
 
-**Who can lead an Unconference session?**
+## Schedule & Logistics
 
-Everyone! All attendees are invited to lead a session on a topic. Sessions can be organized around a presentation, group discussion or anything in between.
-
-**Who can attend an Unconference session?**
-
-Everyone!
-
-## Schedule
-
-**Date: {{ unconf.date }}**
-
-- Each session is 35 minutes in length
-- Sessions will be scheduled in 4-6 time slots, with multiple sessions happening at the same time
-- Runs as a second track, alongside the talks
-- Hosted in {{ about.unconfroom }}
-
-See the [Schedule](/conf/{{shortcode}}/{{year}}/schedule) page for exact times.
-
-{% if unconf.url %}
-```{button-link} {{ unconf.url }}
-:year: {{ year }}
-View the Unconference Schedule
-```
-{% endif %}
+- **When:** {{date.talk_days[0].dotw}}, {{date.talk_days[0].date}} and {{date.talk_days[1].dotw}}, {{date.talk_days[1].date}}, all day
+- **Length:** 35-minute sessions
+- **Format:** Two separate unconferences, based on whether you're attending in-person or virtually
+  - In-person: 4-6 concurrent sessions
+  - Virtual: 1 track
+- **Who can participate:** Anyone can lead or attend a session.
+- **Please note:** Unconference sessions are not recorded or streamed.
 
 {% if unconf.sponsor %}
 {% set sponsor = sponsors|find_sponsor(unconf.sponsor) %}
@@ -49,23 +33,38 @@ View the Unconference Schedule
 
 ## Virtual Unconference
 
-[Virtual Attendees](/conf/{{shortcode}}/{{year}}/virtual/) can join in a virtual unconference session! 
-From the Venueless platform, look for the **Virtual unconference** channel and take a look at the sign-up sheet for the slots or sessions of the day. 
+[Virtual attendees](/conf/{{shortcode}}/{{year}}/virtual/) can join and lead sessions in the virtual unconference. From the Venueless platform, look for the virtual unconference track. View [Leading a Session](#leading-a-session) below for helpful tips on structuring your unconference.
 
-## Scheduling a Session
+**Lead a session:**
 
-- [Sign up online]({{ unconf.url }}) one week prior to the conference (Monday morning sessions only).
-- Sign up for all sessions in-person anytime during the conference, Sunday through Tuesday.
-- During the conference, write the title and your name on a sticky note. Select a time slot and table number and place the note on the large schedule.
-- The [online schedule]({{ unconf.url }}) will be updated regularly during the conference.
+- Sign up in advance: Monday sessions open one week before the conference, or
+- Sign up during the conference: Monday and Tuesday sessions are open the entire conference
+- Choose a time slot and type your title and name on the schedule
+
+**Attend a virtual session:**
+
+- View the {% if unconf.url %}[virtual unconference schedule]({{ unconf.url }}){% else %}virtual unconference schedule{% endif %}
+- Join the virtual unconference track in the Venueless platform
+
+## In-Person Unconference
+
+In-person sessions take place at tables and focus on small group interaction. There is no stage or slides at an Unconference session.
+
+**Lead a session:**
+
+- Sign up in advance: {% if unconf.url %}[online]({{ unconf.url }}){% else %}online{% endif %}, Monday sessions open one week before the conference, or
+- Sign up during the conference: Monday and Tuesday sessions are open the entire conference
+- Write your session title and name on a sticky note, choose a time slot and table number, and place the note on the large schedule.
+- Organizers will update the online schedule regularly during the conference.
+
+**Attend an in-person session:**
+
+- View the {% if unconf.url %}[session schedule]({{ unconf.url }}){% else %}session schedule{% endif %}, posted online and in the Unconference room.
+- Find the table and have a seat. You can join mid-session.
+- Listen or contribute to the discussion.
+- You're welcome to change sessions mid-slot! Please make sure you leave politely.
 
 ## Leading a Session
-
-In-person sessions take place at tables and focus on small group interaction. There is no stage at an Unconference session.
-
-[Virtual conference](/conf/{{shortcode}}/{{year}}/virtual/) attendees have a dedicated **Virtual Unconference** channel in the Venueless app.
-
-Unconference sessions are not recorded or streamed. 
 
 **How do I structure my Unconference session?**
 
@@ -88,15 +87,4 @@ These ideas were borrowed from Scott Berkun. Read more of his [post on Unconfere
 - **Ask Unconference staff/volunteers for support to wrangle logistics.** The room can get crowded especially when a popular topic is scheduled.
 - **When it’s over, it’s over.** There are time slots to help organize the sessions but you can finish early or continue the discussion elsewhere.
 
-## Attending a Session
-
-- View the [Session Schedule]({{ unconf.url }}). This will be posted online and in the Unconference room during the conference.
-- Find the table and have a seat. You can also join mid-session!
-- Listen or contribute to the discussion.
-- You're welcome to change sessions mid-slot! Please make sure you leave politely.
-
 **Enjoy the Unconference!**
-
-
-
-
