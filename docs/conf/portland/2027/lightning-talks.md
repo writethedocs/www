@@ -1,43 +1,23 @@
 ---
 template: {{year}}/generic.html
 og:image: _static/conf/images/headers/{{shortcode}}-{{year}}-opengraph.jpg
-banner: _static/conf/images/photos/lightning-talk-boxes-53654610256.jpg
+banner: _static/conf/images/photos/talk-stage-podium-55257879930.jpg
 ---
 
-# What is a Lightning Talk?
+# Lightning Talks
 
 A Lightning Talk is a brief presentation, lasting up to five minutes, where you share an idea, concept, or piece of information that you find interesting. These talks can cover technical or non-technical topics - whatever you are passionate about!
 
 Lightning Talks are a fantastic opportunity for first-time speakers. Regardless of your speaking experience, we invite you to submit a talk.
 
-**Supporting first-time speakers is important to us, so we have created two speaker categories:**
+## Schedule & logistics
 
-- First-time speakers
-- Experienced speakers
-
-Our goal is to have a balance between first-time and experienced speakers.
-
-## Schedule
-
-**Date: {{date.talk_days[0].dotw}}, {{date.talk_days[0].date}} and {{date.talk_days[1].dotw}}, {{date.talk_days[1].date}} after lunch**
-
-See the [Schedule](/conf/{{shortcode}}/{{year}}/schedule) page for exact times.
-
-{% if lightning_talks.sponsors %}
-### Sponsors
-
-{% for entry in lightning_talks.sponsors %}
-{% set sponsor = sponsors|find_sponsor(entry.sponsor) %}
-- {{ entry.day }} Lightning Talks are sponsored by [{{ sponsor.brand }}]({{ sponsor.link }})
-{% endfor %}
-{% endif %}
-
-### Submit a Talk
-
-Submissions open:
-
-- One week prior to the conference (Monday submissions only)
-- During the conference from Sunday to Tuesday morning, until the end of the last morning break
+- **When:** {{date.talk_days[0].dotw}}, {{date.talk_days[0].date}} and {{date.talk_days[1].dotw}}, {{date.talk_days[1].date}}, after lunch (view the [Schedule](/conf/{{shortcode}}/{{year}}/schedule/) for exact times)
+- **Length:** Up to 5 minutes
+- **Where:** {{about.venue}}, {{about.mainroom}}
+- **Who can take part:** In-person attendees only
+- **Topics:** Anything you are passionate about. It does not have to be about documentation.
+- **Tech:** Optional. Slides, demos, and other tech are not required.
 
 {% if lightning_talks.signup_url %}
 ```{button-link} {{ lightning_talks.signup_url }}
@@ -46,31 +26,51 @@ Submit a Lightning Talk
 ```
 {% endif %}
 
-**Note**: We can only accept Lightning Talk submissions from in-person attendees.
+{% if lightning_talks.sponsors %}
+### Sponsored by
 
-**Speaker selection and announcements:**
+{% for entry in lightning_talks.sponsors %}
+{% set sponsor = sponsors|find_sponsor(entry.sponsor) %}
+{% with sponsored = entry.day ~ " Lightning Talks are" %}{% include "include/sponsored-by.md" %}{% endwith %}
+{% endfor %}
+{% endif %}
 
-The coordinator, with staff support, selects the speakers. The speakers are announced onstage after the final morning talk and before lunch on Monday and Tuesday. You do not have to be present to be selected, but it is helpful. The coordinator also contacts the speakers by phone to confirm their acceptance. 
+## Who can speak
 
-**Tech check:**
-- Fifteen minutes before Lightning Talks begin on Monday and Tuesday.
-- Speaking order is confirmed during tech check.
-- Speakers using tech, such as slides, etc, have the opportunity to test it.
+Everyone is welcome to submit. Supporting first-time speakers is important to us, so we have two speaker categories:
 
-**Lightning Talks!**
+- First-time speakers
+- Experienced speakers
 
-- Coordinator introduces and explains Lightning Talks to attendees.
-- Each speaker is introduced and given five minutes to present.
-- There is a countdown timer for each presentation. Speakers receive a signal when they have one minute remaining.
-- The coordinator stops speakers after five minutes.
+Our goal is to have a balance between first-time and experienced speakers.
+
+## How to submit
+
+Submissions are open the following times:
+
+- One week before the conference: accepting {{date.talk_days[0].dotw}}, {{date.talk_days[0].date}} submissions only.
+- During the conference: from {{date.community_day.dotw}}, {{date.community_day.date}} to {{date.talk_days[1].dotw}}, {{date.talk_days[1].date}} morning, until the end of the last morning break.
+
+You must be attending in person to submit a Lightning Talk.
+
+## How speakers are selected
+
+The coordinator, with staff support, selects the speakers. The speakers are announced onstage after the final morning talk and before lunch on Monday and Tuesday. The coordinator also contacts the speakers by phone to confirm their acceptance. You do not have to be present to be selected, but it is helpful.
+
+## What happens on the day
+
+- **Speakers announced.** Selected speakers are announced onstage before lunch.
+- **Tech check.** This takes place fifteen minutes before Lightning Talks begin on Monday and Tuesday. Speaking order is confirmed, and speakers using slides or other tech can test it.
+- **Introduction.** The coordinator introduces and explains Lightning Talks to attendees.
+- **Your talk.** Each speaker is introduced and given five minutes to present. A countdown timer runs for each talk, and speakers get a signal when one minute remains. The coordinator will stop the speakers at five minutes.
 
 ![Lightning Talks](/_static/conf/images/photos/talk-stage-wide-55259802220.jpg)
 
-## Planning Your Lightning Talk
+## Preparing your Lightning Talk
 
 A Lightning Talk is five minutes and intentionally designed to encourage speakers to be mindful in how they communicate their topic. Use the time to give an overview, provide insights, and ignite curiosity.
 
-### 1. Choose a Topic
+### 1. Choose a topic
 
 You are welcome to submit any topic you are passionate about. It does not have to be related to documentation. Some of our most popular Lightning Talk topics included Legos, music, design software, and more.
 
@@ -81,13 +81,13 @@ You are welcome to submit any topic you are passionate about. It does not have t
 - Any relevant content that the audience might be interested in knowing more about.
 - Technical topics are wonderful and welcome but not mandatory.
 
-### 2. Create an Outline
+### 2. Create an outline
 
 - Who is your audience?
 - What is the goal of your talk?
 - What points do you need to make to help the audience understand your goal?
 
-### 3. Choose Points of Interest
+### 3. Choose points of interest
 
 - What could you use this for or when could you use it? Have you already used it? How?
 - When would it not be as useful? What are some contraindications to using it?
@@ -98,7 +98,7 @@ You are welcome to submit any topic you are passionate about. It does not have t
 
 Remember how quickly five minutes goes by when choosing what to include!
 
-## Presentation Options
+## Presentation options
 
 While there is a short tech check to acclimate you to the stage, all technology is optional so proceed at your own risk!
 
@@ -122,7 +122,7 @@ A derailed demo can distress even the most skilled presenters. If you choose to 
 - Download slides or load web pages you need into your browser beforehand. Do not rely on the internet as it has proven to drop the connection during talks.
 - Keep a backup copy of your presentation on a USB removable storage device.
 
-## Your Moment on Stage
+## Your moment on stage
 
 Take a deep breath and go for it. You are among friends and colleagues. We are excited for your presentation! Nobody minds if you make mistakes. We are here to support you.
 
@@ -130,7 +130,7 @@ This may be something you do once, or maybe it will spark a love for presenting 
 
 Enjoy your five minutes; you are going to do great! :)
 
-## Create Opportunities for Follow Up
+## Create opportunities for follow up
 
 Lightning Talks can create wonderful opportunities such as hallway conversations, Unconference sessions, and sometimes, future presentations.
 

@@ -6,7 +6,7 @@ banner: _static/conf/images/photos/attendee-lounge-55250832089.jpg
 
 # Health and Safety Policy 
 
-**This policy is up to date as of December 2025.**
+**This policy is up to date as of December 2026.**
 
 ## Onsite Health and Safety Measures
 
@@ -14,8 +14,6 @@ Please expect the following measures to be in place at the event:
 
 - Physically-spaced audience seating on the 3rd level of the main auditorium
 - Event signage to allow for physical distancing
-- Plentiful hand sanitation stations and personal hand sanitizer onsite and available for participants
-- Antigen COVID tests available at registration, while supplies last
 - Masks available at registration, while supplies last
 
 ## Mask Policy
