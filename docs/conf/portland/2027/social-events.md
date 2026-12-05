@@ -11,14 +11,15 @@ which means a big part of the experience is meeting and getting to know other do
 Along with the talks and Unconference sessions,
 we have a few social events planned to help you connect with other attendees.
 
-## Sunday Reception
+## Sunday reception
 
 We encourage everyone to drop by on Sunday evening for the conference reception.
 This is a great chance to meet other attendees,
 and make sure you know your way around the conference venue.
 
-**Where**: {{about.venue}}, {{about.unconfroom}} and Show Bar  
-**When**: {{ date.community_day.reception }}
+- **When:** {{ date.community_day.dotw }}, {{ date.community_day.date }}, {{ date.community_day.reception }}
+- **Where:** {{about.venue}}, 1st floor
+- **Cost:** Included in your in-person ticket
 
 *Both alcoholic and non-alcoholic drinks and snacks will be provided.*
 
@@ -26,20 +27,17 @@ and make sure you know your way around the conference venue.
 {% set sponsor = sponsors|find_sponsor(social_events.reception_sponsor) %}
 ### Sponsored by
 
-<p style="text-align: center; margin-top: 1em;">
-<a href="{{ sponsor.link }}" style="border-bottom: none;"><img src="{{ sponsor.name|sponsor_photo }}" alt="{{ sponsor.brand }}" style="max-width: 250px;"></a>
-</p>
-
-*The Sunday Reception is sponsored by [{{ sponsor.brand }}]({{ sponsor.link }}).*
+{% with sponsored = "The Sunday Reception is" %}{% include "include/sponsored-by.md" %}{% endwith %}
 {% endif %}
 
-## Monday Night Social
+## Monday night social
 
 Join us for our Monday night social event! This is a great chance to meet more of your fellow documentarians 
 and chat about the conference in a relaxed atmosphere.
 
-**Where**: {{about.social_venue}}  
-**When**: {{ date.talk_days[0].social }}
+- **When:** {{ date.talk_days[0].dotw }}, {{ date.talk_days[0].date }}, {{ date.talk_days[0].social }}
+- **Where:** {{about.social_venue}}
+- **Cost:** Included in your in-person ticket
 
 *Both alcoholic and non-alcoholic drinks and snacks will be provided.*
 
@@ -47,9 +45,5 @@ and chat about the conference in a relaxed atmosphere.
 {% set sponsor = sponsors|find_sponsor(social_events.social_sponsor) %}
 ### Sponsored by
 
-<p style="text-align: center; margin-top: 1em;">
-<a href="{{ sponsor.link }}" style="border-bottom: none;"><img src="{{ sponsor.name|sponsor_photo }}" alt="{{ sponsor.brand }}" style="max-width: 250px;"></a>
-</p>
-
-*The Monday Night Social is sponsored by [{{ sponsor.brand }}]({{ sponsor.link }}).*
+{% with sponsored = "The Monday Night Social is" %}{% include "include/sponsored-by.md" %}{% endwith %}
 {% endif %}

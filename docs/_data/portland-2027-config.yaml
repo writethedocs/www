@@ -18,6 +18,24 @@ time_format: 12h
 videos:
   playlist: ""  # YouTube playlist, once the videos are up
 
+# Ticket prices. These are the 2026 prices carried over as placeholders until
+# the 2027 prices are confirmed; they match the draft Tito event.
+tickets:
+  concierge:
+    price: $750
+  corporate:
+    price: $650
+  independent:
+    price: $350
+  student:
+    price: $100
+  virtual_corporate:
+    price: $175
+  virtual_independent:
+    price: $100
+  virtual_student:
+    price: $50
+
 sponsorship:
   second_draft:  # shown as "Supporter" on the site
     price: $3,500
@@ -131,7 +149,6 @@ cfp:
 unconf:
   url: ""
   sponsor: ""  # name of an entry in the sponsors block
-  date: "All day, Monday, May 3 and Tuesday, May 4"
 
 lightning_talks:
   signup_url: ""
@@ -155,13 +172,17 @@ community_day:
   project_deadline: "April 21, 2027"
 
 volunteer:
+  form_url: "https://docs.google.com/forms/d/e/1FAIpQLSfg4roGlnq-ekmzISy8Kea25gfL_psmgF8adLrGAidHuEn7Rw/viewform?usp=dialog"
   opens: "December 2026"
   applications_close: "February 12"
   schedule_signup_close: "March 26"
 
 hike:
   date: Saturday, May 1
+  time: 2 PM
   register_url: "https://ti.to/writethedocs/write-the-docs-portland-2027/with/hike-ticket"
+  walk_time: Time TBD
+  walk_register_url: "https://ti.to/writethedocs/write-the-docs-portland-2027/with/nature-walk"
 
 sponsors:
   keystone:
@@ -224,9 +245,10 @@ photos:
 flaglanding: False
 flaghassponsors: True
 flagcfp: True
-flagticketsonsale: False
+flagticketsonsale: True
 flagsoldout: False
 flagscheduleincomplete: True
+flaghasprogram: True  # show the Program menu before speakers and schedule
 flagspeakersannounced: False
 flagrunofshow: False
 flaghasschedule: False
@@ -249,3 +271,4 @@ flaghasvisiting: False
 flaghasteam: False
 flaghasattendeeguide: False
 flaghasbadgeflair: False
+flaghashealth: True
