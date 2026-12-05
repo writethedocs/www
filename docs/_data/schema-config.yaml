@@ -87,6 +87,8 @@ flaghasfood: bool(required=False)
 flaghasvisiting: bool(required=False)
 flaghasattendeeguide: bool(required=False)
 flaghasteam: bool(required=False)
+flaghasprogram: bool(required=False)
+flaghashealth: bool(required=False)
 
 ---
 

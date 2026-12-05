@@ -246,6 +246,7 @@ flagcfp: True
 flagticketsonsale: True
 flagsoldout: False
 flagscheduleincomplete: True
+flaghasprogram: True  # show the Program menu before speakers and schedule
 flagspeakersannounced: False
 flagrunofshow: False
 flaghasschedule: False
@@ -268,3 +269,4 @@ flaghasvisiting: False
 flaghasteam: False
 flaghasattendeeguide: False
 flaghasbadgeflair: False
+flaghashealth: True

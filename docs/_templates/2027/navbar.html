@@ -6,10 +6,12 @@
   screens.
 
   An item, or a whole dropdown, with `show` appears only when that's true,
-  usually a flag from the conference's config. The visiting, attendee guide
-  and team pages join the menu once they're refreshed for the year, and
-  Convince Your Manager with the ticket sale. The schedule, grants and
-  volunteer pages say what's coming until their content is ready. `page` is relative to the conference, so "cfp" is
+  usually a flag from the conference's config. The logistics pages join the
+  menu with the attendee guide, the health policy also with `flaghashealth`,
+  the program with `flaghasprogram` (its event pages are ready) or the
+  speakers or schedule,
+  the grants and volunteer pages with their forms, and Convince Your Manager
+  with the ticket sale. `page` is relative to the conference, so "cfp" is
   conf/<city>/<year>/cfp.
 
   Import it with the page's context, which holds the conference's config:
@@ -17,8 +19,8 @@
 -#}
 
 {%- set menu = [
-  {'text': 'Program', 'page': 'schedule', 'children': [
-    {'text': 'Schedule', 'page': 'schedule'},
+  {'text': 'Program', 'page': 'schedule', 'show': flaghasprogram or flagspeakersannounced or flaghasschedule, 'children': [
+    {'text': 'Schedule', 'page': 'schedule', 'show': flaghasprogram or flaghasschedule},
     {'text': 'Speakers', 'page': 'speakers', 'show': flagspeakersannounced},
     {'text': 'Call for Proposals', 'page': 'cfp', 'show': flagcfp},
     {'text': 'Community Day', 'page': 'community-day', 'show': flaghascommunityday},
@@ -32,7 +34,7 @@
   {'text': 'Tickets', 'page': 'tickets', 'children': [
     {'text': 'Tickets', 'page': 'tickets'},
     {'text': 'Virtual Attendance', 'page': 'virtual'},
-    {'text': 'Opportunity Grants', 'page': 'opportunity-grants'},
+    {'text': 'Opportunity Grants', 'page': 'opportunity-grants', 'show': grants.url},
     {'text': 'Convince Your Manager', 'page': 'convince-your-manager', 'show': flagticketsonsale},
   ]},
   {'text': 'About', 'page': 'about', 'children': [
@@ -40,8 +42,8 @@
     {'text': 'Venue', 'page': 'venue'},
     {'text': 'Visiting ' ~ city, 'page': 'visiting', 'show': flaghasvisiting and not flagisvirtual},
     {'text': 'Attendee Guide', 'page': 'attendee-guide', 'show': flaghasattendeeguide and not flagisvirtual},
-    {'text': 'Volunteer Info', 'page': 'volunteer', 'show': not flagisvirtual},
-    {'text': 'Health and Safety Policy', 'page': 'health', 'show': not flagisvirtual},
+    {'text': 'Volunteer Info', 'page': 'volunteer', 'show': volunteer.get('form_url') and not flagisvirtual},
+    {'text': 'Health and Safety Policy', 'page': 'health', 'show': (flaghashealth or flaghasattendeeguide) and not flagisvirtual},
     {'text': 'Code of Conduct', 'page': 'code-of-conduct'},
     {'text': 'Meet the Team', 'page': 'team', 'show': flaghasteam},
     {'text': 'Contact us', 'page': 'contact'},
