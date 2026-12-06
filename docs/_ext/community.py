@@ -19,7 +19,7 @@ from functools import partial
 from sphinx.errors import ConfigError
 from sphinx.util import logging
 
-from .core import expand_conference_days
+from .core import expand_conference_config
 from .utils import conference_config_path, load_yaml
 
 DATA_FILE = '_data/community.yaml'
@@ -98,7 +98,7 @@ def conference_summary(shortcode, year, srcdir='.'):
         return None
     config = load_yaml(config_file)
     # Derive the dates from the list of days, as conference pages do.
-    expand_conference_days(config, config_file, int(year))
+    expand_conference_config(config, config_file, int(year))
     root = f'conf/{shortcode}/{year}'
     news = f'{root}/news/index'
     if not any(os.path.exists(os.path.join(srcdir, news + ext)) for ext in ('.rst', '.md')):

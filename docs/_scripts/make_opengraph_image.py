@@ -31,7 +31,7 @@ HEADERS = DOCS / "_static/conf/images/headers"
 
 sys.path.append(str(DOCS))
 
-from _ext.core import expand_conference_days  # noqa: E402
+from _ext.core import expand_conference_config  # noqa: E402
 
 FONT_CACHE = Path.home() / ".cache/writethedocs-fonts"
 FONTS = {
@@ -129,7 +129,7 @@ def main(argv: list[str]) -> int:
     config_path = DOCS / "_data" / f"{args.event}-config.yaml"
     config = yaml.safe_load(config_path.read_text())
     # Derive date.short from the list of days, as the site build does.
-    expand_conference_days(config, str(config_path), int(config["year"]))
+    expand_conference_config(config, str(config_path), int(config["year"]))
     out = args.out or HEADERS / f"{config['shortcode']}-{config['year']}-opengraph.jpg"
     im = draw(config, args.photo, args.tagline)
     im.save(out, quality=85, optimize=True, progressive=True)

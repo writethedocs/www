@@ -34,7 +34,7 @@ about: include('about-details')
 
 cfp: include('cfp-details')
 grants: include('grants-details')
-shirts: include('shirts-details')
+shirts: include('shirts-details', required=False)
 unconf: include('unconf-details')
 # Writing Day until 2026; Community Day from 2027, in writethedocs/www as in the
 # event. A config uses one or the other.
@@ -81,6 +81,10 @@ flaghasteam: bool(required=False)
 
 ---
 
+# Dates are written 2027-01-18, and print as "January 18, 2027". Something
+# that has no day yet is a month, written 2026-12, and prints as "December 2026".
+month: regex('^[0-9]{4}-[0-9]{2}$', name='month, like 2026-12')
+
 photo-default:
   default: any(str, list)
   index: any(str, list, required=False)
@@ -125,7 +129,7 @@ price2:
   tickets: int(required=False)
 
 date-details:
-  tickets_live: str()
+  tickets_live: include('month')
   ends: day(required=False)
   # The date of the first of the days, e.g. 2027-05-01, and the days in order,
   # one per calendar day. Dates and weekdays come from these.
@@ -213,28 +217,28 @@ share:
 
 cfp-details:
   url: str(required=True)
-  opens: str(required=False)
-  ends: str(required=True)
-  notification: str(required=True)
-  schedule_announced: str(required=False)
-  confirm_by: str(required=False)
-  video_by: str(required=False)
-  slides_by: str(required=False)
-  info_by: str(required=False)
-  speaker_tickets_by: str(required=False)
-  gifts_by: str(required=False)
+  opens: include('month', required=False)
+  ends: day()
+  notification: day()
+  schedule_announced: any(day(), include('month'), required=False)
+  confirm_by: day(required=False)
+  video_by: day(required=False)
+  slides_by: day(required=False)
+  info_by: day(required=False)
+  speaker_tickets_by: day(required=False)
+  gifts_by: day(required=False)
   preview: str(required=False)
 
 grants-details:
   url: str(required=True)
-  opens: str(required=False)
-  ends: str(required=True)
-  notification: str(required=True)
+  opens: include('month', required=False)
+  ends: day()
+  notification: day()
   total: str(required=False)
 
 shirts-details:
   url: str(required=True)
-  ends: str(required=True)
+  ends: day()
 
 unconf-details:
   url: str(required=True)
@@ -254,7 +258,7 @@ attendee_guide-details:
 writing_day-details:
   url: str(required=False)
   git_signup_url: str(required=False)
-  project_deadline: str(required=False)
+  project_deadline: day(required=False)
   sponsor: str(required=False)  # name of an entry in the sponsors block
 
 hike-details:
@@ -274,6 +278,6 @@ qa-details:
 
 volunteer-details:
   form_url: str(required=False)
-  opens: str(required=False)
-  applications_close: str(required=False)
-  schedule_signup_close: str(required=False)
+  opens: include('month', required=False)
+  applications_close: day(required=False)
+  schedule_signup_close: day(required=False)

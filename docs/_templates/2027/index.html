@@ -36,7 +36,7 @@
         {% if not flagspeakersannounced %}
         <li>
           {# Talks are announced shortly after speakers hear back, so show the month. #}
-          <span class="key-date">{{ cfp.notification.split(' ')[0] }}</span>
+          <span class="key-date">{{ cfp.notification.month }}</span>
           Talks announced
         </li>
         {% endif %}

@@ -24,11 +24,11 @@ Each individual must volunteer for two or more 3-4 hour shifts and receives a **
     </li>
     {%- endif %}
     <li>
-      <span class="key-date">{{ volunteer.applications_close }}</span>
+      <span class="key-date">{{ volunteer.applications_close|without_year }}</span>
       Volunteer applications close
     </li>
     <li>
-      <span class="key-date">{{ volunteer.schedule_signup_close }}</span>
+      <span class="key-date">{{ volunteer.schedule_signup_close|without_year }}</span>
       Volunteer schedule sign up closes
     </li>
     <li>

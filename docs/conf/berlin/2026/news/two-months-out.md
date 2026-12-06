@@ -46,7 +46,7 @@ See the [Writing Day page](https://www.writethedocs.org/conf/{{shortcode}}/{{yea
 
 ## Sign up to volunteer
 
-Volunteers help the conference run smoothly and receive a **free ticket** in exchange for two or more 3-4 hour shifts. Volunteer applications close on **{{ volunteer.applications_close }}**. Visit our [Volunteer page](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/volunteer/) to learn more and sign up.
+Volunteers help the conference run smoothly and receive a **free ticket** in exchange for two or more 3-4 hour shifts. Volunteer applications close on **{{ volunteer.applications_close|without_year }}**. Visit our [Volunteer page](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/volunteer/) to learn more and sign up.
 
 ## Welcome Reception
 

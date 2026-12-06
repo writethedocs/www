@@ -42,16 +42,16 @@ sponsorship:
 # Provisional dates below mirror the 2026 timeline shifted to the 2027 conference dates.
 grants:
   url: ""
-  opens: 'December 2026'
-  ends: 'February 4, 2027'
-  notification: 'February 13, 2027'
+  opens: 2026-12
+  ends: 2027-02-04
+  notification: 2027-02-13
 
 shirts:
   url: https://shirt.writethedocs.org/
-  ends: "May 31, 2027"
+  ends: 2027-05-31
 
 date: # how do we handle these? human readable would be nice.
-  tickets_live: "December 2026"
+  tickets_live: 2026-12
 
   # The conference days in order, one per calendar day from starts. The
   # dates, weekdays, titles and icons are derived, so only the
@@ -117,13 +117,13 @@ about:
 
 cfp:
   url: "https://pretalx.com/wtd-portland-2027/cfp" # Approx 9 weeks to submit
-  opens: "November 2026"                           # Mid November
-  ends: "January 18, 2027"                         # (Mon) 2 weeks to review
-  notification: "February 1, 2027"                 # (Mon) 13 weeks to write and prepare
-  schedule_announced: "March 2027"                 # about 4.5 weeks after notification, for confirmations
-  speaker_tickets_by: April 5, 2027                # (Mon) Approx 4 weeks before
-  video_by: "April 5, 2027"                        # (Mon) Upload date for recorded talks (remote speakers)
-  slides_by: "April 26, 2027"                      # (Mon) 1 week before
+  opens: 2026-11                                   # Mid November
+  ends: 2027-01-18                                 # (Mon) 2 weeks to review
+  notification: 2027-02-01                         # (Mon) 13 weeks to write and prepare
+  schedule_announced: 2027-03                      # about 4.5 weeks after notification, for confirmations
+  speaker_tickets_by: 2027-04-05                   # (Mon) Approx 4 weeks before
+  video_by: 2027-04-05                             # (Mon) Upload date for recorded talks (remote speakers)
+  slides_by: 2027-04-26                            # (Mon) 1 week before
 
 unconf:
   url: ""
@@ -147,12 +147,12 @@ qa:
 
 community_day:
   url: ""
-  project_deadline: "April 21, 2027"
+  project_deadline: 2027-04-21
 
 volunteer:
-  opens: "December 2026"
-  applications_close: "February 12"
-  schedule_signup_close: "March 26"
+  opens: 2026-12
+  applications_close: 2027-02-12
+  schedule_signup_close: 2027-03-26
 
 hike:
   register_url: "https://ti.to/writethedocs/write-the-docs-portland-2027/with/hike-ticket"

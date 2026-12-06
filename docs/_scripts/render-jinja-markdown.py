@@ -14,7 +14,7 @@ from jinja2 import Environment, StrictUndefined
 
 sys.path.append(str(Path(__file__).resolve().parents[1]))
 
-from _ext.core import expand_conference_days  # noqa: E402
+from _ext.core import expand_conference_config  # noqa: E402
 
 
 def load_yaml_config(config_path: Path) -> dict:
@@ -24,7 +24,7 @@ def load_yaml_config(config_path: Path) -> dict:
     if not isinstance(data, dict):
         raise ValueError(f"Expected a mapping in config YAML: {config_path}")
     # Derive date.talk_days, date.hike and so on, as the site build does.
-    expand_conference_days(data, str(config_path), int(data.get("year", 0)))
+    expand_conference_config(data, str(config_path), int(data.get("year", 0)))
     return data
 
 

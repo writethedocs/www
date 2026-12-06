@@ -229,8 +229,7 @@ The items in the general conference config file are:
     * ``ends``: the last day of the conference as a date, e.g. ``2027-05-04``.
       Taken from the last of ``days`` when left out.
       The site switches to post-conference mode the day after.
-    * ``tickets_live``: a human readable date to indicate the month when tickets go on sale,
-      e.g. ``January 2020``.
+    * ``tickets_live``: the month when tickets go on sale, e.g. ``2026-12``.
     * ``starts``: the date of the first of the ``days``, e.g.
       ``2027-05-01``.
     * ``days``: the conference days, in order, one per calendar day starting
@@ -284,14 +283,18 @@ The items in the general conference config file are:
     * ``projector_ratio``: the ratio for the projector, e.g. ``16:9``.
 * ``cfp``: call for papers details. Contains:
     * ``url``: the URL to a google form with the CFP.
-    * ``ends``: a human readable date of when the CFP ends,
-      e.g. ``31 January, 2020``.
-    * ``opens``: a human readable month in which the CFP opens, e.g.
-      ``November 2026``. Shown in the key dates until the CFP is open.
-    * ``notification``: a human readable date of when accepted speakers
-      will be notified.
-    * ``schedule_announced``: a human readable date or month for the schedule
-      announcement, e.g. ``March 2027``.
+    * ``ends``: the date the CFP ends, e.g. ``2027-01-18``.
+    * ``opens``: the month in which the CFP opens, e.g. ``2026-11``. Shown
+      in the key dates until the CFP is open.
+    * ``notification``: the date accepted speakers will be notified.
+    * ``schedule_announced``: the date or month of the schedule
+      announcement, e.g. ``2027-03``.
+
+Dates in the config, here and under ``grants``, ``volunteer``, ``shirts`` and
+the like, are written as ``2027-01-18``, and pages show them as
+``January 18, 2027``. For something that has no day yet, such as when a form
+opens, write the month as ``2026-12``, shown as ``December 2026``. To leave
+out the year on a page, use ``{{ '{{' }} cfp.ends|without_year {{ '}}' }}``.
 
 The file also includes a few true/false flags. Some of these don't change
 as the conference is being planned. These are:

@@ -40,13 +40,13 @@ def find_sponsor(sponsors, name):
     raise ValueError(f'No sponsor named {name!r} in the sponsors block')
 
 
-def before_month(date_str):
+def before_month(config_date):
     """
-    Return True if the build date falls before the month of ``date_str``
-    (for example "February 1, 2027"), so pages can hide content once that
-    month starts. Only takes effect when the site is rebuilt.
+    Return True if the build date falls before the month of a date from
+    the config (for example ``cfp.ends``), so pages can hide content once
+    that month starts. Only takes effect when the site is rebuilt.
     """
-    date = datetime.datetime.strptime(date_str, '%B %d, %Y').date()
+    date = config_date.date
     today = datetime.date.today()
     return (today.year, today.month) < (date.year, date.month)
 

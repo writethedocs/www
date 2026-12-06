@@ -22,8 +22,8 @@ Sign up to be a volunteer
 
 **Timeline:**
 
-- **Now-{{ volunteer.applications_close }}**: Volunteer applications open
-- **{{ volunteer.applications_close }}-{{ volunteer.schedule_signup_close }}**: Volunteer schedule sign up open
+- **Now-{{ volunteer.applications_close|without_year }}**: Volunteer applications open
+- **{{ volunteer.applications_close|without_year }}-{{ volunteer.schedule_signup_close|without_year }}**: Volunteer schedule sign up open
 - **End of March**: Volunteer schedule emailed
   
 ## Volunteer Roles

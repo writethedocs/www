@@ -25,8 +25,8 @@ Sign up to be a volunteer
 
 **Timeline:**
 
-- **{% if volunteer.form_url %}Now{% else %}Soon{% endif %}-{{ volunteer.applications_close }}**: Volunteer applications open
-- **{{ volunteer.applications_close }}-{{ volunteer.schedule_signup_close }}**: Volunteer schedule sign up open
+- **{% if volunteer.form_url %}Now{% else %}Soon{% endif %}-{{ volunteer.applications_close|without_year }}**: Volunteer applications open
+- **{{ volunteer.applications_close|without_year }}-{{ volunteer.schedule_signup_close|without_year }}**: Volunteer schedule sign up open
   
 ## Volunteer Roles
 

@@ -66,6 +66,62 @@ def format_days(first, last, month='%B'):
     return '%s-%s' % (format_day(first, month), format_day(last, month))
 
 
+class ConfigDate(str):
+    """
+    A date in a conference config, written ``2027-01-18``, or a month, written
+    ``2026-12`` for something that has no day yet.
+
+    It prints the way the site writes dates, ``January 18, 2027`` or
+    ``December 2026``, so pages use it as text. Code that needs the date
+    itself reads ``date`` (the first of the month, for a month), and ``month``
+    is the month's name.
+    """
+
+    def __new__(cls, value):
+        if isinstance(value, str):
+            day = datetime.strptime(value, '%Y-%m').date()
+            text = day.strftime('%B %Y')
+        else:
+            day = value
+            text = '%s, %d' % (format_day(day), day.year)
+        self = super().__new__(cls, text)
+        self.value = value
+        self.date = day
+        self.month = day.strftime('%B')
+        return self
+
+    def __getnewargs__(self):
+        return (self.value,)
+
+
+def expand_config_dates(data):
+    """
+    Turn the dates written in a config's sections (``cfp.ends``,
+    ``grants.notification``, ``date.tickets_live``...) into ``ConfigDate``.
+    The days of the conference itself, ``date.starts`` and ``date.ends``,
+    stay plain dates.
+    """
+    for name, section in data.items():
+        if not isinstance(section, dict):
+            continue
+        for key, value in section.items():
+            if name == 'date' and key in ('starts', 'ends'):
+                continue
+            is_month = isinstance(value, str) and re.fullmatch(r"[0-9]{4}-[0-9]{2}", value)
+            if is_month or isinstance(value, datetime_date):
+                section[key] = ConfigDate(value)
+
+
+def expand_conference_config(data, page, year):
+    """
+    Fill in what pages need that a conference's config doesn't spell out:
+    its dates as text, and everything about its days. Anything that loads
+    a config for its pages calls this.
+    """
+    expand_config_dates(data)
+    expand_conference_days(data, page, year)
+
+
 def expand_conference_days(data, page, year):
     """
     Fill in everything pages need about the days listed under ``date.days``.
@@ -182,7 +238,7 @@ def load_conference_context_from_yaml(shortcode, year, year_str, page):
     """
     data = {}
     data.update(load_yaml_log_error(page, conference_config_path(shortcode, year)))
-    expand_conference_days(data, page, year)
+    expand_conference_config(data, page, year)
 
     # Single source for the conference home-page social/meta description (2026
     # onwards), so the same sentence doesn't have to be copy-pasted into the

@@ -99,16 +99,16 @@ sponsorship:
 
 grants:
   url: "https://docs.google.com/forms/d/e/1FAIpQLSctdb3MT_MvB1x_o8iKKhp_xik8YXDLVCnnDT_tv2k2LPlrJg/viewform?usp=dialog"
-  ends: 'February 5, 2026'
-  notification: 'February 14, 2026'
+  ends: 2026-02-05
+  notification: 2026-02-14
   total: "$3,500"
 
 shirts:
   url: https://shirt.writethedocs.org/
-  ends: "May 31, 2026"
+  ends: 2026-05-31
 
 date: # how do we handle these? human readable would be nice.
-  tickets_live: "December 2025"
+  tickets_live: 2025-12
 
   # The conference days in order, one per calendar day from starts. The
   # dates, weekdays, titles and icons are derived, so only the
@@ -148,11 +148,11 @@ about:
 
 cfp:
   url: "https://pretalx.com/wtd-portland-2026/cfp" # Open mid November, approx 12 weeks to submit
-  ends: "January 19, 2026"                         # (Mon) 1 week, to review. It'll take a little longer to announce
-  notification: "February 2, 2026"                 # (Mon) 8 weeks to write and prepare
-  speaker_tickets_by: April 2, 2026               # (Mon) Approx 3 weeks before
-  video_by: "April 9, 2026"                        # Upload date for recorded talks (remote speakers)
-  slides_by: "April 27, 2026"                      # (Mon) 2 weeks before
+  ends: 2026-01-19                                 # (Mon) 1 week, to review. It'll take a little longer to announce
+  notification: 2026-02-02                         # (Mon) 8 weeks to write and prepare
+  speaker_tickets_by: 2026-04-02                  # (Mon) Approx 3 weeks before
+  video_by: 2026-04-09                             # Upload date for recorded talks (remote speakers)
+  slides_by: 2026-04-27                            # (Mon) 2 weeks before
   preview: "https://writethedocs-www--2552.org.readthedocs.build/conf/portland/2026/schedule/"
 
 unconf:
@@ -171,13 +171,13 @@ qa:
 
 writing_day:
   url: "https://docs.google.com/forms/d/e/1FAIpQLSfr5-2yJOFVjYLA2jaik8nP17nxm3fKDX6GA64SAyC14uKr1Q/viewform?usp=header"
-  project_deadline: "April 22, 2026"
+  project_deadline: 2026-04-22
   sponsor: stainless
 
 volunteer:
   form_url: "https://docs.google.com/forms/d/e/1FAIpQLSeJvA3uhXDuFsl_kFYWyTyTIyYs6ItHMPspOVq_iSlIloFo6g/viewform?usp=sharing&ouid=109538527958730243648"
-  applications_close: "February 13"
-  schedule_signup_close: "March 27"
+  applications_close: 2026-02-13
+  schedule_signup_close: 2026-03-27
 
 hike:
   register_url: "https://ti.to/writethedocs/write-the-docs-portland-2026/with/hike-ticket"
