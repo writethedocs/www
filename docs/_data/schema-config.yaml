@@ -90,8 +90,8 @@ flaghasteam: bool(required=False)
 month: regex('^[0-9]{4}-[0-9]{2}$', name='month, like 2026-12')
 
 photo-default:
-  default: any(str, list)
-  index: any(str, list, required=False)
+  default: list(str(), min=1)
+  index: list(str(), required=False)
   album: str(required=False)
 
 videos-details:
@@ -200,7 +200,7 @@ about-details:
   venue: str()
   venue_address: str()
   venue_map_url: str(required=False)
-  attendees: any(int(), str())
+  attendees: int()
   mainroom: str()
   unconfroom: str(required=False)
   job_fair_room: str(required=False)
