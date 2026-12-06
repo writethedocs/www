@@ -131,12 +131,12 @@ def expand_conference_days(data, page, year):
     date['main'] = '**%s, %d**' % (format_days(first, date['ends']), year)
     date['month'] = first.strftime('%B')
     if talk_days:
-        date.setdefault('conference', {
+        date['conference'] = {
             'event': 'Speaker Talks',
             'date': format_days(talk_days[0]['day'], talk_days[-1]['day']),
             'summary': CONFERENCE_SUMMARY,
             'icon': TALKS_ICON,
-        })
+        }
     # The index page's cards: each day that isn't a talk day, then the talk
     # days as one card. A conference with only talk days gets a card for each.
     other_days = [day for day in days if day['kind'] != 'talks']

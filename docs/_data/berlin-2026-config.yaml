@@ -139,12 +139,6 @@ date: # how do we handle these? human readable would be nice.
       summary: And the conference goes on! More talks and unconference today!
       hours: 10:00-17:00
       icon: conversation
-  # The index page shows the talk days with the month abbreviated.
-  conference:
-    event: Speaker Talks
-    date: Sep 7-8
-    summary: The main days of the conference. Listen to a diverse panel of speakers share their insights and experience.
-    icon: conference
 
 about:
   attendees: 200

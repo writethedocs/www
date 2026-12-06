@@ -131,8 +131,6 @@ price2:
 date-details:
   tickets_live: str()
   ends: day(required=False)
-  # Derived from the talk days; set it only to override them.
-  conference: include('day-details', required=False)
   # The date of the first of the days, e.g. 2027-05-01, and the days in order,
   # one per calendar day. Dates and weekdays come from these.
   starts: day()
@@ -154,20 +152,6 @@ conference-day:
   unconference: str(required=False)
   social: str(required=False)
   job_fair: str(required=False)
-
-day-details:
-  event: str(required=False)
-  date: str()
-  summary: str(required=False)
-  icon: str(required=False)
-  dotw: str(required=False)
-  writing_day_time: str(required=False)
-  community_day_time: str(required=False)
-  talk_time: str(required=False)
-  unconference_time: str(required=False)
-  reception_time: str(required=False)
-  job_fair_time: str(required=False)
-  social_time: str(required=False)
 
 sponsorship-details:
   first_draft: include('price2', required=False)
