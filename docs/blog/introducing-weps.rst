@@ -57,18 +57,24 @@ from the perspective of someone proposing a WEP:
 #. Talk to people about your idea, and get feedback from other community members
 #. Draft and submit a Pull Request on the WEP GitHub Repository, which submits the WEP as a **draft**
 #. The **WEP team** then reviews the Draft WEP to make sure it falls within the WEP guidelines:
-    * Is the WEP well-formed? Does it have all the required sections?
-    * Is the WEP specific enough that the outcome of approving it is clear?
-    * Is the proposed change within the scope of the WEP process?
+
+   * Is the WEP well-formed? Does it have all the required sections?
+   * Is the WEP specific enough that the outcome of approving it is clear?
+   * Is the proposed change within the scope of the WEP process?
+
 #. After the WEP team accepts the draft, it is now **ready-for-discussion**.
 #. The WEP team then sets a deadline for discussion, currently 30 days, for community feedback and review
 #. Once the WEP is **ready-for-discussion** and has a deadline, the Core Ops team announce the WEP in a few defined channels, where interested community members can subscribe
-    * The ``WEP-announcements`` Slack channel 
-    * The ``WEP-announcements`` Email list
+
+   * The ``WEP-announcements`` Slack channel 
+   * The ``WEP-announcements`` Email list
+
 #. During this month-long period, the WEP is updated based on incoming feedback, and the community works towards a consensus on the proposed change
 #. At the deadline, the Core Ops team determines if consensus has been reached
-    * If there is consensus, the WEP is **Accepted**, it will be implemented as specified
-    * If there is no consensus, the WEP is either **Rejected** or **Extended** for another month. Extension is available when it seems further activity could lead to consensus.
+
+   * If there is consensus, the WEP is **Accepted**, it will be implemented as specified
+   * If there is no consensus, the WEP is either **Rejected** or **Extended** for another month. Extension is available when it seems further activity could lead to consensus.
+
 #. Once the WEP decision is made, another announcement is sent to the defined announcement channels
 
 Get involved

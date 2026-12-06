@@ -76,7 +76,8 @@ General questions resource
 **Education**
 
 * What formal education do you have?
-       * Would you consider pursuing more formal education?
+
+  * Would you consider pursuing more formal education?
 
 * Where have you learned the skills that you use for your work?
 
@@ -85,8 +86,9 @@ General questions resource
 * What is the story of your career so far?
 
 * What other jobs have you had?
-    * How has that experience influenced your work now?    
-    * How long did it take between learning you wanted to become a tech writer and getting that first job?
+
+  * How has that experience influenced your work now?    
+  * How long did it take between learning you wanted to become a tech writer and getting that first job?
 
 * Do you see yourself remaining in this field long-term?
 
@@ -97,17 +99,22 @@ General questions resource
 * How long have you worked as a tech writer?
 
 * What are your responsibilities?
-    * Have they changed since you first started?
+
+  * Have they changed since you first started?
 
 * How much creative control do you have when creating documentation?
-    * Do you have the freedom to experiment with processes?
-        * Is this typical in the domain you work in?
+
+  * Do you have the freedom to experiment with processes?
+
+    * Is this typical in the domain you work in?
 
 * How collaborative is your work?
-    * Do you work with other writers?
+
+  * Do you work with other writers?
 
 * What tools and techniques do you regularly use?
-    * Did you learn these before or after starting?
+
+  * Did you learn these before or after starting?
     
 * Is the nature of your work consistent or do you find yourself considering new challenges regularly?
 

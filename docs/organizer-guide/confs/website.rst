@@ -224,69 +224,74 @@ The items in the general conference config file are:
           link: http://www.example.com
 
 * ``date``: the conference dates and days. Contains:
-    * ``main``: the human readable conference dates and location,
-      e.g. ``"**May 3-5, 2020, in Portland, Oregon**"``.
-    * ``short``: the short human readable dates, e.g. ``May 3-5, 2020``.
-    * ``ends``: the last day of the conference as a date, e.g. ``2027-05-04``.
-      Taken from the last of ``days`` when left out.
-      The site switches to post-conference mode the day after.
-    * ``tickets_live``: a human readable date to indicate the month when tickets go on sale,
-      e.g. ``January 2020``.
-    * ``month``: the month in which the conference is held, e.g. ``May``.
-    * ``starts``: the date of the first of the ``days``, e.g.
-      ``2027-05-01``.
-    * ``days``: the conference days, in order, one per calendar day starting
-      on ``starts``. Each day has a ``kind``: ``talks`` for a day of
-      talks, or a name of its own for any other day, such as ``hike`` or
-      ``community_day``. The schedule YAML lists the same days in the
-      same order, each with its ``kind`` and its ``sessions``. Optional keys:
 
-        * ``summary``: a human readable summary of the event that day.
-        * ``event``: the title shown on the index page. Defaults to the kind
-          spelled out (``Community Day``), or ``Conference Day 1`` and so on
-          for talk days.
-        * ``icon``: the icon shown on the index page, e.g. ``hike``,
-          ``writing``, ``conference`` or ``conversation``. Defaults to the
-          icon named after the kind, or else the conference icon. The file
-          ``_static/conf/images/icons/<icon>-<color>.svg`` must exist for
-          the conference ``color``.
-        * Times shown before the full schedule is published, as needed:
-          ``hours``, ``unconference``, ``social``, ``reception`` and
-          ``job_fair``.
+  * ``main``: the human readable conference dates and location,
+    e.g. ``"**May 3-5, 2020, in Portland, Oregon**"``.
+  * ``short``: the short human readable dates, e.g. ``May 3-5, 2020``.
+  * ``ends``: the last day of the conference as a date, e.g. ``2027-05-04``.
+    Taken from the last of ``days`` when left out.
+    The site switches to post-conference mode the day after.
+  * ``tickets_live``: a human readable date to indicate the month when tickets go on sale,
+    e.g. ``January 2020``.
+  * ``month``: the month in which the conference is held, e.g. ``May``.
+  * ``starts``: the date of the first of the ``days``, e.g.
+    ``2027-05-01``.
+  * ``days``: the conference days, in order, one per calendar day starting
+    on ``starts``. Each day has a ``kind``: ``talks`` for a day of
+    talks, or a name of its own for any other day, such as ``hike`` or
+    ``community_day``. The schedule YAML lists the same days in the
+    same order, each with its ``kind`` and its ``sessions``. Optional keys:
 
-      The site derives the weekday (``dotw``), the display date (``May 3``),
-      the combined ``conference`` entry for the index page and ``ends`` from
-      the list. Pages refer to days by kind rather than by position, so the
-      same page works for every conference: ``date.hike``,
-      ``date.community_day`` and ``date.talk_days[0]``,
-      ``date.talk_days[1]`` and so on. For example,
-      ``date.talk_days[0].dotw`` is the weekday of the first talk day. The
-      schedule and virtual schedule pages include
-      ``include/schedule-days.md`` and ``include/schedule-days-virtual.md``,
-      which render every day from this list.
+      * ``summary``: a human readable summary of the event that day.
+      * ``event``: the title shown on the index page. Defaults to the kind
+        spelled out (``Community Day``), or ``Conference Day 1`` and so on
+        for talk days.
+      * ``icon``: the icon shown on the index page, e.g. ``hike``,
+        ``writing``, ``conference`` or ``conversation``. Defaults to the
+        icon named after the kind, or else the conference icon. The file
+        ``_static/conf/images/icons/<icon>-<color>.svg`` must exist for
+        the conference ``color``.
+      * Times shown before the full schedule is published, as needed:
+        ``hours``, ``unconference``, ``social``, ``reception`` and
+        ``job_fair``.
 
-      Conferences up to 2026 used positional ``day_one`` to ``day_four``
-      keys, a hand-written ``conference`` entry and ``total_talk_days``
-      instead; from 2027 on, ``days`` is required.
+    The site derives the weekday (``dotw``), the display date (``May 3``),
+    the combined ``conference`` entry for the index page and ``ends`` from
+    the list. Pages refer to days by kind rather than by position, so the
+    same page works for every conference: ``date.hike``,
+    ``date.community_day`` and ``date.talk_days[0]``,
+    ``date.talk_days[1]`` and so on. For example,
+    ``date.talk_days[0].dotw`` is the weekday of the first talk day. The
+    schedule and virtual schedule pages include
+    ``include/schedule-days.md`` and ``include/schedule-days-virtual.md``,
+    which render every day from this list.
+
+    Conferences up to 2026 used positional ``day_one`` to ``day_four``
+    keys, a hand-written ``conference`` entry and ``total_talk_days``
+    instead; from 2027 on, ``days`` is required.
+
 * ``about``: general conference background. Contains:
-    * ``attendees``: the number of attendees.
-    * ``summary``: a summary text for the conference.
-    * ``venue``: a human readable textual description of the venue location.
-    * ``photos``: a link to the conference photos (typically on Flickr).
-    * ``mainroom``: the name of the main room.
-    * ``unconfroom``: the name of the unconference room.
-    * ``job_fair_room``: the location of the job fair.
-    * ``projector_ratio``: the ratio for the projector, e.g. ``16:9``.
+
+  * ``attendees``: the number of attendees.
+  * ``summary``: a summary text for the conference.
+  * ``venue``: a human readable textual description of the venue location.
+  * ``photos``: a link to the conference photos (typically on Flickr).
+  * ``mainroom``: the name of the main room.
+  * ``unconfroom``: the name of the unconference room.
+  * ``job_fair_room``: the location of the job fair.
+  * ``projector_ratio``: the ratio for the projector, e.g. ``16:9``.
+
 * ``cfp``: call for papers details. Contains:
-    * ``url``: the URL to a google form with the CFP.
-    * ``ends``: a human readable date of when the CFP ends,
-      e.g. ``31 January, 2020``.
-    * ``opens``: a human readable month in which the CFP opens, e.g.
-      ``November 2026``. Shown in the key dates until the CFP is open.
-    * ``notification``: a human readable date of when accepted speakers
-      will be notified.
-    * ``schedule_announced``: a human readable date or month for the schedule
-      announcement, e.g. ``March 2027``.
+
+  * ``url``: the URL to a google form with the CFP.
+  * ``ends``: a human readable date of when the CFP ends,
+    e.g. ``31 January, 2020``.
+  * ``opens``: a human readable month in which the CFP opens, e.g.
+    ``November 2026``. Shown in the key dates until the CFP is open.
+  * ``notification``: a human readable date of when accepted speakers
+    will be notified.
+  * ``schedule_announced``: a human readable date or month for the schedule
+    announcement, e.g. ``March 2027``.
 
 The file also includes a few true/false flags. Some of these don't change
 as the conference is being planned. These are:
@@ -333,10 +338,11 @@ Each talk has the following attributes:
 * ``year``: the year the talk was given, used for videos
 * ``youtubeId``: the Youtube ID of the talk video, if published already
 * ``speakers``: the speaker(s) for the talk, in a list of speakers with keys:
-    * ``name``: full name of the speaker
-    * ``slug``: slug of the speaker
-    * ``twitter``: Twitter username
-    * ``website``: URL of the speaker's website
+
+  * ``name``: full name of the speaker
+  * ``slug``: slug of the speaker
+  * ``twitter``: Twitter username
+  * ``website``: URL of the speaker's website
 
 
 Schedule file

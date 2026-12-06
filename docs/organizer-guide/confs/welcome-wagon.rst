@@ -31,21 +31,28 @@ Events
 These are the Welcome Wagon events that you will coordinate and run at the Write the Docs conference.
 
 * Meet and Greet
-   * What: A short introduction to the Welcome Wagon and reviews how to get the most out of the conference with first-time attendees.
-   * Where: In a space close to the Opening Reception, but not in the same room (so you don’t have to shout over the party). For example, at the Portland WTD, the Meet and Greet happens in the Crystal Ballroom while the Opening Reception happens downstairs in Lola’s room. In Prague, the Meet and Greet happens in the foyer in front of the cloakroom, while the Opening Reception happens upstairs.
-   * When: The beginning of the Opening Reception.
+
+  * What: A short introduction to the Welcome Wagon and reviews how to get the most out of the conference with first-time attendees.
+  * Where: In a space close to the Opening Reception, but not in the same room (so you don’t have to shout over the party). For example, at the Portland WTD, the Meet and Greet happens in the Crystal Ballroom while the Opening Reception happens downstairs in Lola’s room. In Prague, the Meet and Greet happens in the foyer in front of the cloakroom, while the Opening Reception happens upstairs.
+  * When: The beginning of the Opening Reception.
+
 * Venue tour
-   * What: This is a tour of the venue so first-timers can find their way around.
-   * Where: Meet in a central place, like near the registration table.
-   * When: The first morning of the conference, about 30 minutes before the opening remarks.
+
+  * What: This is a tour of the venue so first-timers can find their way around.
+  * Where: Meet in a central place, like near the registration table.
+  * When: The first morning of the conference, about 30 minutes before the opening remarks.
+
 * Unconference (Optional)
-   * What: Schedule an unconference for any first-time attendees who missed the Meet and Greet. For smaller conferences, consider this event optional; if attendance in venue tours is low, then you may want to skip this and make yourself available for questions in a high-traffic area instead.
-   * Where: Any unconference table.
-   * When: First unconference session available on the first day of the conference.
+
+  * What: Schedule an unconference for any first-time attendees who missed the Meet and Greet. For smaller conferences, consider this event optional; if attendance in venue tours is low, then you may want to skip this and make yourself available for questions in a high-traffic area instead.
+  * Where: Any unconference table.
+  * When: First unconference session available on the first day of the conference.
+
 * Check-in
-   * What: This event is a short meetup in the morning on the second day of the conference to check in with first-time attendees.
-   * Where: Someplace visible to arriving attendees, such as near the registration desk.
-   * When: The second morning of the conference, about 30 minutes before the first talk.
+
+  * What: This event is a short meetup in the morning on the second day of the conference to check in with first-time attendees.
+  * Where: Someplace visible to arriving attendees, such as near the registration desk.
+  * When: The second morning of the conference, about 30 minutes before the first talk.
 
 What do I need to do before the conference?
 -------------------------------------------
@@ -53,11 +60,15 @@ What do I need to do before the conference?
 * Get access to the WTD Trello board, and add cards to track Welcome Wagon tasks.
 * Decide the time and place for all Welcome Wagon events.
 * Submit pull requests to the `writethedocs/www GitHub repo <https://github.com/writethedocs/www>`_ to update the conference website information.
-   * Change the locations, dates, and times for Welcome Wagon events in the Welcome Wagon guide.
-   * Add Welcome Wagon events to the main conference schedule.
+
+  * Change the locations, dates, and times for Welcome Wagon events in the Welcome Wagon guide.
+  * Add Welcome Wagon events to the main conference schedule.
+
 * Contact the WTD communications team and ask them to include links to the Welcome Wagon info in conference emails.
-   * Something new to try: ask the WTD team if a checkbox field could be added to WTD registration, which attendees can select if they are first-time attendees. Get the list of first-time attendees, and send them an email about Welcome Wagon events.
-   * If the above isn’t an option, ask the WTD team if one of the conference newsletters could be focused on Welcome Wagon events.
+
+  * Something new to try: ask the WTD team if a checkbox field could be added to WTD registration, which attendees can select if they are first-time attendees. Get the list of first-time attendees, and send them an email about Welcome Wagon events.
+  * If the above isn’t an option, ask the WTD team if one of the conference newsletters could be focused on Welcome Wagon events.
+
 * Maintain a presence in the #wtd-conferences, #welcomewagon, and city-specific Slack channel.
 * Coordinate with the design team to print Welcome Wagon signs that reflect the dates and times of each Welcome Wagon event.
 *	Summarize info from the Welcome Wagon guide and prepare notes to have on hand during the Meet and Greet.
