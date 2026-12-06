@@ -170,40 +170,15 @@ body.community {
     background: $white;
     color: $copy-color;
 
-    a:focus-visible,
-    button:focus-visible,
-    input:focus-visible {
-        outline: 3px solid $main-color;
-        outline-offset: 2px;
-    }
-
-    // White outlines on the dark hero, footer and menu.
+    // Keyboard focus outlines come from _conference.scss. White ones on the
+    // dark hero and menu; the footer's are white on every page.
     .community-hero,
-    footer,
     .community-menu {
         a:focus-visible,
         button:focus-visible,
         input:focus-visible {
             outline-color: $white;
         }
-    }
-}
-
-.community-skip-link {
-    position: absolute;
-    top: -100px;
-    left: 16px;
-    z-index: 1100;
-    padding: 8px 16px;
-    border-radius: 6px;
-    background: $community-ink;
-    color: $white;
-    font-weight: $bold;
-
-    &:focus {
-        top: 12px;
-        color: $white;
-        text-decoration: none;
     }
 }
 

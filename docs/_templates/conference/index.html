@@ -17,8 +17,8 @@ section > h1 {
 {% endblock %}
 
 {% block container %}
-<div class="hero" style="background: linear-gradient(rgba({{ rgb }}, 1), rgba({{ rgb }}, 0.8), rgba({{ rgb_contrast }}, 0.8)), url({{ pathto(page_banner, 1) }}), no-repeat;background-position: bottom;background-size: cover;">
-    <nav class="uk-navbar-container uk-container uk-navbar-transparent" uk-navbar="offset: -18">
+<header class="hero" style="background: linear-gradient(rgba({{ rgb }}, 1), rgba({{ rgb }}, 0.8), rgba({{ rgb_contrast }}, 0.8)), url({{ pathto(page_banner, 1) }}), no-repeat;background-position: bottom;background-size: cover;">
+    <nav class="uk-navbar-container uk-container uk-navbar-transparent" uk-navbar="offset: -18" aria-label="Main">
       <div class="uk-navbar-right">
         <button class="uk-navbar-toggle uk-hidden@s"  type="button" uk-navbar-toggle-icon uk-toggle="target: #offcanvas-nav"></button>
         <div id="offcanvas-nav" uk-offcanvas="overlay: true">
@@ -71,12 +71,12 @@ section > h1 {
         </div>
       </div>
     </div>
-  </div><!-- end hero -->
+  </header><!-- end hero -->
 
   {#- role="main", as on the other conference pages, marks the page's content
       for Read the Docs search and the visual diff on pull request previews.
       The hero above holds the menu, so it stays out. #}
-  <div role="main">
+  <div id="main-content" role="main">
 
   {% if flagcancelled %}
 

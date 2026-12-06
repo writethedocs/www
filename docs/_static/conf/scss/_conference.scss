@@ -55,6 +55,55 @@ body h1 {
     font-family: $secondary-font-family;
 }
 
+// Keyboard focus: a solid outline on every link, button and field, white on
+// the dark and coloured bands. UIkit removes the outline from the header
+// menu's items and from buttons, so those are named here to bring it back.
+body a:focus-visible,
+body button:focus-visible,
+body input:focus-visible,
+body .uk-navbar-nav > li > a:focus-visible,
+body .uk-nav li > a:focus-visible,
+body .uk-navbar-toggle:focus-visible,
+body .uk-logo:focus-visible,
+body .uk-button:focus-visible {
+    outline: 3px solid $main-color;
+    outline-offset: 2px;
+}
+
+body .hero,
+body .announcement,
+body footer,
+body .uk-offcanvas-bar {
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    .uk-navbar-nav > li > a:focus-visible,
+    .uk-nav li > a:focus-visible,
+    .uk-navbar-toggle:focus-visible,
+    .uk-button:focus-visible {
+        outline-color: $white;
+    }
+}
+
+// "Skip to content", the first link on the page, shown when it has focus.
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 16px;
+    z-index: 1100;
+    padding: 8px 16px;
+    border-radius: 6px;
+    background: $black;
+    color: $white;
+    font-weight: $bold;
+
+    &:focus {
+        top: 12px;
+        color: $white;
+        text-decoration: none;
+    }
+}
+
 body .page-content ul {
     // Same bottom margin as paragraphs, so a list is followed by the paragraph gap
     // whether text or a heading comes next.

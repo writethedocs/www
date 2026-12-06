@@ -36,6 +36,7 @@
 
     </head>
     <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
 
     {% if flagpostconf %}
     <!-- Conference Over Banner -->
@@ -62,16 +63,16 @@
 
         {# Show sponsors in footer of non-sponsor pages #}
         {% if "sponsors/index" not in pagename and flaghassponsors %}
-        <div class="sponsors-footer">
+        <section class="sponsors-footer" aria-labelledby="sponsors-footer-title">
             <div class="uk-container">
-            <h2 class="uk-first-column"><a href="/conf/{{ shortcode }}/{{ year }}/sponsors/">Sponsors</a></h2>
+            <h2 id="sponsors-footer-title" class="uk-first-column"><a href="/conf/{{ shortcode }}/{{ year }}/sponsors/">Sponsors</a></h2>
                 {% include "conference/sponsors.html" %}
                 {% include "conference/sponsors-media.html" %}
                 <div class="learn-more">
                     <a class="uk-align-right" href="/conf/{{ shortcode }}/{{ year }}/sponsors/prospectus/">Become a sponsor</a>
                 </div>
             </div>
-        </div>
+        </section>
         {% endif %}
 
         {% with conference_footer = true %}{% include "shared/footer.html" %}{% endwith %}

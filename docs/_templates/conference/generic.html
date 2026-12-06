@@ -10,8 +10,10 @@
 {% endblock %}
 
 {% block container %}
+{#- One header landmark for the menu and the banner, as on the community pages. #}
+<header>
 <div class="header">
-        <nav class="uk-navbar-container uk-container uk-navbar-transparent" uk-navbar="offset: -18px">
+        <nav class="uk-navbar-container uk-container uk-navbar-transparent" uk-navbar="offset: -18px" aria-label="Main">
             <div class="uk-navbar-left">
                 <div class="header-logo uk-visible@s">
                     <a href="{{ pathto('conf/' + shortcode + '/' + year_str) }}">
@@ -55,6 +57,7 @@
         </div>
     </div>
     <!-- end page-banner -->
+</header>
 
   {% if body %}
     {#- The page's sections, as on the community pages: a column beside the
@@ -63,7 +66,7 @@
         the list to help. Only 2027 on: earlier years load their own CSS,
         which has no styles for it. #}
     {%- set page_toc = toc if year|int >= 2027 and display_toc and toc.count('<a ') > 2 else '' %}
-    <div class="page-content{% if page_toc %} has-page-toc{% endif %}" role="main">
+    <div id="main-content" class="page-content{% if page_toc %} has-page-toc{% endif %}" role="main">
         <div class="uk-container">
             {%- if page_toc %}
             <details class="page-toc-compact">
