@@ -154,6 +154,10 @@ The items in the general conference config file are:
   ``North America``, ``Europe``, and ``Australia``.
 * ``tz``: the timezone the conference is located in, e.g. ``PST`` or ``CEST``
   This is displayed in the website, so the format is free.
+* ``tz_header`` and ``timezone``: only for a conference across timezones.
+  ``tz_header`` lists more zones to show the schedule times in, e.g.
+  ``CEST & EDT``, and ``timezone`` is the zone the schedule is written in, as
+  a name computers know, e.g. ``America/Los_Angeles``.
 * ``email``: general contact email for the conference.
 * ``color``: the accent color for conference branding, e.g. ``blue`` for 2020.
 * ``photos.default``: the default header image.

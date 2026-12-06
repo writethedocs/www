@@ -335,7 +335,12 @@ def load_conference_context_from_yaml(shortcode, year, year_str, page):
         else:
             # 2025 and earlier: the short date is e.g. "Sep 10-12, 2023"
             conf_date = datetime.strptime(re.sub(r'-\d+', '', data['date']['short']), "%b %d, %Y")
-        conf_timezone = pytz.timezone(data['tz'])
+        # tz is the label shown on pages ("Pacific Time"). Before 2026 it
+        # also had to be a zone name; from 2026 the zone is `timezone`.
+        if year >= 2026 and 'timezone' not in data:
+            raise Exception('ERROR: %s sets tz_header, so its config also needs timezone, '
+                            'for example America/Los_Angeles' % page)
+        conf_timezone = pytz.timezone(data.get('timezone', data['tz']))
         display_timezone_names = re.split('[&,]', data['tz_header'])
         display_timezones = [(data['tz'], conf_timezone)] + [
             (n.strip(), pytz.timezone(TIMEZONE_TRANSLATION_PYTZ.get(n.strip(), n.strip())))
@@ -367,7 +372,7 @@ def load_conference_context_from_yaml(shortcode, year, year_str, page):
                 if display_timezones:
                     # In multi-timezone, first convert to aware, then format for each timezone.
                     # Note that we need to combine with conf date to know whether there is DST.
-                    aware_item_start = datetime.combine(conf_date, naive_item_start.time()).replace(tzinfo=conf_timezone)
+                    aware_item_start = conf_timezone.localize(datetime.combine(conf_date, naive_item_start.time()))
                     schedule_item['time'] = '<br>'.join([
                         TIME_FORMATS[data['time_format']](aware_item_start.astimezone(tz)) + ' ' + tz_name
                         for tz_name, tz in display_timezones

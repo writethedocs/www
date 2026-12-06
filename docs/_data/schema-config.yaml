@@ -7,8 +7,12 @@ year: int()
 city: str()
 local_area: str()
 area: str()
+# tz is the name shown on pages, e.g. "Pacific Time" or CEST. tz_header lists
+# more zones to show schedule times in, for a conference across timezones; it
+# needs timezone, the zone the schedule is written in, e.g. America/Los_Angeles.
 tz: str()
 tz_header: str(required=False)
+timezone: str(required=False)
 email: str()
 color: str()
 rgb: str()
