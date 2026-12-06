@@ -22,6 +22,7 @@ designed navigation features (sidebar, inter-page links).
 * https://github.com/pradyunsg/furo
 
 .. image:: /_static/img/furo.png
+  :alt: Screenshot of a documentation page in the Furo theme
   :width: 80%
 
 Read the Docs theme
@@ -35,6 +36,7 @@ and provides a menu of all the pages on the left-hand side.
 * https://github.com/readthedocs/sphinx_rtd_theme
 
 .. image:: /_static/img/rtd.png
+   :alt: Screenshot of a documentation page in the Read the Docs theme
    :width: 80%
 
 Alabaster
@@ -47,6 +49,7 @@ It's great for text content where you just want to make the words front and cent
 * https://github.com/sphinx-doc/alabaster
 
 .. image:: /_static/img/paramiko.png
+   :alt: Screenshot of a documentation page in the Alabaster theme
    :width: 80%
 
 PyData Sphinx theme
@@ -71,4 +74,5 @@ A clean and professional documentation theme for Sphinx. Modern design with ligh
 * https://readcraft.io/sphinx-clarity-theme
 
 .. image:: /_static/img/clarity-theme.png
+  :alt: Screenshot of a documentation page in the Clarity theme
   :width: 80%

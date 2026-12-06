@@ -46,6 +46,7 @@ or we can issue you an invoice.
 ## Examples
 
 ```{image} /_static/img/sponsorship/job-example.png
+:alt: A job listed under the heading "Featured job posts", with its title linked and the company and location after it
 :width: 45%
 ```
 

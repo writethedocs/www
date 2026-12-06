@@ -15,6 +15,7 @@ but it's time to put it up on our own site.
 The first sign of the emerging documentarian community comes in the form of a [tweet](https://twitter.com/ericholscher/status/287998770011074560) from early 2013:
 
 ```{image} /_static/img/origin-tweet.png
+:alt: Tweet from Eric Holscher on 6 January 2013: "If you were going to start a community around documentation, how would you do it?"
 :width: 75%
 :target: https://twitter.com/ericholscher/status/287998770011074560
 ```
@@ -137,6 +138,6 @@ For a video testimonial, see this interview of Why You Should Doc Code with Writ
 
 <div class="talk">
   <div class="embed-container">
-    <iframe src="https://www.youtube-nocookie.com/embed/j6rQpO_6XUU" frameborder="0" allowfullscreen></iframe>
+    <iframe src="https://www.youtube-nocookie.com/embed/j6rQpO_6XUU" title="Why You Should Doc Code with Write the Docs' Eric Holscher &amp; Marcia Riefer Johnston" frameborder="0" allowfullscreen></iframe>
   </div>
 </div>

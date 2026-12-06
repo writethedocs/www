@@ -30,6 +30,7 @@ If you already have an idea but are having a difficult time getting your proposa
 - Everyone who submits will receive a response by {{ cfp.notification }}.
 
 ```{figure} /_static/conf/images/headers/portland-2025-speakers_mc.jpg
+:alt: The Write the Docs Portland 2025 speakers standing together on stage
 
 Thanks to our lovely 2025 speakers ❤️
 ```

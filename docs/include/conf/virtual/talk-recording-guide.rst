@@ -61,6 +61,7 @@ Features:
 #. Click on the **gear icon** in the bottom right corner.
 
    .. image:: /_static/conf/images/pics/talk-recording-gear.png
+      :alt: The gear icon
 
 #.  Under **Recording options**, select the **HD** option, and check the **Enable  5 second countdown** box.
 
@@ -77,6 +78,7 @@ Features:
 #. Click the **box with plus symbol** icon in the top left to share your screen.
 
    .. image:: /_static/conf/images/pics/talk-recording-share.png
+      :alt: The share screen icon: a screen with a plus symbol
 
 #. Select your presentation (which should be in presenter mode already). If you are using Google Slides, it is recommended to select the **Chrome Tab** and then select the tab with your Google Slide deck.
 
@@ -93,10 +95,12 @@ Features:
 #. In the field below your recording, rename your file (the default is set to [Day Month Date Year Time]).
 
    .. image:: /_static/conf/images/pics/talk-recording-rename.png
+      :alt: The file name field below the recording
 
 #. Click the **download** button, and a WebM file will begin downloading.
 
    .. image:: /_static/conf/images/pics/talk-recording-download.png
+      :alt: The download button at the right of the file name field
 
 #. **Send the WebM file** to your conference organizers.
 

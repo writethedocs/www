@@ -26,6 +26,7 @@ The website is full of useful information about the conference, venue, and {{ ci
 - [Code of Conduct](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/code-of-conduct/)
 
 ```{figure} /_static/conf/images/pics/aus-24-opening.jpg
+:alt: A speaker opening Write the Docs Australia 2024 in front of a slide that reads "It's good to see you"
 ```
 
 ## How to participate in the conference

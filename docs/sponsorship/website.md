@@ -35,10 +35,12 @@ and is the best way to actively sell something to our community.
 ### Examples
 
 ```{image} /_static/img/sponsorship/advertising-example.png
+:alt: Example sidebar placement: a logo above a line of text, labelled "Sponsored"
 :width: 40%
 ```
 
 ```{image} /_static/img/sponsorship/sidebar-example.png
+:alt: Example sidebar ad: a company logo above a short description of its product
 :width: 40%
 ```
 
@@ -65,6 +67,7 @@ This sponsorship includes your company logo and a link to your site in the [foot
 You can see an example of this on the footer of this website.
 
 ```{image} /_static/img/sponsorship/footer-example.png
+:alt: Example footer: sponsor logos in a row, each with the company name and sponsorship level
 
 ```
 

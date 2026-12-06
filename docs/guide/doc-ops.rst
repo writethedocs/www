@@ -31,6 +31,7 @@ improvement. Below, we've adapted the traditional DevOps lifecycle diagram to
 represent DocOps:
 
 .. image:: /_static/img/guide/docops-lifecycle.png
+   :alt: The DocOps lifecycle as a loop: plan, write, build, test, release and publish, analysis and feedback, then plan again
 
 .. _DevOps: https://www.atlassian.com/devops
 

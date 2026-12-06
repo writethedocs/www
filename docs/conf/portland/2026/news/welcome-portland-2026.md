@@ -22,6 +22,7 @@ The website is full of wonderful information about the conference, venue, and Po
 - [Code of Conduct](https://www.writethedocs.org/conf/portland/{{year}}/code-of-conduct/)
 
 ```{figure} /_static/conf/images/pics/portland-unconference.jpg
+:alt: Attendees talking around tables at an unconference session in Portland
 ```
 
 ## How to Participate in the Conference
@@ -56,6 +57,7 @@ Submit your Monday Lightning Talk
 ```
 
 ```{figure} /_static/conf/images/headers/portland-2025-speakers.jpg
+:alt: The Write the Docs Portland 2025 speakers standing together on stage
 ```
 
 ## Join our Slack Community

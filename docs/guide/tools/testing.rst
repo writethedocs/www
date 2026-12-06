@@ -62,6 +62,7 @@ You can run it with a simple::
 Its output looks something like this:
 
 .. image:: /_static/img/guide/sphinx-linkcheck.png
+   :alt: Terminal output of the Sphinx link checker, with each link marked ok, redirect or broken
 
 HTMLProofer
 ~~~~~~~~~~~

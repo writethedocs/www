@@ -22,6 +22,7 @@ The website is full of useful information about the conference, venue, and {{ ci
 - [Code of Conduct](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/code-of-conduct/)
 
 ```{figure} /_static/conf/images/pics/berlin-2025-opening.jpg
+:alt: The opening of Write the Docs Berlin 2025: a speaker on stage next to a slide that reads "A community conference"
 ```
 
 ## How to Participate in the Conference

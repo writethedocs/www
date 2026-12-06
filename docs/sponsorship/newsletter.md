@@ -59,10 +59,12 @@ or we can issue you an invoice.
 ## Examples
 
 ```{image} /_static/img/sponsorship/newsletter-example.png
+:alt: Example newsletter section headed "From our sponsor", with three paragraphs of text beside the sponsor logo
 :width: 45%
 ```
 
 ```{image} /_static/img/sponsorship/newsletter-example-2.png
+:alt: A second example of the "From our sponsor" newsletter section, with text beside the sponsor logo
 :width: 45%
 ```
 
