@@ -35,6 +35,12 @@ scripts = [
     "Werkzeug>=2",
     "yamllint",
 ]
+# Only needed by `docs/_scripts/compare_pages.py --screenshots`, which drives
+# a headless browser. Install it with `uv sync --group screenshots`, then
+# `uv run playwright install chromium` once.
+screenshots = [
+    "playwright",
+]
 
 [tool.uv]
 exclude-newer = "2026-04-18T00:00:00Z"

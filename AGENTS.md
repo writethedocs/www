@@ -76,6 +76,7 @@ All build commands run from the `docs/` directory using `make` (not raw `sphinx-
 - **Live preview:** `cd docs && uv run make livehtml` (serves at http://127.0.0.1:8888)
 - **Clean build:** `cd docs && make clean && uv run make html`
 - **Compile SCSS:** `sass --style=compressed --no-source-map docs/_static/conf/scss/main-YYYY.scss docs/_static/conf/css/main-YYYY.min.css` (or `main-community` for the community pages, or `site-footer` for the shared footer)
+- **Compare two builds:** `uv run python docs/_scripts/compare_pages.py main` builds `main` and the working tree and reports the pages that were added, removed or changed, with each change shown once and the pages it appears on. Add `--path conf/portland/2027` to build and compare one part of the site, and `--screenshots` (after `uv sync --group screenshots`) for before and after screenshots of the changed pages. The report goes to `docs/_build/page-compare/`; the top of the script has the rest. Its tests: `uv run python -m unittest discover -s docs/_scripts/tests`
 
 Python 3.12 is required. Dependencies: `uv sync` (add `--group scripts` for the helper scripts in `docs/_scripts/`)
 
