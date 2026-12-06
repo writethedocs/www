@@ -96,32 +96,24 @@ date: # how do we handle these? human readable would be nice.
   tickets_live: "July 2026"
   month: December
 
-# Conference is special for the index to show the combined conference days
-  conference:
-    event: Conference
-    date: December 3-4
-    summary: The main days of the conference. Listen to a diverse panel of speakers share their insights and experience.
-    icon: conference
-
-  # These are listed in the schedule
-  day_one:
-    event: Day 1
-    date: December 3
-    summary: Day 1 of the event! Hear from lots of interesting folks about all things documentation. We will have talks all day, and networking events scheduled.
-    dotw: Thursday
-    talk_time: 09:30-16:30
-    unconference_time: 13:00-15:00
-    social_time: 17:00-19:00
-    icon: conference
-  day_two:
-    event: Day 2
-    date: December 4
-    summary: More talks, lightning talks, and opportunities to network! We are already starting to miss you. ❤️
-    dotw: Friday
-    talk_time: 09:30-16:00
-    unconference_time: 13:00-15:00
-    icon: conversation
-  total_talk_days: 2
+  # The conference days in order, one per calendar day from starts. The
+  # dates, weekdays, titles and icons are derived, so only the
+  # summary and the times shown before the full schedule is published are
+  # written here.
+  starts: 2026-12-03
+  days:
+    - kind: talks
+      event: Day 1
+      summary: Day 1 of the event! Hear from lots of interesting folks about all things documentation. We will have talks all day, and networking events scheduled.
+      hours: 09:30-16:30
+      unconference: 13:00-15:00
+      social: 17:00-19:00
+    - kind: talks
+      event: Day 2
+      summary: More talks, lightning talks, and opportunities to network! We are already starting to miss you. ❤️
+      hours: 09:30-16:00
+      unconference: 13:00-15:00
+      icon: conversation
 
 about:
   attendees: 200

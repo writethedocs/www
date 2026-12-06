@@ -47,7 +47,9 @@ TALKS_ICON = 'conference'
 CONFERENCE_SUMMARY = ('The main days of the conference. Listen to a diverse panel '
                       'of speakers share their insights and experience.')
 
-ICON_PATH = '_static/conf/images/icons/%s-%s.svg'
+ICON_PATH = os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+    '_static/conf/images/icons/%s-%s.svg')
 
 
 def format_day(day):
@@ -75,12 +77,12 @@ def expand_conference_days(data, page, year):
     ``date.total_talk_days``, ``date.ends``, ``date.conference`` (the talk
     days as one card) and ``date.overview``, the index page's cards.
 
-    Configs without ``days`` (2026 and earlier) are left untouched; from 2027
+    Configs without ``days`` (2025 and earlier) are left untouched; from 2026
     on ``days`` is required.
     """
     date = data.get('date')
     if not isinstance(date, dict) or not date.get('days'):
-        if year >= 2027:
+        if year >= 2026:
             raise Exception(
                 'ERROR: %s needs date.days in its config, see '
                 'organizer-guide/confs/website.rst' % page)
@@ -211,13 +213,10 @@ def load_conference_context_from_yaml(shortcode, year, year_str, page):
         # Keyed by day for show-conf-schedule.py; pages use day.sessions.
         schedule = {'%s, %s' % (day['dotw'], day['date']): day['sessions'] for day in days}
     else:
-        # Writing Day until 2026, Community Day from 2027: the flag and the
-        # schedule key use the same name.
-        for day in ('writing_day', 'community_day'):
-            flag = 'flaghas' + day.replace('_', '')
-            if data.get(flag) and day not in schedule and shortcode != 'australia':
-                raise Exception('ERROR Missing key "%s" while reading schedule from %s' %
-                                (day, schedule_yaml_file))
+        # 2025 and earlier: a key per day.
+        if data.get('flaghaswritingday') and 'writing_day' not in schedule and shortcode != 'australia':
+            raise Exception('ERROR Missing key "writing_day" while reading schedule from %s' %
+                            schedule_yaml_file)
         for day in range(1, data['date']['total_talk_days'] + 1):
             key = 'talks_day' + str(day)
             if key not in schedule:

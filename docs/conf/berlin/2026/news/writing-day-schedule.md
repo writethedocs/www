@@ -10,7 +10,7 @@ og:image: _static/conf/images/headers/{{shortcode}}-{{year}}-opengraph.jpg
 
 # Making the most of Writing Day
 
-Writing Day is back and kicks off Write the Docs {{ city }} on {{ date.day_two.dotw }}, {{ date.day_two.date }}. Alongside the Writing Day projects, we're running several sessions throughout the day. Here's what to expect, and how to participate!
+Writing Day is back and kicks off Write the Docs {{ city }} on {{ date.writing_day.dotw }}, {{ date.writing_day.date }}. Alongside the Writing Day projects, we're running several sessions throughout the day. Here's what to expect, and how to participate!
 
 - **Writing Day project** (half-day or full-day): attendees can lead a project or join and contribute to a project.
 - **Morning**

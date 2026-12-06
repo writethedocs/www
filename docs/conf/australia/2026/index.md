@@ -1,5 +1,5 @@
 ---
-template: 2026/index-australia.html
+template: {{year}}/index.html
 banner: _static/conf/images/headers/wtd-australia-group.jpg
 og:image: _static/conf/images/headers/{{shortcode}}-{{year}}-opengraph.jpg
 og:description: "{{ social_description }}"

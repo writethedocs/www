@@ -24,12 +24,12 @@ All times are in [{{ tz }}](https://time.is/{{ tz | replace(' ', '_') }}).
 
 {% if flaghashike or flaghasboat %}
 
-## {{date.day_one.dotw}}, {{date.day_one.date}}
+## {{date.hike.dotw}}, {{date.hike.date}}
 
 {% if flaghasschedule %}
 
 ```{raw} html
-{% with day_schedule=schedule.outing %}
+{% with day_schedule=date.hike.sessions %}
 {% include "include/schedule2026.md" %}
 {% endwith %}
 ```
@@ -40,29 +40,12 @@ All times are in [{{ tz }}](https://time.is/{{ tz | replace(' ', '_') }}).
 
 <hr>
 
-## {{date.day_two.dotw}}, {{date.day_two.date}}
+## {{date.writing_day.dotw}}, {{date.writing_day.date}}
 
 {% if flaghasschedule %}
 
 ```{raw} html
-{% with day_schedule=schedule.writing_day %}
-{% include "include/schedule2026.md" %}
-{% endwith %}
-```
-
-{% else %}  
-A detailed schedule will be announced soon.
-
-{% endif %}
-
-<hr>
-
-## {{date.day_three.dotw}}, {{date.day_three.date}}
-
-{% if flaghasschedule %}
-
-```{raw} html
-{% with day_schedule=schedule.talks_day1 %}
+{% with day_schedule=date.writing_day.sessions %}
 {% include "include/schedule2026.md" %}
 {% endwith %}
 ```
@@ -74,12 +57,29 @@ A detailed schedule will be announced soon.
 
 <hr>
 
-## {{date.day_four.dotw}}, {{date.day_four.date}}
+## {{date.talk_days[0].dotw}}, {{date.talk_days[0].date}}
 
 {% if flaghasschedule %}
 
 ```{raw} html
-{% with day_schedule=schedule.talks_day2 %}
+{% with day_schedule=date.talk_days[0].sessions %}
+{% include "include/schedule2026.md" %}
+{% endwith %}
+```
+
+{% else %}  
+A detailed schedule will be announced soon.
+
+{% endif %}
+
+<hr>
+
+## {{date.talk_days[1].dotw}}, {{date.talk_days[1].date}}
+
+{% if flaghasschedule %}
+
+```{raw} html
+{% with day_schedule=date.talk_days[1].sessions %}
 {% include "include/schedule2026.md" %}
 {% endwith %}
 ```

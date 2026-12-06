@@ -265,9 +265,9 @@ The items in the general conference config file are:
       ``include/schedule-days.md`` and ``include/schedule-days-virtual.md``,
       which render every day from this list.
 
-      Conferences up to 2026 used positional ``day_one`` to ``day_four``
+      Conferences up to 2025 used positional ``day_one`` to ``day_four``
       keys, a hand-written ``conference`` entry and ``total_talk_days``
-      instead; from 2027 on, ``days`` is required.
+      instead; from 2026 on, ``days`` is required.
 * ``about``: general conference background. Contains:
     * ``attendees``: the number of attendees.
     * ``summary``: a summary text for the conference.
@@ -350,7 +350,7 @@ If you're writing a new conference schedule, it may be easier to start from
 a copy of the schedule file of the same conference as last year, as they tend
 to be quite similar.
 
-From 2027 the file has one ``days`` list: the same days as ``date.days`` in
+From 2026 the file has one ``days`` list: the same days as ``date.days`` in
 the config, in the same order, each with its ``kind`` and its ``sessions``:
 
 .. code-block:: yaml
@@ -365,7 +365,7 @@ the config, in the same order, each with its ``kind`` and its ``sessions``:
          - time: "09:00"
            title: Welcome
 
-Up to 2026, for conferences with a writing day, you must add a
+Up to 2025, for conferences with a writing day, you must add a
 ``writing_day`` key. Then, a schedule for each main conference day, in the
 form of ``talks_day1``, ``talks_day2``, and more if needed. There must be
 one for each of the ``date.total_talk_days``.

@@ -26,7 +26,7 @@ Submit Your Writing Day Project
 
 ## Writing Day Schedule
 
-**{{date.day_two.dotw}}, {{date.day_two.date}}, {{date.day_two.writing_day_time}} {{tz}}**
+**{{date.writing_day.dotw}}, {{date.writing_day.date}}, {{date.writing_day.hours}} {{tz}}**
 
 Writing Day is an all-day event designed for you to join in throughout the day.
 We may make changes to the structure closer to the conference.
