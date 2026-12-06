@@ -120,7 +120,7 @@ The **Publisher** package costs AUD **{{sponsorship.publisher.price}}**.
 
 ### Second Draft
 
-**{{sponsorship.second_draft.price}}**
+**{{sponsorship.second.price}}**
 
 The **Second Draft** package gives you visibility on the conference website and in communications. It's a great package for a startup or small company.
 
@@ -131,7 +131,7 @@ The **Second Draft** package gives you visibility on the conference website and 
 - Name included in all conference emails to attendees.
 - Display promotional (“Swag”) items on the conference swag table (provided by sponsor).
 
-The **Second Draft** package costs AUD **{{sponsorship.second_draft.price}}**.
+The **Second Draft** package costs AUD **{{sponsorship.second.price}}**.
 
 ### First Draft
 
@@ -142,7 +142,7 @@ The **First Draft** package is only available to startups (under 15 employees), 
 - Name included in all conference emails to attendees.
 - Display promotional (“Swag”) items on the conference swag table (provided by sponsor).
 
-The **First Draft** package costs AUD **{{sponsorship.first_draft.price}}**.
+The **First Draft** package costs AUD **{{sponsorship.first.price}}**.
 
 ## Other Sponsorship opportunities
 

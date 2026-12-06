@@ -153,9 +153,11 @@ conference-day:
   social: str(required=False)
   job_fair: str(required=False)
 
+# The tiers have the same names under sponsorship (the prices) and sponsors
+# (who bought them). Leave out a tier that has no sponsors.
 sponsorship-details:
-  first_draft: include('price2', required=False)
-  second_draft: include('price2', required=False)
+  first: include('price2', required=False)
+  second: include('price2', required=False)
   publisher: include('price2', required=False)
   patron: include('price2', required=False)
   keystone: include('price2', required=False)
@@ -169,19 +171,17 @@ sponsorship-details:
   monitor_rental: include('price2', required=False)
 
 sponsors-details:
-  media: list(include('sponsor-detail'), required=False)
-  first_draft: list(include('sponsor-detail'), required=False)
-  second_draft: list(include('sponsor-detail'), required=False)
-  first: list(include('sponsor-detail'), required=False)
-  second: list(include('sponsor-detail'), required=False)
-  publisher: list(include('sponsor-detail'), required=False)
-  patron: list(include('sponsor-detail'), required=False)
-  keystone: list(include('sponsor-detail'), required=False)
-  job_fair: list(include('sponsor-detail'), required=False)
-  lanyard: list(include('sponsor-detail'), required=False)
-  writing_day: list(include('sponsor-detail'), required=False)
-  community_day: list(include('sponsor-detail'), required=False)
-  in_kind: list(include('sponsor-detail'), required=False)
+  media: list(include('sponsor-detail'), required=False, none=False)
+  first: list(include('sponsor-detail'), required=False, none=False)
+  second: list(include('sponsor-detail'), required=False, none=False)
+  publisher: list(include('sponsor-detail'), required=False, none=False)
+  patron: list(include('sponsor-detail'), required=False, none=False)
+  keystone: list(include('sponsor-detail'), required=False, none=False)
+  job_fair: list(include('sponsor-detail'), required=False, none=False)
+  lanyard: list(include('sponsor-detail'), required=False, none=False)
+  writing_day: list(include('sponsor-detail'), required=False, none=False)
+  community_day: list(include('sponsor-detail'), required=False, none=False)
+  in_kind: list(include('sponsor-detail'), required=False, none=False)
 
 sponsor-detail:
   name: str(required=True)

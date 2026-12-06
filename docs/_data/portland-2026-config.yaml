@@ -76,7 +76,7 @@ tickets:
     price: $50
 
 sponsorship:
-  second_draft:
+  second:
     price: $3,000
     tickets: 2
   publisher:
@@ -289,8 +289,6 @@ sponsors:
     - name: readthedocs
       link: https://about.readthedocs.com/?ref=writethedocs
       brand: Read the Docs
-  first:
-  in_kind:
 
 
 photos:

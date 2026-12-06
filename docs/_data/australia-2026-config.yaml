@@ -72,9 +72,9 @@ tickets:
     price: $75
 
 sponsorship:
-  first_draft:
+  first:
     price: $1,500
-  second_draft:
+  second:
     price: $2,500
   publisher:
     price: $5,000
@@ -148,8 +148,6 @@ volunteer:
   schedule_signup_close: 2026-11-15
 
 sponsors:
-  keystone:
-  patron:
   publisher:
     - name: atlassian
       brand: Atlassian
@@ -159,7 +157,6 @@ sponsors:
       brand: Fastmail
       link: https://www.fastmail.com/
       width: 600px
-  second:
   first:
     - name: helpdocs
       link: https://www.helpdocs.io/write-the-docs

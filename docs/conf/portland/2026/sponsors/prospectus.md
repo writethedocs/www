@@ -112,13 +112,13 @@ The **Publisher** package is great for a company looking to send some employees 
 
 ### Second Draft
 
-**{{sponsorship.second_draft.price}}**
+**{{sponsorship.second.price}}**
 
 The **Second Draft** package gives you visibility on the conference website and in communications. It's a great package for a startup or small company.
 
 #### Benefits
 
-- {{sponsorship.second_draft.tickets}} tickets, with additional available to purchase at a discounted rate of {{sponsorship.extra_ticket.price}}/ticket.
+- {{sponsorship.second.tickets}} tickets, with additional available to purchase at a discounted rate of {{sponsorship.extra_ticket.price}}/ticket.
 - Logo on the conference website.
 - Name included in all conference emails to attendees.
 - Display promotional (“Swag”) items on the conference swag table (provided by sponsor).

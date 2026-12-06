@@ -87,7 +87,7 @@ tickets:
     price: €30
 
 sponsorship:
-  second_draft:
+  second:
     price: €2,250
     tickets: 2
   publisher:
@@ -191,7 +191,6 @@ sponsors:
     - name: fern
       brand: Fern
       link: https://buildwithfern.com/?ref=writethedocs
-  publisher:
   second:
     - name: readthedocs
       link: https://about.readthedocs.com/?ref=writethedocs
@@ -199,8 +198,6 @@ sponsors:
     - name: knowledgeowl
       brand: KnowledgeOwl
       link: https://www.knowledgeowl.com?ref=writethedocs
-  first:
-  in_kind:
 
 # Things that change over time, listed in order of change
 flaglanding: False

@@ -38,7 +38,7 @@ All packages can be customized, so let us know what you need!
     <th scope="col"><a href="#package-keystone">Keystone</a><small>{{sponsorship.keystone.price}}</small></th>
     <th scope="col"><a href="#package-patron">Patron</a><small>{{sponsorship.patron.price}}</small></th>
     <th scope="col"><a href="#package-publisher">Publisher</a><small>{{sponsorship.publisher.price}}</small></th>
-    <th scope="col"><a href="#package-supporter">Supporter</a><small>{{sponsorship.second_draft.price}}</small></th>
+    <th scope="col"><a href="#package-supporter">Supporter</a><small>{{sponsorship.second.price}}</small></th>
   </tr>
 </thead>
 <tbody>
@@ -47,7 +47,7 @@ All packages can be customized, so let us know what you need!
     <td>{{sponsorship.keystone.tickets}}</td>
     <td>{{sponsorship.patron.tickets}}</td>
     <td>{{sponsorship.publisher.tickets}}</td>
-    <td>{{sponsorship.second_draft.tickets}}</td>
+    <td>{{sponsorship.second.tickets}}</td>
   </tr>
   <tr>
     <th scope="row">Listing on the conference website</th>
@@ -228,13 +228,13 @@ The **Publisher** package is for companies that want to engage with attendees wi
 </details>
 
 <details class="package" id="package-supporter">
-<summary><span class="name">Supporter</span><span class="price">{{sponsorship.second_draft.price}}</span></summary>
+<summary><span class="name">Supporter</span><span class="price">{{sponsorship.second.price}}</span></summary>
 
 The **Supporter** package gives you visibility on the conference website and in communications. It's a great package for a startup or small company.
 
 <h4>Benefits</h4>
 
-- {{sponsorship.second_draft.tickets}} tickets, with additional available to purchase at a discounted rate of {{sponsorship.extra_ticket.price}}/ticket.
+- {{sponsorship.second.tickets}} tickets, with additional available to purchase at a discounted rate of {{sponsorship.extra_ticket.price}}/ticket.
 - Logo on the conference website.
 - Name included in all conference emails to attendees.
 - Display promotional (“Swag”) items on the conference swag table (provided by sponsor).

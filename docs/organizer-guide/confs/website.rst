@@ -197,9 +197,9 @@ The items in the general conference config file are:
   referred to in other places. Example::
 
     sponsorship:
-      first_draft:
+      first:
         price: $900
-      second_draft:
+      second:
         price: $2,500
       publisher:
         price: $5,000
@@ -210,17 +210,14 @@ The items in the general conference config file are:
 
 * ``sponsors``: confirmed conference sponsors, using the same keys as the
   pricing. Each sponsor has a name and a link to their website. Their logo
-  must be stored in ``_static/img/sponsors/``. Example::
+  must be stored in ``_static/img/sponsors/``. Leave out a tier that has no
+  sponsors yet. Example::
 
     sponsors:
-      keystone:
       patron:
         # logo must be in _static/img/sponsors/patron-sponsor.jpg/png
         - name: patron-sponsor
           link: http://www.example.com
-      publisher:
-      second:
-      first:
       media:
         - name: media-sponsor-one
           link: http://www.example.com
