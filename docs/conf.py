@@ -104,6 +104,8 @@ extensions = [
     'sphinx_sitemap',
     # Local build-speed fixes; must come after ablog, which it patches.
     '_ext.build_perf',
+    # Fails a parallel build when a worker process fails.
+    '_ext.parallel_errors',
     # Header menu and banner photos for the community pages.
     '_ext.community',
     # Fixes for Markdown pages: '&' in links, classes on sections.
