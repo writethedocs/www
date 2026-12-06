@@ -266,7 +266,9 @@ The items in the general conference config file are:
       ``date.talk_days[0].dotw`` is the weekday of the first talk day. The
       schedule and virtual schedule pages include
       ``include/schedule-days.md`` and ``include/schedule-days-virtual.md``,
-      which render every day from this list.
+      which render every day from this list. A day in the list also turns on
+      its page in the header menu, so there is no flag for the hike, the boat
+      ride, Writing Day or Community Day.
 
       Conferences up to 2025 used positional ``day_one`` to ``day_four``
       keys, a hand-written ``conference`` entry and ``total_talk_days``
@@ -294,8 +296,6 @@ The items in the general conference config file are:
 The file also includes a few true/false flags. Some of these don't change
 as the conference is being planned. These are:
 
-* ``flaghashike``: does the conference have a hike?
-* ``flaghasboat``: does the conference have a boat ride?
 * ``flagwelcomewagon``: does the conference have a welcome wagon?
 
 Others will change over time:

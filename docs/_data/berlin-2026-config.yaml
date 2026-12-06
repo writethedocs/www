@@ -220,12 +220,9 @@ flaghasbadgeflair: False
 
 # Truthy things that don't change
 flaghasunconf: True
-flaghashike: False
 flaghasfood: True
-flaghaswritingday: True
 flaghaslightningtalks: True
 flaghassponsorexpo: True
-flaghasboat: False
 flaghasvisiting: True
 flaghasteam: True
 flaghasattendeeguide: True

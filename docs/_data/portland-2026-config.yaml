@@ -320,12 +320,9 @@ flagpostconf: True
 
 # Truthy things that don't change
 flaghasunconf: True
-flaghashike: True
 flaghasfood: True
-flaghaswritingday: True
 flaghaslightningtalks: True
 flaghassponsorexpo: True
-flaghasboat: False
 
 # Pages to be linked in January 2026
 flaghasvisiting: True

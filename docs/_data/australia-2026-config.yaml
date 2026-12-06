@@ -199,12 +199,9 @@ flaghasbadgeflair: False
 
 # Truthy things that don't change
 flaghasunconf: False
-flaghashike: False
 flaghasfood: True
-flaghaswritingday: False
 flaghaslightningtalks: True
 flaghassponsorexpo: False
-flaghasboat: False
 flaghasvisiting: True
 flaghasteam: True
 flaghasattendeeguide: True

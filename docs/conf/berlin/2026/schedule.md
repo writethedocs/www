@@ -22,7 +22,7 @@ All times are in [{{ tz }}](https://time.is/{{ tz | replace(' ', '_') }}).
 :backlinks: none
 ```
 
-{% if flaghashike or flaghasboat %}
+{% if date.hike %}
 
 ## {{date.hike.dotw}}, {{date.hike.date}}
 
