@@ -226,15 +226,11 @@ The items in the general conference config file are:
           link: http://www.example.com
 
 * ``date``: the conference dates and days. Contains:
-    * ``main``: the human readable conference dates and location,
-      e.g. ``"**May 3-5, 2020, in Portland, Oregon**"``.
-    * ``short``: the short human readable dates, e.g. ``May 3-5, 2020``.
     * ``ends``: the last day of the conference as a date, e.g. ``2027-05-04``.
       Taken from the last of ``days`` when left out.
       The site switches to post-conference mode the day after.
     * ``tickets_live``: a human readable date to indicate the month when tickets go on sale,
       e.g. ``January 2020``.
-    * ``month``: the month in which the conference is held, e.g. ``May``.
     * ``starts``: the date of the first of the ``days``, e.g.
       ``2027-05-01``.
     * ``days``: the conference days, in order, one per calendar day starting
@@ -243,6 +239,8 @@ The items in the general conference config file are:
       ``community_day``. The schedule YAML lists the same days in the
       same order, each with its ``kind`` and its ``sessions``. Optional keys:
 
+        * ``pre_conference``: set to ``true`` on a day before the conference
+          proper, such as the hike, to leave it out of the conference dates.
         * ``summary``: a human readable summary of the event that day.
         * ``event``: the title shown on the index page. Defaults to the kind
           spelled out (``Community Day``), or ``Conference Day 1`` and so on
@@ -258,7 +256,10 @@ The items in the general conference config file are:
 
       The site derives the weekday (``dotw``), the display date (``May 3``),
       the combined ``conference`` entry for the index page and ``ends`` from
-      the list. Pages refer to days by kind rather than by position, so the
+      the list. It also derives the dates of the conference as a whole, so
+      they are written nowhere else in the config: ``date.short``
+      (``May 2-4, 2027``), ``date.main`` (the same in bold with the month
+      spelled out) and ``date.month`` (``May``). Pages refer to days by kind rather than by position, so the
       same page works for every conference: ``date.hike``,
       ``date.community_day`` and ``date.talk_days[0]``,
       ``date.talk_days[1]`` and so on. For example,

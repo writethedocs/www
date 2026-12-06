@@ -51,10 +51,7 @@ shirts:
   ends: "May 31, 2027"
 
 date: # how do we handle these? human readable would be nice.
-  main: "**May 2-4, 2027**"  # Excludes Saturday hike
-  short: May 2-4, 2027
   tickets_live: "December 2026"
-  month: May
 
   # The conference days in order, one per calendar day from starts. The
   # dates, weekdays, titles and icons are derived, so only the
@@ -63,6 +60,7 @@ date: # how do we handle these? human readable would be nice.
   starts: 2027-05-01
   days:
     - kind: hike
+      pre_conference: true  # not counted in the conference dates
       summary: If you're in town early, join us for the Hike. Portland has excellent access to the woods right in the city.
     - kind: community_day
       icon: writing
@@ -130,7 +128,6 @@ cfp:
 unconf:
   url: ""
   sponsor: ""  # name of an entry in the sponsors block
-  date: "All day, Monday, May 3 and Tuesday, May 4"
 
 lightning_talks:
   signup_url: ""
@@ -150,7 +147,6 @@ qa:
 
 community_day:
   url: ""
-  date: Sunday, May 2, 9 AM - 5 PM
   project_deadline: "April 21, 2027"
 
 volunteer:
@@ -159,7 +155,6 @@ volunteer:
   schedule_signup_close: "March 26"
 
 hike:
-  date: Saturday, May 1
   register_url: "https://ti.to/writethedocs/write-the-docs-portland-2027/with/hike-ticket"
 
 sponsors:

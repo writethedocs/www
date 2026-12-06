@@ -20,7 +20,7 @@ Everyone!
 
 ## Schedule
 
-**Date: {{ unconf.date }}**
+**Date: All day, {{ date.talk_days[0].dotw }}, {{ date.talk_days[0].date }} and {{ date.talk_days[1].dotw }}, {{ date.talk_days[1].date }}**
 
 - Each session is 35 minutes in length
 - Sessions will be scheduled in 4-6 time slots, with multiple sessions happening at the same time

@@ -20,7 +20,7 @@ Everyone!
 
 ## Schedule
 
-**Date: {{ unconf.date }}**
+**Date: {{ date.talk_days[0].dotw }} and {{ date.talk_days[1].dotw }} after the morning tea break**
 
 - Morning and afternoon sessions
 - Each session is 40 minutes in length

@@ -88,10 +88,7 @@ shirts:
   ends: "TBD"
 
 date: # how do we handle these? human readable would be nice.
-  main: "**December 3-4, 2026**"
-  short: Dec 3-4, 2026
   tickets_live: "July 2026"
-  month: December
 
   # The conference days in order, one per calendar day from starts. The
   # dates, weekdays, titles and icons are derived, so only the
@@ -133,7 +130,6 @@ cfp:
 
 unconf:
   url: https://bit.ly/wtd-au-2026
-  date: "Thursday and Friday after the morning tea break"
 
 lightning_talks:
   signup_url: "https://forms.gle/6ekEHM9KuFMjgQaE7"
@@ -144,7 +140,6 @@ qa:
 
 writing_day:
   url: ""
-  date: Saturday, December 4, 10:00-17:00 AEDT
   project_deadline: ""
 
 grants:

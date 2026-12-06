@@ -52,9 +52,18 @@ ICON_PATH = os.path.join(
     '_static/conf/images/icons/%s-%s.svg')
 
 
-def format_day(day):
+def format_day(day, month='%B'):
     """Format a date as e.g. ``May 3``."""
-    return '%s %d' % (day.strftime('%B'), day.day)
+    return '%s %d' % (day.strftime(month), day.day)
+
+
+def format_days(first, last, month='%B'):
+    """Format a run of days as e.g. ``May 3-5``, or ``May 31-June 2``."""
+    if first == last:
+        return format_day(first, month)
+    if first.month == last.month:
+        return '%s-%d' % (format_day(first, month), last.day)
+    return '%s-%s' % (format_day(first, month), format_day(last, month))
 
 
 def expand_conference_days(data, page, year):
@@ -76,6 +85,11 @@ def expand_conference_days(data, page, year):
     ``date.hike``, ``date.community_day``, ``date.talk_days[0]``. Also sets
     ``date.total_talk_days``, ``date.ends``, ``date.conference`` (the talk
     days as one card) and ``date.overview``, the index page's cards.
+
+    The dates of the conference as a whole come from the same days, leaving
+    out any marked ``pre_conference``: ``date.short`` (``May 2-4, 2027``),
+    ``date.main`` (the same in bold, with the month spelled out) and
+    ``date.month``.
 
     Configs without ``days`` (2025 and earlier) are left untouched; from 2026
     on ``days`` is required.
@@ -111,13 +125,15 @@ def expand_conference_days(data, page, year):
 
     date['total_talk_days'] = len(talk_days)
     date.setdefault('ends', days[-1]['day'])
+    first = [day for day in days if not day.get('pre_conference')][0]['day']
+    year = date['ends'].year
+    date['short'] = '%s, %d' % (format_days(first, date['ends'], '%b'), year)
+    date['main'] = '**%s, %d**' % (format_days(first, date['ends']), year)
+    date['month'] = first.strftime('%B')
     if talk_days:
-        first, last = talk_days[0], talk_days[-1]
-        same_month = first['day'].month == last['day'].month
         date.setdefault('conference', {
             'event': 'Speaker Talks',
-            'date': first['date'] if first is last else '%s-%s' % (
-                first['date'], last['day'].day if same_month else last['date']),
+            'date': format_days(talk_days[0]['day'], talk_days[-1]['day']),
             'summary': CONFERENCE_SUMMARY,
             'icon': TALKS_ICON,
         })
@@ -232,9 +248,12 @@ def load_conference_context_from_yaml(shortcode, year, year_str, page):
     display_timezones = []
     if data.get('tz_header'):
         # If tz_header is present, this is assumed to be a multi-tz conference.
-        # This expects the short date to be e.g. "Sep 10-12, 2023"
         # Does not need to be exact, hence we use first day - just for determining DST.
-        conf_date = datetime.strptime(re.sub(r'-\d+', '', data['date']['short']), "%b %d, %Y")
+        if data['date'].get('days'):
+            conf_date = data['date']['days'][0]['day']
+        else:
+            # 2025 and earlier: the short date is e.g. "Sep 10-12, 2023"
+            conf_date = datetime.strptime(re.sub(r'-\d+', '', data['date']['short']), "%b %d, %Y")
         conf_timezone = pytz.timezone(data['tz'])
         display_timezone_names = re.split('[&,]', data['tz_header'])
         display_timezones = [(data['tz'], conf_timezone)] + [

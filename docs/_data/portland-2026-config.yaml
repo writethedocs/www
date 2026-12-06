@@ -108,10 +108,7 @@ shirts:
   ends: "May 31, 2026"
 
 date: # how do we handle these? human readable would be nice.
-  main: "**May 3-5, 2026**"  # Excludes Saturday hike
-  short: May 3-5, 2026
   tickets_live: "December 2025"
-  month: May
 
   # The conference days in order, one per calendar day from starts. The
   # dates, weekdays, titles and icons are derived, so only the
@@ -120,6 +117,7 @@ date: # how do we handle these? human readable would be nice.
   starts: 2026-05-02
   days:
     - kind: hike
+      pre_conference: true  # not counted in the conference dates
       summary: If you're in town early, join us for the Hike. Portland has excellent access to the woods right in the city.
     - kind: writing_day
       icon: writing
@@ -159,7 +157,6 @@ cfp:
 
 unconf:
   url: "https://docs.google.com/spreadsheets/d/1eHLcr2C8om67M9qfYJHKg0MRxdwZYijqvsboeIRX3Fc/edit?gid=1637667081#gid=1637667081"
-  date: "All day, Monday, May 4 and Tuesday, May 5"
 
 lightning_talks:
   signup_url: "https://docs.google.com/forms/d/e/1FAIpQLSdeeMs_x9_6WPIl_ERai_3_5zkEBD7MrMK835igFY07zN156A/viewform"
@@ -174,7 +171,6 @@ qa:
 
 writing_day:
   url: "https://docs.google.com/forms/d/e/1FAIpQLSfr5-2yJOFVjYLA2jaik8nP17nxm3fKDX6GA64SAyC14uKr1Q/viewform?usp=header"
-  date: Sunday, May 3, 9 AM - 5 PM
   project_deadline: "April 22, 2026"
   sponsor: stainless
 
@@ -184,7 +180,6 @@ volunteer:
   schedule_signup_close: "March 27"
 
 hike:
-  date: Saturday, May 2
   register_url: "https://ti.to/writethedocs/write-the-docs-portland-2026/with/hike-ticket"
 
 sponsors:

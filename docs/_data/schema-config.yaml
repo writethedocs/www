@@ -129,10 +129,7 @@ price2:
   tickets: int(required=False)
 
 date-details:
-  main: str()
-  short: str()
   tickets_live: str()
-  month: str()
   ends: day(required=False)
   # Derived from the talk days; set it only to override them.
   conference: include('day-details', required=False)
@@ -144,6 +141,9 @@ date-details:
 conference-day:
   # talks for a day of talks, or a name of its own: hike, community_day, ...
   kind: str()
+  # A day before the conference proper, such as the hike: left out of the
+  # conference dates (date.short, date.main).
+  pre_conference: bool(required=False)
   summary: str(required=False)
   # Title and icon on the index page; default per kind.
   event: str(required=False)
@@ -259,7 +259,6 @@ shirts-details:
 unconf-details:
   url: str(required=True)
   virtual_url: str(required=False)
-  date: str(required=False)
   sponsor: str(required=False)  # name of an entry in the sponsors block
 
 # Sponsors of the social events, each the name of an entry in the sponsors block.
@@ -275,12 +274,10 @@ attendee_guide-details:
 writing_day-details:
   url: str(required=False)
   git_signup_url: str(required=False)
-  date: str(required=True)
   project_deadline: str(required=False)
   sponsor: str(required=False)  # name of an entry in the sponsors block
 
 hike-details:
-  date: str(required=True)
   register_url: str(required=False)
 
 lightning_talks-details:

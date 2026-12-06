@@ -28,6 +28,11 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFont
 
 DOCS = Path(__file__).resolve().parent.parent
 HEADERS = DOCS / "_static/conf/images/headers"
+
+sys.path.append(str(DOCS))
+
+from _ext.core import expand_conference_days  # noqa: E402
+
 FONT_CACHE = Path.home() / ".cache/writethedocs-fonts"
 FONTS = {
     "serif": "ofl/breeserif/BreeSerif-Regular.ttf",
@@ -121,7 +126,10 @@ def main(argv: list[str]) -> int:
     parser.add_argument("--out", type=Path, help="where to write the image (default: the headers folder)")
     args = parser.parse_args(argv)
 
-    config = yaml.safe_load((DOCS / "_data" / f"{args.event}-config.yaml").read_text())
+    config_path = DOCS / "_data" / f"{args.event}-config.yaml"
+    config = yaml.safe_load(config_path.read_text())
+    # Derive date.short from the list of days, as the site build does.
+    expand_conference_days(config, str(config_path), int(config["year"]))
     out = args.out or HEADERS / f"{config['shortcode']}-{config['year']}-opengraph.jpg"
     im = draw(config, args.photo, args.tagline)
     im.save(out, quality=85, optimize=True, progressive=True)
