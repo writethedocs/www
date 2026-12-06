@@ -1,6 +1,6 @@
 ```{post} Nov 3, 2016
 ---
-tags: newsletter, november,
+tags: newsletter, november
 ---
 
 ```
