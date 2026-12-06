@@ -120,6 +120,31 @@ def expand_conference_config(data, page, year):
     """
     expand_config_dates(data)
     expand_conference_days(data, page, year)
+    if year >= 2026:
+        check_config_references(data, page)
+
+
+def check_config_references(data, page):
+    """
+    Fail the build when a config names a sponsor or a day that isn't there,
+    instead of a page quietly showing nothing: every ``sponsor`` or
+    ``..._sponsor`` key must name an entry in the ``sponsors`` block, and the
+    ``day`` of a Lightning Talks sponsor must be the weekday of a talk day.
+    """
+    names = {sponsor['name'] for tier in data['sponsors'].values() for sponsor in tier or []}
+    talk_weekdays = [day['dotw'] for day in data['date']['talk_days']]
+    lightning_sponsors = data.get('lightning_talks', {}).get('sponsors', [])
+    for entry in lightning_sponsors:
+        if entry['day'] not in talk_weekdays:
+            raise Exception('ERROR: lightning_talks sponsor day %r for %s is not a talk day (%s)' % (
+                entry['day'], page, ', '.join(talk_weekdays)))
+    sections = [(name, section) for name, section in data.items() if isinstance(section, dict)]
+    sections += [('lightning_talks.sponsors', entry) for entry in lightning_sponsors]
+    for name, section in sections:
+        for key, value in section.items():
+            if (key == 'sponsor' or key.endswith('_sponsor')) and value and value not in names:
+                raise Exception('ERROR: %s.%s for %s names %r, which is not in the sponsors block' % (
+                    name, key, page, value))
 
 
 def expand_conference_days(data, page, year):
