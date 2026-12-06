@@ -813,13 +813,7 @@ body.community {
     }
 
     :not(pre) > code {
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        background: #eef1ee;
-        color: #1d2a2f;
-        font-size: 0.86em;
-        white-space: normal;
-        overflow-wrap: anywhere;
+        @include inline-code;
     }
 
     pre,

@@ -301,6 +301,28 @@ body em {
     }
 }
 
+// Inline code, on the conference and community pages. UIkit's pink doesn't
+// suit prose and is too pale to read (3.3:1). Long names and URLs wrap, so
+// they don't push the page wider than a phone; Sphinx's .pre spans would
+// keep each word on one line.
+@mixin inline-code {
+    padding: 0.1em 0.35em;
+    border-radius: 4px;
+    background: #eef1ee;
+    color: #1d2a2f;
+    font-size: 0.86em;
+    white-space: normal;
+    overflow-wrap: anywhere;
+
+    .pre {
+        white-space: normal;
+    }
+}
+
+body .page-content :not(pre) > code {
+    @include inline-code;
+}
+
 // The outlined "Speak" button in the header: text and outline in one colour,
 // filled with it on hover. White on the front page hero, the conference
 // colour on the sub pages.
