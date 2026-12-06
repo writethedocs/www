@@ -3,7 +3,7 @@ template: {{year}}/generic.html
 og:image: _static/conf/images/headers/{{shortcode}}-{{year}}-opengraph.jpg
 ---
 
-```{post} Dec 9, 2026
+```{post} Dec 6, 2026
 :tags: {{shortcode}}-{{year}}, website, tickets, grants, volunteers, cfp, sponsors
 ```
 
