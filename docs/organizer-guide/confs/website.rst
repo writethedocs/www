@@ -39,8 +39,11 @@ The important locations of files are:
 * ``_data/community.yaml`` lists the upcoming conferences shown on the front
   page and the conferences page. Add a conference there once its site is up.
 
-The YAML files are validated by the `validate-yaml.sh` script, using
-the schemas in ``_data/schema-*``.
+The YAML files are validated by the ``_scripts/validate-yaml.sh`` script, using
+the schemas in ``_data/schema-*``. Every conference's files are checked.
+Configs from 2026 on are checked against ``schema-config.yaml``; earlier
+conferences keep the config they were written with, and are checked against
+``schema-config-legacy.yaml``.
 
 
 Typical conference workflow

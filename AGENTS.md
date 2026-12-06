@@ -102,7 +102,7 @@ Each conference (2020+) has three YAML data files in `docs/_data/`:
 - `<city>-<year>-sessions.yaml` — speaker/talk data
 - `<city>-<year>-schedule.yaml` — schedule with slugs referencing sessions
 
-YAML schemas for validation: `docs/_data/schema-config.yaml`, `schema-schedule.yaml`, `schema-sessions.yaml`
+YAML schemas for validation: `docs/_data/schema-config.yaml` (configs from 2026 on), `schema-config-legacy.yaml` (2025 and earlier, which keep the config they were written with), `schema-schedule.yaml`, `schema-sessions.yaml`. `docs/_scripts/validate-yaml.sh` checks every conference's files, in CI and in pre-commit.
 
 Pre-2020 conferences use a different naming convention (`config-<city>-<year>.yaml`).
 

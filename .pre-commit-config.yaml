@@ -19,24 +19,11 @@ repos:
 
   - repo: local
     hooks:
-      - id: yamale-config
-        name: Validate conference config YAML against schema
-        entry: bash -c 'for f in "$@"; do yamale -s docs/_data/schema-config.yaml "$f" || exit 1; done' --
+      - id: validate-yaml
+        name: Validate conference YAML against its schema
+        entry: docs/_scripts/validate-yaml.sh
         language: system
-        files: ^docs/_data/.*-config\.(yml|yaml)$
-        exclude: ^docs/_data/schema-config\.yaml$
-      - id: yamale-schedule
-        name: Validate schedule YAML against schema
-        entry: bash -c 'for f in "$@"; do yamale -s docs/_data/schema-schedule.yaml "$f" || exit 1; done' --
-        language: system
-        files: ^docs/_data/.*-schedule\.(yml|yaml)$
-        exclude: ^docs/_data/schema-schedule\.yaml$
-      - id: yamale-sessions
-        name: Validate sessions YAML against schema
-        entry: bash -c 'for f in "$@"; do yamale -s docs/_data/schema-sessions.yaml "$f" || exit 1; done' --
-        language: system
-        files: ^docs/_data/.*-sessions\.(yml|yaml)$
-        exclude: ^docs/_data/schema-sessions\.yaml$
+        files: ^docs/_data/(schema-.*|.*-(config|schedule|sessions)|config-.*)\.yaml$
       - id: photo-sizes
         name: Check that photos are under 200 KB
         entry: python3 docs/_scripts/check_photo_sizes.py
