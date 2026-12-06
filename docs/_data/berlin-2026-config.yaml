@@ -4,7 +4,6 @@ year: 2026
 city: Berlin
 local_area: Germany
 area: Europe # European Australian
-area_adj: European
 tz: CEST
 email: berlin@writethedocs.org
 color: gold

@@ -4,7 +4,6 @@ year: 2027
 city: Portland
 local_area: Oregon
 area: North America # European Australian
-area_adj: North American
 tz: Pacific Time  # PST until March, PDT after... :/
 email: portland@writethedocs.org
 color: coral

@@ -1,24 +1,19 @@
+# The schema for conference configs from 2026 on. Earlier conferences are
+# checked against schema-config-legacy.yaml.
+
 name: str()
 shortcode: str()
-templatecode: str(required=False)  # legacy for <2020
 year: int()
 city: str()
 local_area: str()
 area: str()
-area_adj: str()
 tz: str()
 tz_header: str(required=False)
 email: str()
 color: str()
 rgb: str()
 rgb_contrast: str()
-# TODO: hex/hex_contrast are unused in templates, content, includes, and
-# extensions. Remove them once the Australia 2026 config (#2699) drops them,
-# so we don't fail validation on that branch.
-hex: str(required=False)
-hex_contrast: str(required=False)
 time_format: enum('24h', '12h')
-titocode: str(required=False)
 cobrand: include('cobrand-details', required=False)
 
 photos: include('photo-default')
@@ -113,7 +108,6 @@ button-details:
   link_absolute: str(required=False)
 
 ticket-details:
-  community: include('price-type', required=False)
   concierge: include('price-type', required=False)
   corporate: include('price-type')
   independent: include('price-type')
@@ -122,7 +116,6 @@ ticket-details:
   virtual_student: include('price-type', required=False)
   virtual_independent: include('price-type', required=False)
   virtual_corporate: include('price-type', required=False)
-  button: str(required=False)
   # Tito waiting list URL, shown on the tickets page once tickets are sold out.
   waiting_list: str(required=False)
 
@@ -141,18 +134,12 @@ date-details:
   tickets_live: str()
   month: str()
   ends: day(required=False)
-  # 2025 and earlier. Derived from the talk days when days is set.
+  # Derived from the talk days; set it only to override them.
   conference: include('day-details', required=False)
-  # 2026 and newer: the date of the first of the days, e.g. 2027-05-01, and
-  # the days in order, one per calendar day. Dates and weekdays come from these.
-  starts: day(required=False)
-  days: list(include('conference-day'), required=False)
-  # 2025 and earlier: positional days. Which day holds talks differs per conference.
-  day_one: include('day-details', required=False)
-  day_two: include('day-details', required=False)
-  day_three: include('day-details', required=False)
-  day_four: include('day-details', required=False)
-  total_talk_days: int(min=0, required=False)
+  # The date of the first of the days, e.g. 2027-05-01, and the days in order,
+  # one per calendar day. Dates and weekdays come from these.
+  starts: day()
+  days: list(include('conference-day'), min=1)
 
 conference-day:
   # talks for a day of talks, or a name of its own: hike, community_day, ...

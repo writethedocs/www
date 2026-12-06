@@ -152,7 +152,6 @@ The items in the general conference config file are:
   or ``Czech Republic``.
 * ``area``: the wider area for the conference. Currently used are
   ``North America``, ``Europe``, and ``Australia``.
-* ``area_adj``: the adjective form of the area, e.g. ``Australian``.
 * ``tz``: the timezone the conference is located in, e.g. ``PST`` or ``CEST``
   This is displayed in the website, so the format is free.
 * ``email``: general contact email for the conference.
