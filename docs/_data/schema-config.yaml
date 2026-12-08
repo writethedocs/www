@@ -69,6 +69,7 @@ flagwelcomewagon: bool(required=False)
 flaglivestreaming: bool()
 flagvideos: bool()
 flagpostconf: bool(required=False)  # From 2027 on, set from date.ends when left out
+flagearlybird: bool(required=False)  # Set from tickets.early_bird_ends when left out
 flagcancelled: bool(required=False)
 flagisvirtual: bool(required=False)
 
@@ -115,6 +116,9 @@ button-details:
   link_absolute: str(required=False)
 
 ticket-details:
+  # The day the regular prices start, "February 1, 2027". Until then, pages show
+  # each ticket's early_price where it has one, and say when prices go up.
+  early_bird_ends: str(required=False)
   community: include('price-type', required=False)
   concierge: include('price-type', required=False)
   corporate: include('price-type')
@@ -130,6 +134,8 @@ ticket-details:
 
 price-type:
   price: str()
+  # The price until tickets.early_bird_ends; leave out for a ticket that doesn't change.
+  early_price: str(required=False)
   url: str(required=False)
 
 price2:

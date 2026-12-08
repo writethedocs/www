@@ -191,6 +191,17 @@ The items in the general conference config file are:
       student:
         price: $100
 
+  For early bird pricing, add ``early_bird_ends`` (the day the regular prices
+  start) and an ``early_price`` on each ticket that goes up. Until that day
+  the pages show the early price and say when prices go up; from then on
+  they show the regular price, with no further change::
+
+    tickets:
+      early_bird_ends: "February 1, 2027"
+      corporate:
+        price: $750
+        early_price: $650
+
 * ``sponsorship``: the conference sponsorship prices. The keys are fixed and
   referred to in other places. Example::
 
@@ -300,6 +311,8 @@ Others will change over time:
 * ``flaglanding``: is the conference website only a landing page?
   Typically used for an early announcement of conference dates.
 * ``flagticketsonsale``: are tickets on sale at this time?
+* ``flagearlybird``: set from ``tickets.early_bird_ends`` at build time; set it
+  here to override.
 * ``flagsoldout``: is the conference sold out?
 * ``flagcfp``: is the CFP currently open?
 * ``flagspeakersannounced``: have speakers been announced?

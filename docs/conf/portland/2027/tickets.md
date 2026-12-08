@@ -4,12 +4,14 @@ og:image: _static/conf/images/headers/{{shortcode}}-{{year}}-opengraph.jpg
 banner: _static/conf/images/photos/auditorium-day-1-55249270408.jpg
 ---
 
+{% from "include/ticket-price.html" import price, heading_price, early_bird_line, full_price_table, price_until with context %}
+
 # Tickets
 
 {% if flagticketsonsale %}
 
 {.ticket-status}
-Tickets are on sale now! We're excited to invite you to our {{ year }} conference in {{ city }}, on {{ date.main }}.
+Tickets are on sale now! We're excited to invite you to our {{ year }} conference in {{ city }}, on {{ date.main }}.{% if flagearlybird %} Early bird prices go up on {{ tickets.early_bird_ends|without_year }}.{% endif %}
 
 ```{button-link} https://ti.to/writethedocs/write-the-docs-{{shortcode}}-{{year}}
 :year: {{ year }}
@@ -78,10 +80,14 @@ All attendees, in person or virtual, are required to abide by our [Code of Condu
 
 ## Ticket Types
 
-<div class="ticket">
+
+<div class="ticket" id="student-unemployed">
   <h2>
-    <strong>Student/Unemployed</strong>{% if flagticketsonsale or flagsoldout %}: <em>{{tickets.student.price}}</em> in-person / <em>{{tickets.virtual_student.price}}</em> virtual{% endif %}
+    <strong>Student/Unemployed</strong>{% if flagticketsonsale or flagsoldout %}: {{ heading_price(tickets.student) }} in-person / {{ heading_price(tickets.virtual_student) }} virtual{% endif %}
   </h2>
+  {% if flagticketsonsale or flagsoldout %}
+  {{ early_bird_line(tickets.student, tickets.virtual_student) }}
+  {% endif %}
   <p>
     Purchase this ticket if you are currently enrolled as a student, or don't currently have a source of income.
   </p>
@@ -94,10 +100,13 @@ All attendees, in person or virtual, are required to abide by our [Code of Condu
   {% endif %}
 </div>
 
-<div class="ticket">
+<div class="ticket" id="independent">
   <h2>
-    <strong>Independent</strong>{% if flagticketsonsale or flagsoldout %}: <em>{{tickets.independent.price}}</em> in-person / <em>{{tickets.virtual_independent.price}}</em> virtual{% endif %}
+    <strong>Independent</strong>{% if flagticketsonsale or flagsoldout %}: {{ heading_price(tickets.independent) }} in-person / {{ heading_price(tickets.virtual_independent) }} virtual{% endif %}
   </h2>
+  {% if flagticketsonsale or flagsoldout %}
+  {{ early_bird_line(tickets.independent, tickets.virtual_independent) }}
+  {% endif %}
   <p>
     Purchase this ticket if you are paying for yourself, or if you work at a non-profit, a government, or a company with fewer than 10 employees.
   </p>
@@ -110,10 +119,13 @@ All attendees, in person or virtual, are required to abide by our [Code of Condu
   {% endif %}
 </div>
 
-<div class="ticket">
+<div class="ticket" id="corporate">
   <h2>
-    <strong>Corporate</strong>{% if flagticketsonsale or flagsoldout %}: <em>{{tickets.corporate.price}}</em> in-person / <em>{{tickets.virtual_corporate.price}}</em> virtual{% endif %}
+    <strong>Corporate</strong>{% if flagticketsonsale or flagsoldout %}: {{ heading_price(tickets.corporate) }} in-person / {{ heading_price(tickets.virtual_corporate) }} virtual{% endif %}
   </h2>
+  {% if flagticketsonsale or flagsoldout %}
+  {{ early_bird_line(tickets.corporate, tickets.virtual_corporate) }}
+  {% endif %}
   <p>
     Purchase this ticket if a company is paying for your attendance. Companies interested in sponsorship can also receive tickets to the conference with a sponsorship package.
     If your company needs to pay by invoice or purchase order, see <a href="/conf/{{shortcode}}/{{year}}/convince-your-manager/#paying-by-invoice-or-purchase-order">how to buy tickets as a company</a>.
@@ -187,3 +199,11 @@ We provide a certificate of attendance on request after the conference. Email us
 ### Do I need a visa to attend?
 
 {{ city }} is in the United States, so you may need a visa or an ESTA depending on where you are travelling from. Check the [U.S. Department of State website](https://travel.state.gov/content/travel/en/us-visas.html) for what applies to you, and apply early. If you need an invitation letter for your application, email us at [{{email}}](mailto:{{email}}) after buying your ticket. If your visa is refused, we refund your ticket in full.
+
+{% if (flagticketsonsale or flagsoldout) and tickets.early_bird_ends %}
+
+## Ticket prices
+
+{{ full_price_table() }}
+
+{% endif %}

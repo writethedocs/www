@@ -4,6 +4,8 @@ og:image: _static/conf/images/headers/{{shortcode}}-{{year}}-opengraph.jpg
 banner: _static/conf/images/photos/git-workshop-55246478478.jpg
 ---
 
+{% from "include/ticket-price.html" import price_until with context %}
+
 # Convince Your Manager
 
 Do you need help justifying why your manager should send you to Write the Docs? Do you need help convincing your community to submit a Community Day Project? Don’t worry – you’re not alone. Based on the experiences of some of our previous attendees, we’ve put together two sample emails and a list of resources below. Feel free to adapt and share with your employer and community to convince them that there are many benefits of attending!
@@ -29,8 +31,8 @@ There is a single track of talks, a parallel unconference event, and a community
 
 Costs:
 
-- Conference ticket (https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/tickets/){% if flagticketsonsale or flagsoldout %} - {{tickets.corporate.price}}{% endif %}
-- Virtual ticket (https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/virtual/), if travel isn't possible{% if flagticketsonsale or flagsoldout %} - {{tickets.virtual_corporate.price}}{% endif %}
+- Conference ticket (https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/tickets/){% if flagticketsonsale or flagsoldout %} - {{ price_until(tickets.corporate) }}{% endif %}
+- Virtual ticket (https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/virtual/), if travel isn't possible{% if flagticketsonsale or flagsoldout %} - {{ price_until(tickets.virtual_corporate) }}{% endif %}
 
 Benefits:
 
@@ -56,7 +58,7 @@ When discussing how to pitch the conference, a few generally helpful tips emerge
 
 We offer a corporate concierge service if your company is unable to follow our regular ticket sales process through the website. We can offer payment by invoice, process purchase orders, bank transfers, fill in supplier registration forms, and offer other support. Your tickets will be issued after we have received payment.
 
-The minimum purchase is three tickets{% if flagticketsonsale or flagsoldout %}, at {{tickets.concierge.price}} per ticket{% endif %}. Contact us at [{{email}}](mailto:{{email}}) for this service.
+The minimum purchase is three tickets{% if flagticketsonsale or flagsoldout %}, at {{ price_until(tickets.concierge) }} per ticket{% endif %}. Contact us at [{{email}}](mailto:{{email}}) for this service.
 
 ## Sample Email #2
 
@@ -79,8 +81,8 @@ Community Day is modeled after the concept of “code sprints” or “hackathon
 
 Costs:
 
-- Conference ticket (https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/tickets/){% if flagticketsonsale or flagsoldout %} - {{tickets.corporate.price}}{% endif %}
-- Virtual ticket (https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/virtual/), if travel isn't possible{% if flagticketsonsale or flagsoldout %} - {{tickets.virtual_corporate.price}}{% endif %}
+- Conference ticket (https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/tickets/){% if flagticketsonsale or flagsoldout %} - {{ price_until(tickets.corporate) }}{% endif %}
+- Virtual ticket (https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/virtual/), if travel isn't possible{% if flagticketsonsale or flagsoldout %} - {{ price_until(tickets.virtual_corporate) }}{% endif %}
 
 Community Day Benefits:
 

@@ -182,6 +182,16 @@ def load_conference_context_from_yaml(shortcode, year, year_str, page):
     if 'flagpostconf' not in data and 'ends' in data['date']:
         data['flagpostconf'] = datetime_date.today() > data['date']['ends']
 
+    # Early bird prices run until ``tickets.early_bird_ends`` (the day the
+    # regular prices start, "February 1, 2027"). The flag is set from that
+    # date, unless the config sets it, and like flagpostconf only changes
+    # when the site is rebuilt.
+    tickets = data.get('tickets') or {}
+    if 'flagearlybird' not in data:
+        early_bird_ends = tickets.get('early_bird_ends')
+        data['flagearlybird'] = bool(early_bird_ends) and datetime_date.today() < datetime.strptime(
+            early_bird_ends, '%B %d, %Y').date()
+
     if year < 2020 or not data['flagspeakersannounced']:
         return data
 

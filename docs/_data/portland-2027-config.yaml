@@ -21,20 +21,27 @@ videos:
 # Ticket prices. These are the 2026 prices carried over as placeholders until
 # the 2027 prices are confirmed; they match the draft Tito event.
 tickets:
+  early_bird_ends: "February 1, 2027"  # prices go up on this day
   concierge:
     price: $750
   corporate:
-    price: $650
+    price: $750
+    early_price: $650
   independent:
-    price: $350
+    price: $400
+    early_price: $350
   student:
-    price: $100
+    price: $120
+    early_price: $100
   virtual_corporate:
-    price: $175
+    price: $200
+    early_price: $175
   virtual_independent:
-    price: $100
+    price: $120
+    early_price: $100
   virtual_student:
-    price: $50
+    price: $60
+    early_price: $50
 
 sponsorship:
   second_draft:  # shown as "Supporter" on the site
