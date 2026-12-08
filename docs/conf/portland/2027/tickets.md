@@ -92,11 +92,7 @@ All attendees, in person or virtual, are required to abide by our [Code of Condu
     Purchase this ticket if you are currently enrolled as a student, or don't currently have a source of income.
   </p>
   {% if flagticketsonsale %}
-  <ul>
-    <li>
-      <a href="https://ti.to/writethedocs/write-the-docs-{{shortcode}}-{{year}}">Buy Student or Unemployed Ticket</a>
-    </li>
-  </ul>
+  <p>{{ button_link('https://ti.to/writethedocs/write-the-docs-' ~ shortcode ~ '-' ~ year, 'Buy Student or Unemployed Ticket', year, wrap=False) }}</p>
   {% endif %}
 </div>
 
@@ -111,11 +107,7 @@ All attendees, in person or virtual, are required to abide by our [Code of Condu
     Purchase this ticket if you are paying for yourself, or if you work at a non-profit, a government, or a company with fewer than 10 employees.
   </p>
   {% if flagticketsonsale %}
-  <ul>
-    <li>
-      <a href="https://ti.to/writethedocs/write-the-docs-{{shortcode}}-{{year}}">Buy Independent Ticket</a>
-    </li>
-  </ul>
+  <p>{{ button_link('https://ti.to/writethedocs/write-the-docs-' ~ shortcode ~ '-' ~ year, 'Buy Independent Ticket', year, wrap=False) }}</p>
   {% endif %}
 </div>
 
@@ -131,11 +123,7 @@ All attendees, in person or virtual, are required to abide by our [Code of Condu
     If your company needs to pay by invoice or purchase order, see <a href="/conf/{{shortcode}}/{{year}}/convince-your-manager/#paying-by-invoice-or-purchase-order">how to buy tickets as a company</a>.
   </p>
   {% if flagticketsonsale %}
-  <ul>
-    <li>
-      <a href="https://ti.to/writethedocs/write-the-docs-{{shortcode}}-{{year}}">Buy Corporate Ticket</a>
-    </li>
-  </ul>
+  <p>{{ button_link('https://ti.to/writethedocs/write-the-docs-' ~ shortcode ~ '-' ~ year, 'Buy Corporate Ticket', year, wrap=False) }}</p>
   {% endif %}
 </div>
 
@@ -166,11 +154,7 @@ All attendees, in person or virtual, are required to abide by our [Code of Condu
   <p>
     You can now visit our Write the Docs {{ name }} {{ year }} Pop-Up Shop and order this year's branded shirt. The campaign will run until <strong>{{ shirts.ends }}</strong>.
   </p>
-  <ul>
-    <li>
-      <a href="{{ shirts.url }}">Buy {{ name }} {{ year }} Shirt</a>
-    </li>
-  </ul>
+  <p>{{ button_link(shirts.url, 'Buy ' ~ name ~ ' ' ~ year ~ ' Shirt', year, wrap=False) }}</p>
 </div>
 {% endif %}
 
