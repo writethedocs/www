@@ -4,7 +4,7 @@ og:image: _static/conf/images/headers/{{shortcode}}-{{year}}-opengraph.jpg
 banner: _static/conf/images/photos/auditorium-day-1-55249270408.jpg
 ---
 
-{% from "include/ticket-price.html" import price, heading_price, early_bird_line, full_price_table, price_until with context %}
+{% from "include/ticket-price.html" import price, heading_price, early_bird_line, price_until with context %}
 
 # Tickets
 
@@ -183,11 +183,3 @@ We provide a certificate of attendance on request after the conference. Email us
 ### Do I need a visa to attend?
 
 {{ city }} is in the United States, so you may need a visa or an ESTA depending on where you are travelling from. Check the [U.S. Department of State website](https://travel.state.gov/content/travel/en/us-visas.html) for what applies to you, and apply early. If you need an invitation letter for your application, email us at [{{email}}](mailto:{{email}}) after buying your ticket. If your visa is refused, we refund your ticket in full.
-
-{% if (flagticketsonsale or flagsoldout) and tickets.early_bird_ends %}
-
-## Ticket prices
-
-{{ full_price_table() }}
-
-{% endif %}
