@@ -385,16 +385,10 @@ body .page-content {
                 color: #6b6b6b;
             }
 
-            // In-person and virtual prices sit apart, and each stays on one
-            // line. On a phone each price gets its own line.
+            // Each price in a ticket heading stays on one line.
             .ticket-price {
                 display: block;
                 white-space: nowrap;
-
-                @media (min-width: 640px) {
-                    display: inline-block;
-                    margin-left: 1em;
-                }
             }
 
             // a.headerlink {}
@@ -1249,6 +1243,19 @@ footer {
             font-style: normal;
         }
 
+    }
+}
+
+// The ticket name, in-person price and virtual price sit in columns that line
+// up from one ticket box to the next. On narrower screens each price gets its
+// own line.
+@media (min-width: 1200px) {
+    #tickets .ticket h2 {
+        display: grid;
+        grid-template-columns: 11em 10em auto;
+        justify-content: start;
+        justify-items: start;
+        align-items: baseline;
     }
 }
 

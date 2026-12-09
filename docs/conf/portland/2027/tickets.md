@@ -83,7 +83,7 @@ All attendees, in person or virtual, are required to abide by our [Code of Condu
 
 <div class="ticket" id="student-unemployed">
   <h2>
-    <strong>Student/Unemployed</strong>{% if flagticketsonsale or flagsoldout %}: <span class="ticket-price">{{ heading_price(tickets.student) }} in-person</span> <span class="ticket-price">{{ heading_price(tickets.virtual_student) }} virtual</span>{% endif %}
+    <strong>Student/Unemployed{% if flagticketsonsale or flagsoldout %}:{% endif %}</strong>{% if flagticketsonsale or flagsoldout %} <span class="ticket-price">{{ heading_price(tickets.student) }} in-person</span> <span class="ticket-price">{{ heading_price(tickets.virtual_student) }} virtual</span>{% endif %}
   </h2>
   {% if flagticketsonsale or flagsoldout %}
   {{ early_bird_line(tickets.student, tickets.virtual_student) }}
@@ -98,7 +98,7 @@ All attendees, in person or virtual, are required to abide by our [Code of Condu
 
 <div class="ticket" id="independent">
   <h2>
-    <strong>Independent</strong>{% if flagticketsonsale or flagsoldout %}: <span class="ticket-price">{{ heading_price(tickets.independent) }} in-person</span> <span class="ticket-price">{{ heading_price(tickets.virtual_independent) }} virtual</span>{% endif %}
+    <strong>Independent{% if flagticketsonsale or flagsoldout %}:{% endif %}</strong>{% if flagticketsonsale or flagsoldout %} <span class="ticket-price">{{ heading_price(tickets.independent) }} in-person</span> <span class="ticket-price">{{ heading_price(tickets.virtual_independent) }} virtual</span>{% endif %}
   </h2>
   {% if flagticketsonsale or flagsoldout %}
   {{ early_bird_line(tickets.independent, tickets.virtual_independent) }}
@@ -113,7 +113,7 @@ All attendees, in person or virtual, are required to abide by our [Code of Condu
 
 <div class="ticket" id="corporate">
   <h2>
-    <strong>Corporate</strong>{% if flagticketsonsale or flagsoldout %}: <span class="ticket-price">{{ heading_price(tickets.corporate) }} in-person</span> <span class="ticket-price">{{ heading_price(tickets.virtual_corporate) }} virtual</span>{% endif %}
+    <strong>Corporate{% if flagticketsonsale or flagsoldout %}:{% endif %}</strong>{% if flagticketsonsale or flagsoldout %} <span class="ticket-price">{{ heading_price(tickets.corporate) }} in-person</span> <span class="ticket-price">{{ heading_price(tickets.virtual_corporate) }} virtual</span>{% endif %}
   </h2>
   {% if flagticketsonsale or flagsoldout %}
   {{ early_bird_line(tickets.corporate, tickets.virtual_corporate) }}
