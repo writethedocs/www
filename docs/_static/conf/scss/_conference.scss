@@ -380,6 +380,17 @@ body .page-content {
                 color: #333333;
             }
 
+            // The regular price, crossed out next to the early bird price.
+            s {
+                color: #6b6b6b;
+            }
+
+            // Each price in a ticket heading stays on one line.
+            .ticket-price {
+                display: block;
+                white-space: nowrap;
+            }
+
             // a.headerlink {}
          }
 
@@ -1235,6 +1246,19 @@ footer {
     }
 }
 
+// The ticket name, in-person price and virtual price sit in columns that line
+// up from one ticket box to the next. On narrower screens each price gets its
+// own line.
+@media (min-width: 1200px) {
+    #tickets .ticket h2 {
+        display: grid;
+        grid-template-columns: 11em 10em auto;
+        justify-content: start;
+        justify-items: start;
+        align-items: baseline;
+    }
+}
+
 @media (min-width: 640px) {
 
     .uk-container, .schedule-overview .uk-container {
@@ -1917,6 +1941,25 @@ body .page-content table.benefit-matrix {
         }
         tr.group th {
             position: static;
+        }
+    }
+}
+
+// A benefit matrix with few columns (ticket prices) fits a phone, so it
+// doesn't scroll sideways there.
+body .page-content table.benefit-matrix.fits-phone {
+    @media (max-width: 768px) {
+        display: table;
+        table-layout: fixed;
+
+        th, td {
+            min-width: 0;
+        }
+        thead th {
+            width: 30%;
+        }
+        thead th:first-child {
+            width: 40%;
         }
     }
 }

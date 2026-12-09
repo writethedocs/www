@@ -11,7 +11,7 @@ You can email us at <{{ shortcode }}@writethedocs.org>.
 
 {% if flagspeakersannounced %}
 
-## Press Kit
+## Press kit
 
 If you're looking to get logos or other assets,
 you can find them on our [press-kit](/conf/{{shortcode}}/{{year}}/press-kit) page.
