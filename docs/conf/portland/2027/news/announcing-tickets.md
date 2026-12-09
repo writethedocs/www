@@ -34,20 +34,16 @@ We have kept prices the same for the past 3 years,
 but the costs for venue, food, and many other things continue to go up.
 We are experimenting with early bird pricing this year as a way to soften the price increase.
 
+```{button-link} /conf/{{shortcode}}/{{year}}/tickets/
+:year: {{ year }}
+Get your early bird ticket
+```
 
-<div style="margin: 2em 0;">
-<table border="0" cellpadding="0" cellspacing="0" style="background-color:rgb({{ rgb }}); border:1px solid #4a4a4a; border-radius:5px;">
-<tr>
-   <td align="center" valign="middle" style="color:#FFFFFF; font-family:Helvetica, Arial, sans-serif; font-size:16px; font-weight:bold; letter-spacing:-.5px; line-height:150%; padding-top:15px; padding-right:30px; padding-bottom:15px; padding-left:30px;">
-      <a href="https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/tickets/" target="_blank" style="color:#FFFFFF; text-decoration:none; border-bottom: none;">Get your early bird ticket</a>
-   </td>
-</tr>
-</table>
-</div>
-
-## Website is Live
+## Our full website is live
 
 Our [event website](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/) offers detailed information about our conference events - Speaker Talks, Community Day, Unconference, Lightning Talks, and more! We also offer opportunities to connect outside of the conference programming through our Welcome Reception and Conference Social.
+
+The biggest change from last year is that we're renaming Writing Day to Community Day. It has grown from a single set of projects to a number of different activities over the years, so we wanted to expand the scope and concept. We're still working on how everything fits together, but we're excited to have even more happening on Sunday this year.
 
 View our [event homepage](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/) for a schedule overview, and stay tuned for more updates.
 
