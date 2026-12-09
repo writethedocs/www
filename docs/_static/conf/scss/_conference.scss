@@ -385,6 +385,18 @@ body .page-content {
                 color: #6b6b6b;
             }
 
+            // In-person and virtual prices sit apart, and each stays on one
+            // line. On a phone each price gets its own line.
+            .ticket-price {
+                display: block;
+                white-space: nowrap;
+
+                @media (min-width: 640px) {
+                    display: inline-block;
+                    margin-left: 1em;
+                }
+            }
+
             // a.headerlink {}
          }
 
