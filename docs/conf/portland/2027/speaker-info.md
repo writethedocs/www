@@ -36,7 +36,7 @@ There will be a monitor downstage left that displays what the audience sees on t
 **What to wear**  
 We encourage you to wear clothing that you feel comfortable in. Consider the over-ear microphone when selecting your clothing; make sure there's something for the transmitter to clip onto.
 
-## Pre-conference Schedule
+## Pre-conference schedule
 
 **{{cfp.ends}}**  
 Call for Proposal ends.
@@ -55,7 +55,7 @@ Upload a copy of your slides so our human captioners can prepare for your talk. 
 **{{date.short}}**  
 Folks start giving talks on stage!
 
-## Conference Schedule
+## Conference schedule
 
 ### {{ date.community_day.dotw | upper }}
 
@@ -81,13 +81,13 @@ For example, if you speak Tuesday afternoon, your tech will be during the lunch 
 
 View the full [attendee schedule](/conf/{{shortcode}}/{{year}}/schedule/).
 
-## Speaking Tips
+## Speaking tips
 
 ```{eval-rst}
 {% include "conf/portland/speaking-tips-2025.rst" %}
 ```
 
-## Media Kit
+## Media kit
 
 Share with your communities that you are speaking at the conference.  
 Download copy and graphics from our [Speaker Media Kit](https://drive.google.com/drive/folders/1hujeKUlasLw3xqnEb0EoUbJ18RANN3e_?usp=sharing).

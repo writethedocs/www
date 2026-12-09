@@ -10,7 +10,7 @@ banner: _static/conf/images/photos/git-workshop-55246478478.jpg
 
 Do you need help justifying why your manager should send you to Write the Docs? Do you need help convincing your community to submit a Community Day Project? Don’t worry – you’re not alone. Based on the experiences of some of our previous attendees, we’ve put together two sample emails and a list of resources below. Feel free to adapt and share with your employer and community to convince them that there are many benefits of attending!
 
-## Sample Email #1
+## Sample email #1
 
 ### Convince your manager to send you to Write the Docs
 
@@ -44,7 +44,7 @@ Benefits:
 Thanks in advance, [your name]
 ```
 
-### Corporate Resources
+### Corporate resources
 
 When discussing how to pitch the conference, a few generally helpful tips emerged:
 
@@ -60,7 +60,7 @@ We offer a corporate concierge service if your company is unable to follow our r
 
 The minimum purchase is three tickets{% if flagticketsonsale or flagsoldout %}, at {{ price_until(tickets.concierge) }} per ticket{% endif %}. Contact us at [{{email}}](mailto:{{email}}) for this service.
 
-## Sample Email #2
+## Sample email #2
 
 ### Convince your manager or community to participate in Community Day
 
@@ -104,7 +104,7 @@ Bringing our project to Community Day benefits us as a community. It gives us th
 Thanks in advance, [your name]
 ```
 
-### Community Day Resources
+### Community Day resources
 
 When discussing how to pitch Community Day, a few helpful tips emerged:
 

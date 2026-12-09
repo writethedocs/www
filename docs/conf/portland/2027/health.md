@@ -8,7 +8,7 @@ banner: _static/conf/images/photos/attendee-lounge-55250832089.jpg
 
 **This policy is up to date as of December 2026.**
 
-## Onsite Health and Safety Measures
+## Onsite health and safety measures
 
 Please expect the following measures to be in place at the event:
 
@@ -16,11 +16,11 @@ Please expect the following measures to be in place at the event:
 - Event signage to allow for physical distancing
 - Masks available at registration, while supplies last
 
-## Mask Policy
+## Mask policy
 
 Masks are optional. We are not currently requiring that masks be worn in the venue. 
 
-## No Vaccination or Testing Requirement
+## No vaccination or testing requirement
 
 We will not be requiring any specific COVID-related health measures to attend the event.
 

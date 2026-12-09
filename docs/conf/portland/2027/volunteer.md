@@ -50,7 +50,7 @@ Our volunteer sign up form will open soon. We will close the form once volunteer
   </ol>
 </div>
 
-## Volunteer Roles
+## Volunteer roles
 
 Community Day
 : Assist the Community Day coordinator, direct attendees to specific tables, and support project leads with logistical questions.
@@ -70,7 +70,7 @@ Unfortunately, we cannot offer travel assistance to volunteers. We encourage you
 
 Contact <katie@writethedocs.org> with any additional questions.
 
-## Volunteer Sign Up Form
+## Volunteer sign up form
 
 {% if volunteer.form_url %}
 <iframe src="{{ volunteer.form_url }}?embedded=true" width="100%" height="850" frameborder="0" marginheight="0" marginwidth="0">Loading...</iframe>

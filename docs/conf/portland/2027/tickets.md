@@ -20,7 +20,7 @@ Buy your ticket
 
 {% if shirts and flaghasshirts %}
 
-Conference shirts are also available. See the [Official Conference Shirts](#official-conference-shirts) section below for details.
+Conference shirts are also available. See the [Official conference shirts](#official-conference-shirts) section below for details.
 
 {% endif %}
 
@@ -149,7 +149,7 @@ All attendees, in person or virtual, are required to abide by our [Code of Condu
 
 <div class="ticket" id="official-conference-shirts">
   <h2>
-    <strong>Official Conference Shirts</strong>
+    <strong>Official conference shirts</strong>
   </h2>
   <p>
     You can now visit our Write the Docs {{ name }} {{ year }} Pop-Up Shop and order this year's branded shirt. The campaign will run until <strong>{{ shirts.ends }}</strong>.

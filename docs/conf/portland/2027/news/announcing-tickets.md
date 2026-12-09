@@ -15,7 +15,7 @@ We're thrilled to announce that tickets are now available, with [early bird pric
 
 We'd love to see you at our 15th annual conference in {{city}}, where you can meet fellow documentarians, learn new skills, and get inspired.
 
-## Early Bird Pricing 
+## Early bird pricing 
 
 This year, we’re offering early bird pricing, and it's the same as last year's cost: 
 
@@ -65,7 +65,7 @@ Want to help out and attend for free? Volunteer with us this year! Our volunteer
 
 Visit our [Volunteer page](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/volunteer/) to learn more, or [click here to sign up](https://docs.google.com/forms/d/e/1FAIpQLSfg4roGlnq-ekmzISy8Kea25gfL_psmgF8adLrGAidHuEn7Rw/viewform).
 
-## Call for Proposals
+## Call for proposals
 
 Our Call for Proposals is still open. We'd love to see you onstage this year!
 
@@ -73,7 +73,7 @@ The [Call for Proposals](https://www.writethedocs.org/conf/{{shortcode}}/{{year}
 
 **Submit your talk by {{ cfp.ends }}!**
 
-## Thanks to our Sponsors
+## Thanks to our sponsors
 
 We appreciate the support of our sponsors. Thank you to the following companies:
 
