@@ -70,6 +70,7 @@ flaglivestreaming: bool()
 flagvideos: bool()
 flagpostconf: bool(required=False)  # From 2027 on, set from date.ends when left out
 flagearlybird: bool(required=False)  # Set from tickets.early_bird_ends when left out
+flagcfpclosed: bool(required=False)  # Set from cfp.ends when left out
 flagcancelled: bool(required=False)
 flagisvirtual: bool(required=False)
 

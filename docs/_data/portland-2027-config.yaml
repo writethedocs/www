@@ -21,7 +21,7 @@ videos:
 tickets:
   early_bird_ends: "February 1, 2027"  # prices go up on this day
   concierge:
-    price: $750
+    price: $850
   corporate:
     price: $750
     early_price: $650
@@ -181,9 +181,9 @@ volunteer:
 
 hike:
   date: Saturday, May 1
-  time: 2 PM
+  time: ""  # e.g. 2 PM, once the hike lead confirms
   register_url: ""  # Tito release slug: hike-ticket, once it is on sale
-  walk_time: Time TBD
+  walk_time: ""
   walk_register_url: ""  # Tito release slug: urban-walk-ticket-rose-garden-tour
 
 sponsors:

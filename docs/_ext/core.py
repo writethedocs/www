@@ -192,6 +192,17 @@ def load_conference_context_from_yaml(shortcode, year, year_str, page):
         data['flagearlybird'] = bool(early_bird_ends) and datetime_date.today() < datetime.strptime(
             early_bird_ends, '%B %d, %Y').date()
 
+    # The call for proposals has closed once ``cfp.ends`` ("January 18, 2027")
+    # has passed, so the CFP page can say so after ``flagcfp`` is turned off.
+    # Set from that date unless the config sets it; changes on a rebuild.
+    cfp = data.get('cfp') or {}
+    if 'flagcfpclosed' not in data:
+        try:
+            cfp_ends = datetime.strptime(cfp.get('ends') or '', '%B %d, %Y').date()
+            data['flagcfpclosed'] = datetime_date.today() >= cfp_ends
+        except ValueError:
+            data['flagcfpclosed'] = False
+
     if year < 2020 or not data['flagspeakersannounced']:
         return data
 

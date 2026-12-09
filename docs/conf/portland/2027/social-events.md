@@ -17,7 +17,7 @@ We encourage everyone to drop by on Sunday evening for the conference reception.
 This is a great chance to meet other attendees,
 and make sure you know your way around the conference venue.
 
-- **When:** {{ date.community_day.dotw }}, {{ date.community_day.date }}, {{ date.community_day.reception }}
+- **When:** {{ date.community_day.dotw }}, {{ date.community_day.date }}, in the evening
 - **Where:** {{about.venue}}, 1st floor
 - **Cost:** Included in your in-person ticket
 
@@ -35,8 +35,8 @@ and make sure you know your way around the conference venue.
 Join us for our Monday night social event! This is a great chance to meet more of your fellow documentarians 
 and chat about the conference in a relaxed atmosphere.
 
-- **When:** {{ date.talk_days[0].dotw }}, {{ date.talk_days[0].date }}, {{ date.talk_days[0].social }}
-- **Where:** {{about.social_venue}}
+- **When:** {{ date.talk_days[0].dotw }}, {{ date.talk_days[0].date }}, in the evening
+- **Where:** {% if about.social_venue and about.social_venue != 'TBD' %}{{about.social_venue}}{% else %}Venue announced closer to the conference{% endif %}
 - **Cost:** Included in your in-person ticket
 
 *Both alcoholic and non-alcoholic drinks and snacks will be provided.*

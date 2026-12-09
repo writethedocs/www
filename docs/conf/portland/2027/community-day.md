@@ -36,13 +36,7 @@ Submit your Community Day project
 
 ## How to participate in Community Day?
 
-There will be programming scheduled throughout the day including:
-
-- Writing Day projects
-  - Attendees can lead a project or join and contribute to a project
-- New to Git and GitHub workshops
-- Resume writing session or portfolio review
-- A pre-scheduled roundtable discussion track
+Attendees can lead a project or join and contribute to a project, for a half day or the full day. No additional sign up is required.
 
 More details to be shared as the conference approaches.
 

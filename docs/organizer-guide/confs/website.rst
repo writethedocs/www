@@ -315,6 +315,8 @@ Others will change over time:
   here to override.
 * ``flagsoldout``: is the conference sold out?
 * ``flagcfp``: is the CFP currently open?
+* ``flagcfpclosed``: set from ``cfp.ends`` at build time, so the CFP page says
+  the call has closed once ``flagcfp`` is turned off; set it here to override.
 * ``flagspeakersannounced``: have speakers been announced?
   This flag requires the ``_data/<shortcode>-<year>-sessions.yaml``
   file to exist, which lists the speakers/sessions.
