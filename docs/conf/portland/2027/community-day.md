@@ -38,7 +38,13 @@ Submit your Community Day project
 
 Attendees can lead a project or join and contribute to a project, for a half day or the full day. No additional sign up is required.
 
-More details to be shared as the conference approaches.
+Last year the day also had shorter sessions you could drop into between projects:
+
+- **New to Git and GitHub workshops:** beginner-friendly, around an hour, with 1-on-1 help from volunteer TAs
+- **Resume writing and portfolio review:** feedback on your resume or portfolio from fellow documentarians
+- **Roundtable discussions:** pre-scheduled, facilitated conversations on topics like AI in documentation and API docs
+
+We are planning the {{year}} sessions now and will post them here as they are confirmed.
 
 ## How to participate in a Writing Day project?
 
