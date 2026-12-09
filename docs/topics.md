@@ -2,11 +2,12 @@
 banner: _static/conf/images/headers/2025/lightning-talks.jpg
 ---
 
-# Content by topic
+# Topic index
 
 Over 700 [conference](/conf/) talks and [newsletter](/newsletter/) articles from our community,
 sorted by what they're about.
 Some pieces show up under more than one topic.
+Where our [documentation guide](/guide/) covers a topic, it's linked at the top of that section.
 Enjoy!
 
 If you think something is wrongly categorized, please [let us know](/contact/).
@@ -20,6 +21,8 @@ If you think something is wrongly categorized, please [let us know](/contact/).
 
 ## Writing words
 
+- 📖 Guide: [How to write software documentation](/guide/writing/beginners-guide-to-docs/)
+- 📖 Guide: [Documentation principles](/guide/writing/docs-principles/)
 - 📰 [Getting past tech writer's block](/blog/newsletter-may-2023/#getting-past-tech-writer-s-block)
 - 🎥 [Don't Say Simply](https://www.youtube.com/watch?v=gsT2BBWBVmM)
 - 🎥 [Aw Snap! The Docs, They Are A-Changin’ (with apologies to Bob Dylan)](https://www.youtube.com/watch?v=DYgw6xcpDmE)
@@ -93,6 +96,7 @@ One word vs another, using abbreviations, etc.
 
 ### Screenshots
 
+- 📰 [Using AI to automate screenshots](/blog/newsletter-december-2026/#using-ai-to-automate-screenshots)
 - 📰 [To include screenshots or not](/blog/newsletter-november-2026/#to-include-screenshots-or-not)
 - 📰 [Create a screenshot style guide](/blog/newsletter-november-2025/#create-a-screenshot-style-guide)
 - 📰 [Automating screenshot capture or translation](/blog/newsletter-june-2025/#automating-screenshot-capture-or-translation)
@@ -147,6 +151,7 @@ Including videos and diagrams.
 
 ### API docs
 
+- 📖 Guide: [API documentation tools](/guide/api/api-documentation-tools/)
 - 📰 [Improving your API documentation skills](/blog/newsletter-september-2025/#improving-your-api-documentation-skills)
 - 📰 [Should APIs be documented with code?](/blog/newsletter-october-2024/#should-apis-be-documented-with-code)
 - 📰 [API design with docs in mind](/blog/newsletter-september-2024/#api-design-with-docs-in-mind)
@@ -296,6 +301,8 @@ Including how-tos, reference docs, tutorials, and books.
 
 ### Hiring
 
+- 📖 Guide: [Guide to hiring and getting hired](/hiring-guide/)
+- 📰 [Using writing exercises when hiring ](/blog/newsletter-december-2026/#using-writing-exercises-when-hiring )
 - 📰 [Questions To Ask as an Interviewer](/blog/newsletter-april-2024/#questions-to-ask-as-an-interviewer)
 - 🎥 [Fostering Technical Writing in Developing Nations](https://www.youtube.com/watch?v=DpYFUeeL3KY)
 - 📰 [Using writing tests when hiring](/blog/newsletter-august-2019/#using-writing-tests-when-hiring)
@@ -308,6 +315,7 @@ Including how-tos, reference docs, tutorials, and books.
 
 ### Getting hired
 
+- 📖 Guide: [Guide to hiring and getting hired](/hiring-guide/)
 - 📰 [Doing unpaid work for a job](/blog/newsletter-september-2026/#doing-unpaid-work-for-a-job)
 - 📰 [Are tool experience requirements a myth?](/blog/newsletter-november-2024/#are-tool-experience-requirements-a-myth)
 - 📰 [Handling employment gaps](/blog/newsletter-september-2024/#handling-employment-gaps)
@@ -344,6 +352,7 @@ Including how-tos, reference docs, tutorials, and books.
 
 ### Career growth
 
+- 📖 Guide: [Conquering imposter syndrome](/guide/imposter/)
 - 📰 [Defining a full-stack documentarian](/blog/newsletter-february-2026/#defining-a-full-stack-documentarian)
 - 📰 [Leveling up as a solo documentarian](/blog/newsletter-april-2025/#leveling-up-as-a-solo-documentarian)
 - 📰 [The highs and lows of writing alone](/blog/newsletter-february-2025/#the-highs-and-lows-of-writing-alone)
@@ -410,6 +419,8 @@ Including onboarding new writers
 
 ### Accessibility and inclusivity
 
+- 📖 Guide: [Accessibility guidelines](/guide/writing/accessibility/)
+- 📖 Guide: [Reducing bias in your writing](/guide/writing/reducing-bias/)
 - 📰 [Style guidance for alt text](/blog/newsletter-february-2026/#style-guidance-for-alt-text)
 - 🎥 [ADHD and its impact on the Creative Process for Writers](https://www.youtube.com/watch?v=YLyfhTzADAA)
 - 🎥 [Writing Documentation with Neurodivergent Open Source Contributors In Mind](https://www.youtube.com/watch?v=TV-bawUDibc)
@@ -451,6 +462,7 @@ Including onboarding new writers
 
 ### UX writing
 
+- 📖 Guide: [UX writing](/guide/ux-writing/)
 - 📰 [Edge cases and when (and where!) to document them](/blog/newsletter-june-2022/#edge-cases-and-when-and-where-to-document-them)
 - 🎥 [Invisible influence — the documentation behind UX copy](https://www.youtube.com/watch?v=efmtoJ6Q-0Q)
 - 🎥 [Little words, big ideas: How to write microcopy that works](https://www.youtube.com/watch?v=RBStYOBgeB4)
@@ -495,6 +507,12 @@ Including onboarding new writers
 
 ## Doc tools
 
+- 📖 Guide: [Choosing tools for documentation](/guide/choosing-tools/)
+- 📖 Guide: [Tools for documentation writing](/guide/tools/)
+- 📖 Guide: [Markdown](/guide/writing/markdown/)
+- 📖 Guide: [reStructuredText](/guide/writing/reStructuredText/)
+- 📖 Guide: [AsciiDoc](/guide/writing/asciidoc/)
+- 📖 Guide: [XML](/guide/writing/xml/)
 - 📰 [To buy or build in the age of AI](/blog/newsletter-april-2026/#to-buy-or-build-in-the-age-of-ai)
 - 📰 [Choosing a CCMS or a static site generator](/blog/newsletter-june-2023/#choosing-a-ccms-or-a-static-site-generator)
 - 🎥 [Two years of Markdoc: what we’ve learned about balancing developer and author experience](https://www.youtube.com/watch?v=Js8ZK-eiwAg)
@@ -521,6 +539,7 @@ Including onboarding new writers
 
 ### Docs-as-code
 
+- 📖 Guide: [Docs as Code](/guide/docs-as-code/)
 - 📰 [Migrating from many sources to docs-as-code](/blog/newsletter-july-2026/#migrating-from-many-sources-to-docs-as-code)
 - 📰 [Learn docs-as-code](/blog/newsletter-april-2025/#learn-docs-as-code)
 - 📰 [Where to keep content for reuse in docs-as-code](/blog/newsletter-march-2025/#where-to-keep-content-for-reuse-in-docs-as-code)
@@ -578,6 +597,8 @@ Including onboarding new writers
 
 ### Automation
 
+- 📖 Guide: [DocOps](/guide/doc-ops/)
+- 📖 Guide: [Testing your documentation](/guide/tools/testing/)
 - 📰 [Link-checking tools](/blog/newsletter-may-2022/#link-checking-tools)
 - 🎥 [Unit Test the Docs: Why You Should Test Your Code Examples](https://www.youtube.com/watch?v=yCqteMY3L-g)
 - 🎥 [Beyond spell checking - what else can we check automatically?](https://www.youtube.com/watch?v=8NukYx5ggCM)
@@ -597,6 +618,7 @@ Including onboarding new writers
 
 ### Search
 
+- 📖 Guide: [Search engine optimization (SEO) for documentation](/guide/seo/)
 - 📰 [SEO for docs: How much and how?](/blog/newsletter-april-2025/#seo-for-docs-how-much-and-how)
 - 🎥 [The Search for Search](https://www.youtube.com/watch?v=yMN_XWHEAy4)
 - 🎥 [Making documentation discoverable in search engines](https://www.youtube.com/watch?v=729Fs7JJFAQ)
@@ -637,6 +659,7 @@ Gathering it and acting on it.
 
 ### Measuring docs success
 
+- 📰 [Testing how much documentation helps AI agents](/blog/newsletter-december-2026/#testing-how-much-documentation-helps-ai-agents)
 - 📰 [Measuring Docs Effect on User Experience](/blog/newsletter-february-2024/#measuring-docs-effect-on-user-experience)
 - 📰 [Measuring productivity of docs teams](/blog/newsletter-april-2023/#measuring-productivity-of-docs-teams)
 - 🎥 [Measuring Documentation Success in Open Source: Findings from Google’s Season of Docs Program](https://www.youtube.com/watch?v=HCYJB23Gj2M)
@@ -665,6 +688,7 @@ Gathering it and acting on it.
 
 ### Building docs culture
 
+- 📖 Guide: [Building documentation mindshare in a company](/guide/writing/mindshare/)
 - 📰 [Motivating Contributions to Internal Docs](/blog/newsletter-september-2023/#motivating-contributions-to-internal-docs)
 - 📰 [The importance of docs... in 30 minutes](/blog/newsletter-may-2023/#the-importance-of-docs-in-30-minutes)
 - 🎥 [Adventures in setting up a knowledge system for a research group](https://www.youtube.com/watch?v=5tv4bOPpI7M)
@@ -710,6 +734,7 @@ Gathering it and acting on it.
 
 ### Style guides
 
+- 📖 Guide: [Style Guides](/guide/writing/style-guides/)
 - 📰 [De-personalizing examples](/blog/newsletter-march-2026/#de-personalizing-examples)
 - 📰 [Style guidance for alt text](/blog/newsletter-february-2026/#style-guidance-for-alt-text)
 - 📰 [Create a screenshot style guide](/blog/newsletter-november-2025/#create-a-screenshot-style-guide)
@@ -753,6 +778,7 @@ Including review, editing, and teaching.
 
 ### Customer support
 
+- 📖 Guide: [Producing documentation inside a Support team](/guide/writing/support-team/)
 - 📰 [Supporting documentation, documenting support](/blog/newsletter-february-2020/#supporting-documentation-documenting-support)
 - 🎥 [Power up your support team to create better documentation](https://www.youtube.com/watch?v=8QrsSsSqddc&index=3&list=PLy70RNJ7dYrJ1wANiqa7ObwUnoJjouQjt)
 - 🎥 [Only Interesting Conversations: The symbiotic relationship between docs and support](https://www.youtube.com/watch?v=qXrX6hZO6V0)
@@ -761,6 +787,7 @@ Including review, editing, and teaching.
 
 ### Helping engineers to write
 
+- 📖 Guide: [Documentation best practices for developers](/guide/starting/)
 - 📰 [Tactics for motivating docs contributions](/blog/newsletter-october-2022/#tactics-for-motivating-docs-contributions)
 - 📰 [The engineer and the writer can be friends: tales of collaboration](/blog/newsletter-july-2020/#the-engineer-and-the-writer-can-be-friends-tales-of-collaboration)
 - 🎥 [Teaching geeks to fish: tales of a contagious documentarian](https://www.youtube.com/watch?v=3IlcJYKdP1g)
@@ -773,6 +800,7 @@ Including review, editing, and teaching.
 
 Including product managers, higher-ups, etc.
 
+- 📰 [Communicating your work to managers](/blog/newsletter-december-2026/#communicating-your-work-to-managers)
 - 📰 [Getting others involved in docs](/blog/newsletter-october-2026/#getting-others-involved-in-docs)
 - 📰 [Making your workload visible to others](/blog/newsletter-july-2026/#making-your-workload-visible-to-others)
 - 📰 [Documenting features that don’t exist yet](/blog/newsletter-december-2025/#documenting-features-that-don-t-exist-yet)
@@ -840,6 +868,7 @@ Including product managers, higher-ups, etc.
 
 ### Continuous delivery
 
+- 📖 Guide: [DocOps](/guide/doc-ops/)
 - 📰 [Agile delivery and continuous releases](/blog/newsletter-february-2019/#agile-delivery-and-continuous-releases)
 - 🎥 [Delivering High-Velocity Docs that Keep Pace with Rapid Release Cycles](https://www.youtube.com/watch?v=dHdBsNxtKeI)
 - 🎥 [Continuous Annoyment: Bringing More Zen to a Hectic Writing Environment](https://www.youtube.com/watch?v=y8yhjVYXa20)

@@ -15,7 +15,7 @@ Activations give sponsors a more experiential presence at the conference. They'r
 
 Sponsor branding at Community Day, the opening day of the conference where attendees collaborate on documentation projects. Community Day draws about one third of total conference attendance.
 
-- **Time:** 9:00 AM – 5:00 PM, Sunday
+- **Time:** {{ date.community_day.hours }}, {{ date.community_day.dotw }}
 - **Location:** Conference venue
 
 ### What Write the Docs provides
@@ -54,7 +54,7 @@ Sponsor branding for the Unconference track, which runs in parallel with speaker
 
 Sponsor branding at the Sunday pre-conference Welcome Reception. Can be combined with a [branded food and dessert station](#branded-food-and-dessert-station) for additional presence and signage.
 
-- **Time:** 5:00–7:00 PM, Sunday
+- **Time:** {{ date.community_day.reception }}, {{ date.community_day.dotw }}
 - **Location:** Conference venue
 
 ### What Write the Docs provides
@@ -72,8 +72,8 @@ Sponsor branding at the Sunday pre-conference Welcome Reception. Can be combined
 
 Sponsor branding at the Monday evening party, including branded bar menu and entrance signage. Can be combined with a [branded food and dessert station](#branded-food-and-dessert-station) for additional presence and signage.
 
-- **Time:** 7:00–9:00 PM, Monday
-- **Location:** Jupiter NEXT (900 E Burnside St, 2nd floor)
+- **Time:** {{ date.talk_days[0].social }}, {{ date.talk_days[0].dotw }}
+- **Location:** {{ about.social_venue }}
 
 ### What Write the Docs provides
 
@@ -84,6 +84,29 @@ Sponsor branding at the Monday evening party, including branded bar menu and ent
 ### What the sponsor provides
 
 - Stickers, flyers, or other small collateral for the table
+
+---
+
+## Sponsor-hosted dinner
+
+A dinner for attendees that the sponsor hosts at a restaurant of their choice, on an evening around the conference. Write the Docs lists the dinner alongside the official social events and helps spread the word, and the sponsor invites attendees. Dinners run outside the conference program, so they don't overlap with talks.
+
+- **Time:** Any evening from {{ date.hike.dotw }} to {{ date.talk_days[1].dotw }}. On {{ date.talk_days[0].dotw }}, the evening social runs {{ date.talk_days[0].social }}, so plan the dinner before or after it
+- **Location:** A restaurant or venue near the conference, booked by the sponsor
+- **Available to:** Keystone and Patron sponsors (packages with a booth)
+
+### What Write the Docs provides
+
+- Listing on the [social events](/conf/{{shortcode}}/{{year}}/social-events/) page and the conference schedule, with the sponsor's RSVP link
+- Mention in a pre-conference email to attendees and in the conference Slack channel
+- Sign at the registration table with the dinner details
+
+### What the sponsor provides
+
+- Venue, food and drink, and staff to host the evening
+- RSVP form and guest list. Write the Docs doesn't share attendee information, so invitations go out through the listing, your booth, and your own network
+- Dinner details (venue, time, capacity) 4 weeks before the event for program inclusion
+- Dinner follows the conference [code of conduct](/conf/{{shortcode}}/{{year}}/code-of-conduct/)
 
 ---
 

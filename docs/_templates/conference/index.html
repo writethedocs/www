@@ -118,15 +118,18 @@ section > h1 {
 
       <div class="about-content">
       <h2>What is Write the Docs?</h2>
+      {% if about.summary %}
+      <p>{{ about.summary }}</p>
+      {% endif %}
       <p>
-      Write the Docs is a global community of people who care
-      about documentation: Programmers, Tech Writers,
+      The Write the Docs community brings together people from
+      around the world who care about documentation: Programmers, Tech Writers,
       Customer Support, Designers, Project Managers,
       Developer Advocates, and anyone else who wants people
       to have a great experience with software.
       </p>
       <p>
-      Created in 2013 in Portland, Oregon, WTD has hosted
+      Created in 2013 in Portland, Oregon, Write the Docs has hosted
       conferences around the world in Prague, Sydney,
       Amsterdam, London, and Melbourne.
       </p>
@@ -150,12 +153,10 @@ section > h1 {
 
       </div>
 
-     <div class="picture-set" style="max-width: 45%; padding: 5px;">
-      <span style="padding: 5px; display: flex; align-items: center; justify-content: center; height: 100%;">
+     <div class="picture-set">
         {% if photos.index is defined %}
-        <img src="{{ pathto(photos.index[1], 1) }}" alt="Group photo" style="padding: 25px;">
+        <img src="{{ pathto(photos.index[1], 1) }}" alt="">
         {% endif %}
-        </span>
       </div>
 
     </div>
@@ -165,6 +166,17 @@ section > h1 {
     <div class="uk-container" uk-grid>
       <h2>Schedule Overview</h2>
 
+      {% if date.overview is defined %}
+      {# 2027 onwards: the cards are worked out from date.days. #}
+      {% for card in date.overview %}
+      <div class="schedule-item uk-width-1-3@s">
+        <img style="height: 150px;" src="{{ pathto('_static/conf/images/icons/' + card.icon + '-' + color +  '.svg', 1) }}" alt="">
+        <h3>{{ card.event }} </h3>
+        <em>{{ card.date }} </em>
+        <p>{{ card.summary }} </p>
+      </div>
+      {% endfor %}
+      {% else %}
       {# In a four day conference day_one is a hike/social, day_two is writing day. #}
       {# In a three day conference (no day_one) day_two is writing day shown here. #}
       {% if date.day_one is defined %}
@@ -195,6 +207,7 @@ section > h1 {
       </div>
       {% endif %}
 {% endblock %}
+      {% endif %}
 
 
     {% if flaghasunconf %}
@@ -247,30 +260,26 @@ section > h1 {
 
   {% if flaghashike %}
 
-  <div class="about" id="about">
+  <div class="about testimonials" id="testimonials">
     <div class="uk-container">
-
-     <div class="picture-set" style="max-width: 45%; padding: 5px;">
-      <span style="padding: 5px; display: flex; align-items: center; justify-content: center; height: 100%;">
-        {% if photos.index is defined %}
-        <img src="{{ pathto(photos.index[0], 1) }}" alt="Group photo" style="padding: 25px;">
-        {% endif %}
-        </span>
-      </div>
-
 
       <div class="about-content">
         <h2>Past attendees have said</h2>
 
         <p>
-          The most exciting part of attending Write the Docs is collaborating with open-source projects, networking, and meeting great people who care about documentation –you get to engage in incredible conversations and learn from fellow documentarians!
+          The Write the Docs conference was more than just a professional gathering. It was a journey of personal and professional growth. It brought together a community of like-minded enthusiasts, eager to explore new ideas and challenge the norms of technical writing. I left Portland with fresh perspectives, new friendships, and a renewed appreciation for human creativity.
         </p>
-        <p class="testimonial-author">- <a href="https://www.linkedin.com/in/mario-morales-2780a176/">Mario Morales, Staff Technical Writer at Wizeline</a></p>
+        <p class="testimonial-author"><img class="testimonial-photo" src="{{ pathto('_static/img/speakers/mano-toth.jpg', 1) }}" alt=""> - <a href="https://axiom.co/blog/write-the-docs-2024">Mano Toth, Axiom</a></p>
 
         <p>
-        By attending Write The Docs, I met so many documentation professionals, discovered new opportunities, and learned how to address problems I had yet to face before I faced them. It's clear how much the organizers care about running a thoughtful, inclusive conference, and they do so successfully -- I look forward to it every year.
+          By attending Write The Docs, I met so many documentation professionals, discovered new opportunities, and learned how to address problems I had yet to face before I faced them. It's clear how much the organizers care about running a thoughtful, inclusive conference, and they do so successfully -- I look forward to it every year.
         </p>
-        <p class="testimonial-author">- <a href="https://heyawhite.com/about/">Alexandra White, Senior Tech Writer at Google</a></p>
+        <p class="testimonial-author"><img class="testimonial-photo" src="{{ pathto('_static/img/speakers/alexandra-white.jpg', 1) }}" alt=""> - <a href="https://heyawhite.com/about/">Alexandra White, Senior Tech Writer at Google</a></p>
+
+        <p>
+          It was great connecting with the tech comm community. I chatted with more people over the course of two days than I’ve spoken with for the past six months.
+        </p>
+        <p class="testimonial-author"><img class="testimonial-photo" src="{{ pathto('_static/img/speakers/tom-johnson.jpg', 1) }}" alt=""> - <a href="https://idratherbewriting.com/blog/wtd-conf-2025-reflections">Tom Johnson, I’d Rather Be Writing</a></p>
       </div>
 
 
