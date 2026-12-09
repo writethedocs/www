@@ -11,7 +11,7 @@ banner: _static/conf/images/photos/auditorium-day-1-55249270408.jpg
 {% if flagticketsonsale %}
 
 {.ticket-status}
-Tickets are on sale now! We're excited to invite you to our {{ year }} conference in {{ city }}, on {{ date.main }}.{% if flagearlybird %} Early bird prices go up on {{ tickets.early_bird_ends|without_year }}.{% endif %} Virtual tickets are the same price all year.
+Tickets are on sale now! We're excited to invite you to our {{ year }} conference in {{ city }}, on {{ date.main }}.{% if flagearlybird %} Early bird prices go up on {{ tickets.early_bird_ends|without_year }}.{% endif %} Virtual tickets are always the same price.
 
 ```{button-link} https://ti.to/writethedocs/write-the-docs-{{shortcode}}-{{year}}
 :year: {{ year }}
@@ -78,7 +78,7 @@ All attendees, in person or virtual, are required to abide by our [Code of Condu
 **Tickets will be available in {{ date.tickets_live }}.**
 {% endif %}
 
-## Ticket Types
+## Ticket types
 
 
 <div class="ticket" id="student-unemployed">
@@ -158,7 +158,7 @@ All attendees, in person or virtual, are required to abide by our [Code of Condu
 </div>
 {% endif %}
 
-## Refund Policy
+## Refund policy
 
 Refunds are offered with a 10% processing fee, up to 2 weeks before the conference.
 This includes changing your in-person ticket to virtual, where we will refund the price difference,
@@ -166,7 +166,7 @@ minus the processing fee.
 
 If you need to cancel your ticket for health or visa reasons, we will offer a 100% refund.
 
-## Frequently Asked Questions
+## Frequently asked questions
 
 ### Can I transfer my ticket to someone else?
 

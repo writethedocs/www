@@ -29,7 +29,7 @@ On {{ tickets.early_bird_ends|without_year }}, prices will go up to:
 - Independent: {{ tickets.independent.price }}
 - Student/unemployed: {{ tickets.student.price }}
 
-Can't make it to {{city}}? [Virtual tickets](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/virtual/) are the same price all year:
+Can't make it to {{city}}? [Virtual tickets](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/virtual/) are always the same price:
 
 - Corporate: {{ tickets.virtual_corporate.price }}
 - Independent: {{ tickets.virtual_independent.price }}
