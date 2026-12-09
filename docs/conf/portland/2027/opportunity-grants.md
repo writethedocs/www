@@ -57,7 +57,7 @@ Apply for an Opportunity Grant
 ```
 {% endif %}
 
-## What is Covered
+## What is covered
 
 **All grants include a free conference ticket.** This is the most common and possible grant for us to award. View our [ticket page](/conf/{{shortcode}}/{{year}}/tickets/) for what is included with a conference ticket.
 
@@ -72,7 +72,7 @@ This list can include, but is not limited to:
 
 The application form will ask for an itemized estimate of your costs (in USD), not including the cost of your ticket.
 
-## Grant Amounts
+## Grant amounts
 
 We can cover a maximum of $500 per recipient in cost reimbursement. The cost of your ticket is not included in this limit. This limit allows us to set clear expectations, and distribute our grant budget optimally. If your costs exceed this amount, you are responsible for covering those yourself.
 

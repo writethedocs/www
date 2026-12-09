@@ -34,19 +34,19 @@ Submit your Community Day project
 {% with sponsored = "Community Day is" %}{% include "include/sponsored-by.md" %}{% endwith %}
 {% endif %}
 
-## How to take part in Community Day
+## How to participate in Community Day?
 
 There will be programming scheduled throughout the day including:
 
 - Writing Day projects
-- Attendees can lead a project or join and contribute to a project
+  - Attendees can lead a project or join and contribute to a project
 - New to Git and GitHub workshops
 - Resume writing session or portfolio review
 - A pre-scheduled roundtable discussion track
 
 More details to be shared as the conference approaches.
 
-## How to take part in a Community Day project
+## How to participate in a Writing Day project?
 
 ### Lead a project
 

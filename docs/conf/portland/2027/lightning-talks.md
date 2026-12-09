@@ -48,8 +48,8 @@ Our goal is to have a balance between first-time and experienced speakers.
 
 Submissions are open the following times:
 
-- One week before the conference: accepting {{date.talk_days[0].dotw}}, {{date.talk_days[0].date}} submissions only.
-- During the conference: from {{date.community_day.dotw}}, {{date.community_day.date}} to {{date.talk_days[1].dotw}}, {{date.talk_days[1].date}} morning, until the end of the last morning break.
+- One week before the conference: Submissions for {{date.talk_days[0].dotw}}, {{date.talk_days[0].date}} only.
+- During the conference: From {{date.community_day.dotw}}, {{date.community_day.date}} through the end of the last morning break on {{date.talk_days[1].dotw}}, {{date.talk_days[1].date}}.
 
 You must be attending in person to submit a Lightning Talk.
 
