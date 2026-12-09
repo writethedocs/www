@@ -34,14 +34,11 @@ tickets:
     price: $120
     early_price: $100
   virtual_corporate:
-    price: $200
-    early_price: $175
+    price: $175
   virtual_independent:
-    price: $120
-    early_price: $100
+    price: $100
   virtual_student:
-    price: $60
-    early_price: $50
+    price: $50
 
 sponsorship:
   second_draft:  # shown as "Supporter" on the site

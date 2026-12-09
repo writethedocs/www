@@ -19,10 +19,12 @@
 {% if flagearlybird and ticket.early_price %}<s>{{ ticket.price }}</s> {% endif %}<em>{{ price(ticket) }}</em>
 {%- endmacro -%}
 
-{#- The line under a ticket box heading while early bird is on. -#}
+{#- The line under a ticket box heading while early bird is on. It names the
+    ticket that goes up when only one of the two does. -#}
 {%- macro early_bird_line(ticket, virtual=None) -%}
+{%- set both = ticket.early_price and virtual and virtual.early_price -%}
 {%- if flagearlybird and (ticket.early_price or (virtual and virtual.early_price)) -%}
-<p><strong>Early bird price.</strong> Goes up on {{ tickets.early_bird_ends|without_year }}.</p>
+<p><strong>Early bird price.</strong> {% if both or not virtual %}Goes{% elif ticket.early_price %}In-person goes{% else %}Virtual goes{% endif %} up on {{ tickets.early_bird_ends|without_year }}.</p>
 {%- endif -%}
 {%- endmacro -%}
 
