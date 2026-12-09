@@ -10,6 +10,12 @@ banner: _static/conf/images/photos/git-workshop-55246478478.jpg
 
 Do you need help justifying why your manager should send you to Write the Docs? Do you need help convincing your community to submit a Community Day Project? Don’t worry – you’re not alone. Based on the experiences of some of our previous attendees, we’ve put together two sample emails and a list of resources below. Feel free to adapt and share with your employer and community to convince them that there are many benefits of attending!
 
+<ul class="key-facts">
+  <li><strong>{{ about.attendees }}</strong><span>attendees</span></li>
+  <li><strong>{{ about.documentarians | round | int }}%</strong><span>write or manage docs</span></li>
+  <li><strong>{{ about.manager_level | round | int }}%</strong><span>in a management role</span></li>
+</ul>
+
 ## Sample email #1
 
 ### Convince your manager to send you to Write the Docs
