@@ -17,17 +17,23 @@ We'd love to see you at our 15th annual conference in {{city}}, where you can me
 
 ## Early Bird Pricing 
 
-This year, we’re offering early bird pricing, and it's the same as last year's cost: 
+This year, we’re offering early bird pricing for in-person tickets, and it's the same as last year's cost: 
 
 - Corporate: {{ tickets.corporate.early_price }}
 - Independent: {{ tickets.independent.early_price }}
 - Student/unemployed: {{ tickets.student.early_price }}
 
-On {{ tickets.early_bird_ends|without_year }}, prices will go up to:
+On {{ tickets.early_bird_ends|without_year }}, in-person prices will go up to:
 
 - Corporate: {{ tickets.corporate.price }}
 - Independent: {{ tickets.independent.price }}
 - Student/unemployed: {{ tickets.student.price }}
+
+Can't make it to {{city}}? [Virtual tickets](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/virtual/) are the same price all season:
+
+- Corporate: {{ tickets.virtual_corporate.price }}
+- Independent: {{ tickets.virtual_independent.price }}
+- Student/unemployed: {{ tickets.virtual_student.price }}
 
 We always aim to keep ticket prices low to make the event accessible to as many people as possible.
 We have kept prices the same for the past 3 years,

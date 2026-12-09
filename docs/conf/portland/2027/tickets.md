@@ -11,7 +11,7 @@ banner: _static/conf/images/photos/auditorium-day-1-55249270408.jpg
 {% if flagticketsonsale %}
 
 {.ticket-status}
-Tickets are on sale now! We're excited to invite you to our {{ year }} conference in {{ city }}, on {{ date.main }}.{% if flagearlybird %} Early bird prices go up on {{ tickets.early_bird_ends|without_year }}.{% endif %}
+Tickets are on sale now! We're excited to invite you to our {{ year }} conference in {{ city }}, on {{ date.main }}.{% if flagearlybird %} Early bird prices for in-person tickets go up on {{ tickets.early_bird_ends|without_year }}.{% endif %} Virtual tickets are the same price all season.
 
 ```{button-link} https://ti.to/writethedocs/write-the-docs-{{shortcode}}-{{year}}
 :year: {{ year }}

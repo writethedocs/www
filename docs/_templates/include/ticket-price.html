@@ -51,8 +51,12 @@
   {%- for label, ticket in rows %}
   <tr>
     <th scope="row">{{ label }}</th>
-    <td>{{ ticket.early_price or ticket.price }}</td>
+    {%- if ticket.early_price %}
+    <td>{{ ticket.early_price }}</td>
     <td>{{ ticket.price }}</td>
+    {%- else %}
+    <td colspan="2">{{ ticket.price }} all season</td>
+    {%- endif %}
   </tr>
   {%- endfor %}
 </tbody>
