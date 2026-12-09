@@ -25,21 +25,29 @@ SUBJECT: Professional Development: Documentation Community Conference
 
 I’d like to attend Write the Docs {{ city }} from {{ date.short }}. This three-day event explores the art and science of documentation, and covers a diverse range of topics related to documentation in the software industry.
 
-Write the Docs conferences bring together everyone who writes the docs – Tech Writers, Developers, Developer Relations, Customer Support – making the events an ideal networking opportunity. Each conference successfully combines a number of different event formats to deliver engaging, practical, and timely content.
+Write the Docs conferences bring together everyone who writes the docs – Tech Writers, Developers, Developer Relations, Customer Support – making the events an ideal networking opportunity. Each conference brings together around {{ about.attendees }} documentarians, most of them from companies in the software industry, and roughly 1 in 5 attendees holds a manager-level role.
 
-There is a single track of talks, a parallel unconference event, and a community day with documentation projects, workshops and discussions. The sessions from last year (https://www.writethedocs.org/conf/{{shortcode}}/{{year-1}}/speakers/) will give you a good idea of the kinds of topics covered, many of which are relevant to my work.
+There is a single track of talks, a parallel unconference event, and a Community Day with collaborative documentation projects. The sessions from last year (https://www.writethedocs.org/conf/{{shortcode}}/{{year-1}}/speakers/) will give you a good idea of the kinds of topics covered, many of which are relevant to my work. [Name two or three talks or topics that relate to our current projects.]
 
 Costs:
 
 - Conference ticket (https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/tickets/){% if flagticketsonsale or flagsoldout %} - {{ price_until(tickets.corporate) }}{% endif %}
 - Virtual ticket (https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/virtual/), if travel isn't possible{% if flagticketsonsale or flagsoldout %} - {{ price_until(tickets.virtual_corporate) }}{% endif %}
-
+- Flights - [amount]
+- Hotel, [number] nights - [amount]
+- Meals - [amount]
+- Total - [amount]
+{% if flagearlybird %}
+Early bird prices go up on {{ tickets.early_bird_ends|without_year }}, so I’d like to book before then.
+{% endif %}
 Benefits:
 
 - Discovering solutions to problems I’m facing at work
 - Exposure to the latest ideas, techniques, and tools for software docs
 - Opportunity to learn from the best doc teams in the industry
 - Building professional connections with other documentarians
+
+After the conference, I’ll share a write-up of what I learned with the team. All talks are published on the Write the Docs YouTube channel 2-3 weeks after the event, so the rest of the team can watch the ones that matter to us.
 
 Thanks in advance, [your name]
 ```
