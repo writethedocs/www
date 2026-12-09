@@ -182,9 +182,9 @@ volunteer:
 hike:
   date: Saturday, May 1
   time: 2 PM
-  register_url: "https://ti.to/writethedocs/write-the-docs-portland-2027/with/hike-ticket"
+  register_url: ""  # Tito release slug: hike-ticket, once it is on sale
   walk_time: Time TBD
-  walk_register_url: "https://ti.to/writethedocs/write-the-docs-portland-2027/with/nature-walk"
+  walk_register_url: ""  # Tito release slug: urban-walk-ticket-rose-garden-tour
 
 sponsors:
   keystone:
