@@ -18,8 +18,6 @@ time_format: 12h
 videos:
   playlist: ""  # YouTube playlist, once the videos are up
 
-# Ticket prices. These are the 2026 prices carried over as placeholders until
-# the 2027 prices are confirmed; they match the draft Tito event.
 tickets:
   early_bird_ends: "February 1, 2027"  # prices go up on this day
   concierge:
