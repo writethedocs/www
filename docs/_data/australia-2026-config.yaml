@@ -40,8 +40,8 @@ buttons:
     #   link: /tickets
     # - text: Attendee Guide
     #   link: /attendee-guide
-    - text: Browse the photos
-      link_absolute: https://www.flickr.com/photos/writethedocs/albums/72177720337346154/
+    # - text: Browse the photos
+    #   link_absolute: https://www.flickr.com/photos/writethedocs/albums/72177720337346154/
     - text: Watch the videos!
       link_absolute: https://youtube.com/playlist?list=PLL96oQNIt1Bs&si=EhSptX5GDnC1vrvK
     - text: Conference recap
@@ -65,8 +65,8 @@ buttons:
     #   link: /attendee-guide
     # - text: Watch the Live Stream
     #   link: /livestream
-    - text: Browse the photos
-      link_absolute: https://www.flickr.com/photos/writethedocs/albums/72177720337346154/
+    # - text: Browse the photos
+    #   link_absolute: https://www.flickr.com/photos/writethedocs/albums/72177720337346154/
     - text: Watch the videos!
       link_absolute: https://www.youtube.com/playlist?list=PLd_PJO5sePEI
     - text: Conference recap
