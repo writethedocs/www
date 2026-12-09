@@ -18,11 +18,22 @@ We'd love to see you at our 15th annual conference in {{city}}, where you can me
 ## Early Bird Pricing 
 
 This year, we’re offering early bird pricing, and it's the same as last year's cost: 
-- Corporate: $650
-- Independent: $350
-- Student/unemployed: $100
 
-On February 1, prices will go up, our first price increase in three years. Registering early is the best way to save.
+- Corporate: {{ tickets.corporate.early_price }}
+- Independent: {{ tickets.independent.early_price }}
+- Student/unemployed: {{ tickets.student.early_price }}
+
+On {{ tickets.early_bird_ends|without_year }}, prices will go up to:
+
+- Corporate: {{ tickets.corporate.price }}
+- Independent: {{ tickets.independent.price }}
+- Student/unemployed: {{ tickets.student.price }}
+
+We always aim to keep ticket prices low to make the event accessible to as many people as possible.
+We have kept prices the same for the past 3 years,
+but the costs for venue, food, and many other things continue to go up.
+We are experimenting with early bird pricing this year as a way to soften the price increase.
+
 
 <div style="margin: 2em 0;">
 <table border="0" cellpadding="0" cellspacing="0" style="background-color:rgb({{ rgb }}); border:1px solid #4a4a4a; border-radius:5px;">
