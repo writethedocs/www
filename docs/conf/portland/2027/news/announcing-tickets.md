@@ -47,7 +47,7 @@ We are experimenting with early bird pricing this year as a way to soften the pr
 
 ## Website is Live
 
-Our [event website](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/) offers detailed information about our conference events - Speaker Talks, Writing Day, Unconference, Lightning Talks, and more! We also offer opportunities to connect outside of the conference programming through our Welcome Reception and Conference Social.
+Our [event website](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/) offers detailed information about our conference events - Speaker Talks, Community Day, Unconference, Lightning Talks, and more! We also offer opportunities to connect outside of the conference programming through our Welcome Reception and Conference Social.
 
 View our [event homepage](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/) for a schedule overview, and stay tuned for more updates.
 
