@@ -40,7 +40,7 @@ We have kept prices the same for the past 3 years,
 but the costs for venue, food, and many other things continue to go up.
 We are experimenting with early bird pricing this year as a way to soften the price increase.
 
-```{button-link} /conf/{{shortcode}}/{{year}}/tickets/
+```{button-link} https://ti.to/writethedocs/write-the-docs-{{shortcode}}-{{year}}
 :year: {{ year }}
 Get your early bird ticket
 ```
