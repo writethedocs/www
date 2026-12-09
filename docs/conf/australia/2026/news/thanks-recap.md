@@ -35,7 +35,7 @@ Thanks again to all our speakers, emcees, and folks who asked wonderful question
 
 ## Conference photos
 
-The full set of conference photos is available in our [{{name}} {{year}} Flickr album]({{about.photos}}), thanks to our wonderful photographer [Darren Chan](https://www.darrenchan.com.au/)!
+The full set of conference photos is available in our [Write the Docs Australia 2026 Flickr album](https://www.flickr.com/photos/writethedocs/albums/72177720337346154/)), thanks to our wonderful photographer [Darren Chan](https://www.darrenchan.com.au/)!
 
 You're welcome to use them for non-commercial purposes, such as conference write-ups, as per our [Creative Commons License](https://creativecommons.org/licenses/by-nc-sa/2.0/).
 
