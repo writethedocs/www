@@ -50,7 +50,7 @@ newsletter/newsletter-process
 
 ## Showcase
 
-Information about curating the quarterly Community Showcase.
+Information about picking the Community Showcase work.
 
 ```{toctree}
 :maxdepth: 2
