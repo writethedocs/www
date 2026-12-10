@@ -1,6 +1,6 @@
 # Write the Docs showcase process
 
-Each month, the newsletter includes hand-picked work from the Community Showcase. Similar to how Slack conversations are suggested for the newsletter, the Community Showcase section features content that community members have nominated themselves or on behalf of others, via our [nomination process](showcase/).
+Each month, the newsletter includes hand-picked work from the Community Showcase. Similar to how Slack conversations are suggested for the newsletter, the Community Showcase section features content that community members have nominated themselves or on behalf of others, via our [nomination process](/showcase/).
 
 This doc explains how to gather and select Community Showcase work for publication in the newsletter.
 
@@ -11,7 +11,7 @@ This doc explains how to gather and select Community Showcase work for publicati
 
 ## Review and rate submissions (1-2 weeks before shipping)
 
-Each submission is read and rated independently by the editor and a second reviewer, against the [editorial guidelines](editorial-guidelines).
+Each submission is read and rated independently by the editor and a second reviewer, against the [editorial guidelines](/editorial-guidelines/).
 
 Score each submission on a 1 to 5 grading scale:
 
