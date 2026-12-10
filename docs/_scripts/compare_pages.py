@@ -905,7 +905,8 @@ def write_html(markdown_report: str, title: str) -> str:
         f"<title>{html.escape(title)}</title><style>"
         "body{font:16px/1.5 system-ui,sans-serif;max-width:1100px;margin:2rem auto;padding:0 1rem;color:#222}"
         "pre{background:#f6f8fa;padding:1rem;overflow:auto;font-size:13px;line-height:1.4}"
-        "pre span{display:block}.add{background:#e6ffec}.del{background:#ffebe9}"
+        "pre{white-space:normal}pre span{display:block;white-space:pre;min-height:1.4em}"
+        ".add{background:#e6ffec}.del{background:#ffebe9}"
         "img{max-width:100%;border:1px solid #ccc}code{background:#f0f0f0;padding:0 .2em}"
         "</style></head><body>\n" + "\n".join(body) + "\n</body></html>\n")
 
