@@ -35,11 +35,7 @@ Talk shop with other documentarians all year round: in Slack, at a meetup near y
   </a></li>
   <li><a href="/newsletter/">
     <strong>Newsletter</strong>
-    <span>The best conversations from Slack once a month, plus announcements from our conferences.</span>
-  </a></li>
-  <li><a href="/showcase/">
-    <strong>Community showcase</strong>
-    <span>Writing from the community, picked by our editors every quarter. Nominate your own or someone else's.</span>
+    <span>The best conversations from Slack once a month, a selection of work from the Community Showcase, and news from our conferences.</span>
   </a></li>
   <li><a href="/blog/">
     <strong>Blog</strong>

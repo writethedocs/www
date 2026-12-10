@@ -1,22 +1,17 @@
-Write the Docs showcase process
-###############################
+# Write the Docs showcase process
 
-Once a quarter, we put out the :doc:`Write the Docs Showcase </showcase/>` — a spotlight on written content from across the community. Unlike the :doc:`monthly newsletter </newsletter>`, which rounds up Slack conversations, the Showcase features content that community members have nominated themselves or on behalf of others, via our :doc:`submission process </showcase/>`.
+Each month, the newsletter includes hand-picked work from the Community Showcase. Similar to how Slack conversations are suggested for the newsletter, the Community Showcase section features content that community members have nominated themselves or on behalf of others, via our [nomination process](/showcase/).
 
-This doc explains how to run a Showcase edition from open call to publication.
+This doc explains how to gather and select community showcase work for publication in the newsletter.
 
-`Handy link to the archives </blog/archive/tag/newsletter/>`__.
+## Collect submissions (throughout the month)
 
-Collect submissions (throughout the quarter)
-********************************************
+- **Check the form submissions**. Nominations come in via the Community Showcase form, landing in a shared spreadsheet. Keep an eye on it throughout the month rather than leaving it all to the final week. Use the same spreadsheet and filter the view to the last three months.
+- **Check the #showcase-slushpile channel**. People can respond to posts in the #community-showcase channel with the `:showcase-this:` emoji. The 'Reacji Channeler' plug-in automatically sends tagged posts to the `#showcase-slushpile` channel. Posts must have a minimum of 3 reactions to be nominated. 
 
-Submissions come in via the Showcase form, landing in a shared spreadsheet. Keep an eye on it throughout the quarter rather than leaving it all to the final week. Use the same spreadsheet and just filter the view to the last three months.
+## Review and rate submissions (1-2 weeks before shipping)
 
-
-Review and rate submissions (1-2 weeks before shipping)
-*******************************************************
-
-Each submission is read and rated independently by the editor and a second reviewer, against the :doc:`editorial guidelines <editorial-guidelines>`.
+Each submission is read and rated independently by the editor and a second reviewer, against the [editorial guidelines](editorial-guidelines).
 
 Score each submission on a 1 to 5 grading scale:
 
@@ -28,8 +23,7 @@ Score each submission on a 1 to 5 grading scale:
 
 Once both ratings are in, the editor and reviewer discuss the top-rated submissions and agree on a final selection.
 
-Picking the stories
--------------------
+## Picking what gets featured
 
 Together, the selections for an edition should be a nice balance. That means:
 
@@ -38,76 +32,24 @@ Together, the selections for an edition should be a nice balance. That means:
 * A genuine bar cleared on quality and relevance. It's fine for an edition to run with a few strong picks rather than padding it out with weaker ones.
 * No author or topic overlap with recent editions.
 
-Write up the selections (1 week before shipping)
-************************************************
+## Write up the selections (1 week before shipping)
 
-For each selected submission, write a brief editorial note on why it made the cut: what's good about it, what it's useful for, why it's worth a reader's time. This is different from the monthly newsletter's neutral, just-the-facts tone. The editorial voice here is part of the value, since it's evidence someone actually read and judged the submission rather than just listing it.
+For each selection, write a brief editorial note on why it made the cut: what's good about it, what it's useful for, why it's worth a reader's time. This is different from the newsletter's neutral, just-the-facts tone. The editorial voice here is part of the value, since it's evidence someone actually read and judged the submission rather than just listing it.
 
-Assemble & review (2-3 days before shipping)
-**********************************************
+## Review 
 
-Draft the showcase. Include the selected submissions along with their editorinal note, a brief intro and a call for submissions to the next edition.
-
-Use the outline template::
-
-   :og:image: https://www.writethedocs.org/_static/logo-opengraph.png
-
-   .. post:: [DATE]
-      :tags: showcase
-
-   ###############################################
-   Write the Docs Community Showcase – SEASON YEAR
-   ###############################################
-
-   [INTRO] Welcome to the latest edition of the Write the Docs Community Showcase — a quarterly, editor-picked selection of writing from across the community. Everything here was submitted by community members and read by our editorial team before making the cut.
-
-   ------------------
-   [TITLE OF PIECE 1]
-   ------------------
-
-   **[Creator name]** [plain factual description of what they made]. [Editorial note — what it is, why it made the cut.]
-
-   `Read it here <[URL]>`__
-
-   ------------------
-   [TITLE OF PIECE 2]
-   ------------------
-
-   **[Creator name]** [plain factual description of what they made]. [Editorial note — what it is, why it made the cut.]
-
-   `Read it here <[URL]>`__
-
-   ------------------
-   [TITLE OF PIECE 3]
-   ------------------
-
-   **[Creator name]** [plain factual description of what they made]. [Editorial note — what it is, why it made the cut.]
-
-   `Read it here <[URL]>`__
-
-   ------------------
-   Submit to the next edition
-   ------------------
-
-   [OUTRO] If you've written something about the practice of documentation in the last three months — or want to nominate someone else's work — submissions for the next edition are :doc:`open now </showcase>`.
-   The Showcase publishes quarterly. `View past editions </blog/archive/tag/newsletter/>`__, and subscribe at :doc:`/newsletter` to get the next one in your inbox.
-   — The Write the Docs Showcase team
-
-
-When the content for the showcase is all in place, upload the file to a new branch on GitHub in ``www/docs/blog``. Create a pull request and share in the #showcase channel for review.
+Share the draft in the #showcase-picks channel for review.
 
 Allow 1-2 days for folks to review and leave comments. (Not *everyone* has to review it, but 2-3 sets of extra eyeballs is ideal.)
 
 Resolve all comments, and then when you're ready to send it...
 
-Ship the showcase (0 days before shipping)
-******************************************
+## Share it with the newsletter team
 
-It's the same mechanism as the newsletter: merging the PR takes the post live, and Mailchimp sends it out to subscribers of the Showcase list once the post is tagged correctly.
+Send the Community Showcase content to the #newsletter team channel, for the editor to add to the draft PR. 
 
-We don't notify submitters individually, successful or not. People find out by checking when the edition goes live.
+We don't notify people if their nomination was successful or not. They find out by checking when the newsletter goes live.
 
-Promote it (0 days before shipping)
-***********************************
+## Promotion
 
-Post about the new edition on the WTD LinkedIn page, and drop a link in the #announcements Slack channel.
+Post about the selections in the #community-showcase channel, and create a carousel to share on LinkedIn.
