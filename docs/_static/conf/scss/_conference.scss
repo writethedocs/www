@@ -836,9 +836,8 @@ body .page-content {
 }
 
 // Numbered steps with a photo each, for explaining how an event works
-// (the Unconference page). Stacked on phones, two across from 640px and
-// three across in the page's text column from 1024px. The labels match
-// the key dates above.
+// (the Unconference page). Stacked on phones, two across from 640px.
+// The labels match the key dates above.
 .page-content .steps {
     padding: 8px 0 24px;
 
@@ -888,12 +887,6 @@ body .page-content {
 @media (min-width: 640px) {
     .page-content .steps .steps-list {
         grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (min-width: 1024px) {
-    .page-content .steps .steps-list {
-        grid-template-columns: repeat(3, 1fr);
     }
 }
 

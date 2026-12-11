@@ -54,10 +54,16 @@ View the Unconference schedule
       <p>Write your session title and name on a sticky note, choose a time slot and table number, and place the note on the large schedule.</p>
     </li>
     <li>
-      <img src="/_static/conf/images/photos/unconference-circle-55273867859.jpg" alt="">
+      <img src="/_static/conf/images/pics/portland-unconference.jpg" alt="">
       <span class="step-number">Step 3</span>
-      <h3>Join a session</h3>
-      <p>Sessions run for 35 minutes, at the same time as the talks. Find the table and have a seat. You can join mid-session.</p>
+      <h3>Find the table</h3>
+      <p>Sessions take place at tables and focus on small group interaction. There is no stage or slides.</p>
+    </li>
+    <li>
+      <img src="/_static/conf/images/photos/unconference-circle-55273867859.jpg" alt="">
+      <span class="step-number">Step 4</span>
+      <h3>Join the discussion</h3>
+      <p>Sessions run for 35 minutes, at the same time as the talks. Listen or contribute. You can join mid-session, and change sessions mid-slot.</p>
     </li>
   </ol>
 </div>
