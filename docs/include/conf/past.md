@@ -3,6 +3,7 @@
 - [Portland 2026](/conf/portland/2026/), May 3-5, **Portland, Oregon**
 - [Kenya 2026](https://www.meetup.com/Write-the-Docs-Kenya/events/314376384/), August 8, **Nairobi, Kenya**
 - [Berlin 2026](/conf/berlin/2026/), September 6-8, **Berlin, Germany**
+- [Australia 2026](/conf/australia/2026/), December 3-4, **Melbourne, Australia**
 
 ## 2025 conferences
 
