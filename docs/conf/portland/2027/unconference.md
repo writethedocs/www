@@ -37,6 +37,37 @@ View the Unconference schedule
 {% with sponsored = "The Unconference is" %}{% include "include/sponsored-by.md" %}{% endwith %}
 {% endif %}
 
+## How it works
+
+<div class="steps">
+  <ol class="steps-list">
+    <li>
+      <img src="/_static/conf/images/photos/talk-stage-wide-55259802220.jpg" alt="">
+      <span class="step-number">Step 1</span>
+      <h3>Bring a topic</h3>
+      <p>Anyone can lead a session. Pick up an idea from a talk, or bring anything else you want to discuss.</p>
+    </li>
+    <li>
+      <img src="/_static/conf/images/photos/unconference-board-55266138806.jpg" alt="">
+      <span class="step-number">Step 2</span>
+      <h3>Put it on the schedule</h3>
+      <p>Write your session title and name on a sticky note, choose a time slot and table number, and place the note on the large schedule.</p>
+    </li>
+    <li>
+      <img src="/_static/conf/images/photos/unconference-tables.jpg" alt="">
+      <span class="step-number">Step 3</span>
+      <h3>Find the table</h3>
+      <p>Sessions take place at tables and focus on small group interaction. There is no stage or slides.</p>
+    </li>
+    <li>
+      <img src="/_static/conf/images/photos/unconference-circle-55273867859.jpg" alt="">
+      <span class="step-number">Step 4</span>
+      <h3>Join the discussion</h3>
+      <p>Sessions run for 35 minutes, at the same time as the talks. Listen or contribute. You can join mid-session, and change sessions mid-slot.</p>
+    </li>
+  </ol>
+</div>
+
 ## Virtual Unconference
 
 [Virtual attendees](/conf/{{shortcode}}/{{year}}/virtual/) can join and lead sessions in the virtual Unconference. From the Venueless platform, look for the virtual Unconference track. View [Leading a session](#leading-a-session) below for helpful tips on structuring your Unconference.
