@@ -247,6 +247,10 @@ elif datetime.date(2026, 9, 19) <= datetime.date.today() <= datetime.date(2026, 
     announcement_message = "Australia 2026 tickets are on sale! <a href='/conf/australia/2026/tickets/'>Get your ticket</a>."
 elif datetime.date(2026, 12, 3) <= datetime.date.today() <= datetime.date(2026, 12, 4):
     announcement_message = "Australia 2026: Dec 3-4. <a href='/conf/australia/2026/'>View the conference site</a>."
+elif datetime.date(2026, 12, 9) <= datetime.date.today() <= datetime.date(2027, 4, 30):
+    announcement_message = "Portland 2027: May 2-4. Tickets are on sale! <a href='/conf/portland/2027/tickets/'>Get your ticket</a>."
+elif datetime.date(2027, 5, 1) <= datetime.date.today() <= datetime.date(2027, 5, 4):
+    announcement_message = "Portland 2027: May 2-4. <a href='/conf/portland/2027/'>View the conference site</a>."
 
 # The salary survey, which is open for submissions for part of the year.
 # Update these when the next survey opens; the front page swaps between
@@ -258,10 +262,6 @@ salary_survey = {
     'open': datetime.date.today() <= _salary_survey_closes,
     'closes': f'{_salary_survey_closes.day} {_salary_survey_closes:%B %Y}',
 }
-
-# The welcome to the new website on the front page, shown for about two months
-# after it launched. Take it out of docs/index.md once it has ended.
-new_website_welcome = datetime.date.today() <= datetime.date(2026, 12, 21)
 
 html_context = {
     'conf_py_root': os.path.dirname(os.path.abspath(__file__)),
@@ -276,7 +276,6 @@ html_context = {
     'slack_join': "https://join.slack.com/t/writethedocs/shared_invite/zt-3uxp60m0w-4Ys1SrX798HMyIXpxyD6EQ",
     'slack_form': "https://docs.google.com/forms/d/e/1FAIpQLSdq4DWRphVt1qVqH8NsjNnS0Szu_NljjZRUvyYqR7mdc00zKQ/viewform?usp=sf_link",
     'announcement_message': announcement_message,
-    'new_website_welcome': new_website_welcome,
 }
 # After html_context, which fills in the placeholders in the front page text.
 html_context['community'] = load_community_data(html_context)
