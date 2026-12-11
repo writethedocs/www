@@ -1,6 +1,7 @@
 # This script does the following:
 # - Find all attendees in tito (any state), with their ticket type and activities
-# - Filter for ones that attend onsite or virtually, have a name and email, and have no current venueless link
+# - Filter for ones that attend onsite or virtually, have a name and email (their own, or
+#   those of the order that bought them), and have no current venueless link
 # - Connect and auth to the venueless websockets API
 # - For each of those tickets:
 #   - Determine traits based on ticket type and activities
@@ -77,6 +78,7 @@ pending_tickets = []
 # which is why the ticket type is read from the expanded release below.
 # All states are fetched, not just complete: a ticket with a name and email is usable for
 # a link and an email even while tito still marks it incomplete (filtered below).
+# The registration is the order that bought the ticket, called "order" in the tito UI.
 tito_tickets = []
 page = 1
 while page:
@@ -86,7 +88,7 @@ while page:
             "version": "3.1",
             "page[number]": page,
             "page[size]": 100,
-            "expand": "release,activities",
+            "expand": "release,activities,registration",
         },
         headers=headers,
     )
@@ -132,13 +134,19 @@ for ticket in tito_tickets:
     # Tickets that are neither onsite nor virtual, e.g. workshop only, get no venueless access
     is_attending = "onsite" in traits or "virtual" in traits
     # A name and email are enough to assign a link and mail it, even if tito marks the
-    # ticket incomplete; without them there is nobody to send it to
-    has_details = bool(ticket.get("name") and ticket.get("email"))
+    # ticket incomplete. A ticket nobody has filled in yet has neither, so fall back to
+    # whoever placed the order: they can forward the link, or assign the ticket later.
+    registration = ticket["registration"]
+    name = ticket.get("name") or registration["name"]
+    email = ticket.get("email") or registration["email"]
+    has_details = bool(name and email)
     if not is_attending:
         print(f"NOTE: ticket {ticket_reference} is neither onsite nor virtual, so gets no venueless link")
     elif not has_details:
-        print(f"NOTE: ticket {ticket_reference} has no name or email yet, so gets no venueless link")
-    print(f'Found ticket {ticket["name"]}: {ticket_reference=} {traits=} {venueless_meta=} {is_attending=} {has_details=}')
+        print(f"NOTE: ticket {ticket_reference} and its order have no name or email yet, so gets no venueless link")
+    elif not ticket.get("email"):
+        print(f"NOTE: ticket {ticket_reference} has no email, so its link goes to the order email {email} ({name})")
+    print(f'Found ticket {name}: {ticket_reference=} {traits=} {venueless_meta=} {is_attending=} {has_details=}')
     if not venueless_meta and is_attending and has_details:
         pending_tickets.append((ticket, traits))
     # Traits can change after a link was made, e.g. when someone switches to onsite. Links
