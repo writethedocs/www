@@ -835,6 +835,68 @@ body .page-content {
     }
 }
 
+// Numbered steps with a photo each, for explaining how an event works
+// (the Unconference page). Stacked on phones, two across from 640px and
+// three across in the page's text column from 1024px. The labels match
+// the key dates above.
+.page-content .steps {
+    padding: 8px 0 24px;
+
+    .steps-list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 28px 24px;
+
+        li {
+            margin: 0;
+            padding: 0;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 3 / 2;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        h3 {
+            margin: 2px 0 4px;
+            font-size: 20px;
+            color: $font-black;
+        }
+
+        p {
+            margin: 0;
+        }
+    }
+
+    .step-number {
+        display: block;
+        margin-top: 12px;
+        color: $font-black;
+        font-size: 13px;
+        font-weight: $bold;
+        text-transform: uppercase;
+        letter-spacing: 0.02em;
+    }
+}
+
+@media (min-width: 640px) {
+    .page-content .steps .steps-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .page-content .steps .steps-list {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
 .schedule-overview {
     background-color: #f7f7f7;
     text-align: center;

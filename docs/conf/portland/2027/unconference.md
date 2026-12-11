@@ -37,6 +37,49 @@ View the Unconference schedule
 {% with sponsored = "The Unconference is" %}{% include "include/sponsored-by.md" %}{% endwith %}
 {% endif %}
 
+## How it works
+
+<div class="steps">
+  <ol class="steps-list">
+    <li>
+      <img src="/_static/conf/images/photos/git-workshop-55246478478.jpg" alt="">
+      <span class="step-number">Step 1</span>
+      <h3>Pick a topic</h3>
+      <p>Anyone can lead a session: a group discussion, a show and tell, or a short presentation that leads into a discussion.</p>
+    </li>
+    <li>
+      <img src="/_static/conf/images/photos/unconference-board-55266138806.jpg" alt="">
+      <span class="step-number">Step 2</span>
+      <h3>Sign up</h3>
+      <p>Write your session title and name on a sticky note, choose a time slot and table number, and place the note on the large schedule. The schedule is also posted online.</p>
+    </li>
+    <li>
+      <img src="/_static/conf/images/photos/writing-day-laptops-55246770841.jpg" alt="">
+      <span class="step-number">Step 3</span>
+      <h3>Find the table</h3>
+      <p>Sessions take place at tables and focus on small group interaction. There is no stage or slides.</p>
+    </li>
+    <li>
+      <img src="/_static/conf/images/photos/unconference-circle-55273867859.jpg" alt="">
+      <span class="step-number">Step 4</span>
+      <h3>Talk for 35 minutes</h3>
+      <p>Most sessions are 5-12 people. Listen or contribute to the discussion.</p>
+    </li>
+    <li>
+      <img src="/_static/conf/images/photos/roof-deck-chat-55245881952.jpg" alt="">
+      <span class="step-number">Step 5</span>
+      <h3>Come and go</h3>
+      <p>You can join mid-session, and change sessions mid-slot if you like. Just leave politely.</p>
+    </li>
+    <li>
+      <img src="/_static/conf/images/photos/reception-patio-55248833655.jpg" alt="">
+      <span class="step-number">Step 6</span>
+      <h3>When it's over, it's over</h3>
+      <p>Finish early or continue the discussion elsewhere. Virtual attendees follow the same steps in the Venueless platform.</p>
+    </li>
+  </ol>
+</div>
+
 ## Virtual Unconference
 
 [Virtual attendees](/conf/{{shortcode}}/{{year}}/virtual/) can join and lead sessions in the virtual Unconference. From the Venueless platform, look for the virtual Unconference track. View [Leading a session](#leading-a-session) below for helpful tips on structuring your Unconference.
