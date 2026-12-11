@@ -140,6 +140,7 @@ section > h1 {
 
       {% if flagticketsonsale %}
         <strong><a href="/conf/{{shortcode}}/{{year}}/tickets/">Tickets</a> are on sale now</strong>.
+        {% if flagearlybird %}Early bird prices go up on {{ tickets.early_bird_ends|without_year }}.{% endif %}
         Can't make it to {{ city }}? You can <a href="/conf/{{shortcode}}/{{year}}/virtual/">attend virtually</a>.
       {% endif %}
       </p>
@@ -164,7 +165,7 @@ section > h1 {
 
   <div class="schedule-overview" id="schedule-overview">
     <div class="uk-container" uk-grid>
-      <h2>Schedule Overview</h2>
+      <h2>Schedule overview</h2>
 
       {% for card in date.overview %}
       <div class="schedule-item uk-width-1-3@s">
@@ -204,7 +205,7 @@ section > h1 {
 
     <div class="schedule-item uk-width-1-{{ 1 + date.total_talk_days }}@s">
       <img style="height: 150px;" src="{{ pathto('_static/conf/images/icons/sponsor-expo' + '-' + color +  '.svg', 1) }}"" alt="" >
-      <h3>Sponsor Expo</h3>
+      <h3>Sponsor expo</h3>
       <em>{{ date.conference.date }}</em>
       <p>Engage with our sponsors, discuss job opportunities and interact with new products.</p>
     </div>

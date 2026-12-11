@@ -1,0 +1,65 @@
+{#
+  How a ticket's price reads on the pages that show prices (tickets page,
+  virtual ticket boxes, Convince Your Manager emails). While flagearlybird is
+  on, a ticket with an early_price shows that price and says when the regular
+  price starts; afterwards only the regular price shows, with no config change.
+#}
+{%- macro price(ticket) -%}
+{%- if flagearlybird and ticket.early_price %}{{ ticket.early_price }}{% else %}{{ ticket.price }}{% endif -%}
+{%- endmacro -%}
+
+{#- "$650 until February 1, then $750", for running text such as the sample emails. -#}
+{%- macro price_until(ticket) -%}
+{{ price(ticket) }}{% if flagearlybird and ticket.early_price %} until {{ tickets.early_bird_ends|without_year }}, then {{ ticket.price }}{% endif %}
+{%- endmacro -%}
+
+{#- A price in a ticket box heading: the early bird price, with the regular
+    price crossed out before it while early bird is on. -#}
+{%- macro heading_price(ticket) -%}
+{% if flagearlybird and ticket.early_price %}<s>{{ ticket.price }}</s> {% endif %}<em>{{ price(ticket) }}</em>
+{%- endmacro -%}
+
+{#- The line under a ticket box heading while early bird is on. It names the
+    ticket that goes up when only one of the two does. -#}
+{%- macro early_bird_line(ticket, virtual=None) -%}
+{%- set both = ticket.early_price and virtual and virtual.early_price -%}
+{%- if flagearlybird and (ticket.early_price or (virtual and virtual.early_price)) -%}
+<p><strong>Early bird price.</strong> {% if both or not virtual %}Goes{% elif ticket.early_price %}In-person goes{% else %}Virtual goes{% endif %} up on {{ tickets.early_bird_ends|without_year }}.</p>
+{%- endif -%}
+{%- endmacro -%}
+
+{#- Every price in one table, early bird and regular, for the record. It
+    stays the same after early bird ends. -#}
+{%- macro full_price_table() -%}
+{%- set groups = [('In-person', [('Student/<wbr>Unemployed', tickets.student),
+                                 ('Independent', tickets.independent),
+                                 ('Corporate', tickets.corporate)]),
+                  ('Virtual', [('Student/<wbr>Unemployed', tickets.virtual_student),
+                               ('Independent', tickets.virtual_independent),
+                               ('Corporate', tickets.virtual_corporate)])] -%}
+<table class="benefit-matrix fits-phone">
+<thead>
+  <tr>
+    <th></th>
+    <th scope="col">Early bird</th>
+    <th scope="col">From {{ tickets.early_bird_ends|without_year }}</th>
+  </tr>
+</thead>
+{%- for group, rows in groups %}
+<tbody>
+  <tr class="group"><th colspan="3">{{ group }}</th></tr>
+  {%- for label, ticket in rows %}
+  <tr>
+    <th scope="row">{{ label }}</th>
+    {%- if ticket.early_price %}
+    <td>{{ ticket.early_price }}</td>
+    <td>{{ ticket.price }}</td>
+    {%- else %}
+    <td colspan="2">{{ ticket.price }}</td>
+    {%- endif %}
+  </tr>
+  {%- endfor %}
+</tbody>
+{%- endfor %}
+</table>
+{%- endmacro -%}

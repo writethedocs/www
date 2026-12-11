@@ -3,17 +3,22 @@ template: {{year}}/generic.html
 og:image: _static/conf/images/headers/{{shortcode}}-{{year}}-opengraph.jpg
 banner: _static/conf/images/photos/writing-day-laptops-55246770841.jpg
 ---
-# What is Community Day?
+# Community Day
 
 Held on Sunday, Community Day marks the official start of the conference.
 
-Community Day is what we used to call Writing Day. The day started as a [code sprint](https://en.wikipedia.org/wiki/Sprint_%28software_development%29) for documentation, with attendees bringing a project to lead and/or contributing to someone else's project in half-day or full-day sessions. Those projects are still at the heart of the day.
+Community Day is what we used to call Writing Day, which started as a [code sprint](https://en.wikipedia.org/wiki/Sprint_%28software_development%29) for documentation, with attendees bringing a project to lead and/or contributing to someone else's project in half-day or full-day sessions. Those projects are still at the heart of the day.
 
-## How to Participate in Community Day in {{year}}
+In {{year-1}}, to create more ways for attendees to participate, we expanded the day to include shorter-format options including workshops and roundtable discussions. We had wonderful feedback from these additions and for {{year}} are planning similar programming.
 
-Community Day is available to in-person attendees only. The [virtual conference](/conf/{{shortcode}}/{{year}}/virtual/) component runs **{{date.conference.date}}**.
+## Schedule & logistics
 
-Attendees can lead a project or join and contribute to a project, for a half day or the full day. No additional sign up is required. Ready to submit a Community Day project? Click the link below.
+- **When:** {{date.community_day.dotw}}, {{date.community_day.date}}, {{date.community_day.hours}} {{tz}}
+- **Where:** {{about.venue}}
+- **Who can take part:** In-person attendees only
+- **Cost:** Included in your in-person ticket
+
+See the [Schedule](/conf/{{shortcode}}/{{year}}/schedule/) page for exact times.
 
 {% if community_day.url %}
 ```{button-link} {{ community_day.url }}
@@ -22,34 +27,28 @@ Submit your Community Day project
 ```
 {% endif %}
 
-## Community Day Schedule
-
-**{{date.community_day.dotw}}, {{date.community_day.date}}, {{date.community_day.hours}} {{tz}}**
-
-Exact times will be posted on our [schedule page](/conf/{{shortcode}}/{{year}}/schedule/).
-
 {% if community_day.sponsor %}
 {% set sponsor = sponsors|find_sponsor(community_day.sponsor) %}
 ### Sponsored by
 
-<p style="text-align: center; margin-top: 1em;">
-<a href="{{ sponsor.link }}" style="border-bottom: none;"><img src="{{ sponsor.name|sponsor_photo }}" alt="{{ sponsor.brand }}" style="max-width: 250px;"></a>
-</p>
-
-*Community Day is sponsored by [{{ sponsor.brand }}]({{ sponsor.link }}).*
+{% with sponsored = "Community Day is" %}{% include "include/sponsored-by.md" %}{% endwith %}
 {% endif %}
 
-## How to Prepare
+## How to participate in Community Day?
 
-**Come prepared with the following tools:**
+Attendees can lead a project or join and contribute to a project, for a half day or the full day. No additional sign up is required.
 
-- Laptop, tablet, or other device
-- [GitHub](https://github.com/) account (or an account on another git-based platform)
-- Text editor of your choice for coding or content creation
+Last year the day also had shorter sessions you could drop into between projects:
 
-## How to Participate in a Community Day Project
+- **New to Git and GitHub workshops:** beginner-friendly, around an hour, with 1-on-1 help from volunteer TAs
+- **Resume writing and portfolio review:** feedback on your resume or portfolio from fellow documentarians
+- **Roundtable discussions:** pre-scheduled, facilitated conversations on topics like AI in documentation and API docs
 
-### Lead a Project
+We are planning the {{year}} sessions now and will post them here as they are confirmed.
+
+## How to participate in a Writing Day project?
+
+### Lead a project
 
 Leading a project at Community Day is a wonderful opportunity to engage with documentarians from a variety of backgrounds, experience, and expertise. Their collective wealth of experience can help you upgrade your project documentation and create a more inclusive project. This empowers all of us to work together to create opportunities for each other and bigger, better communities.
 
@@ -60,13 +59,6 @@ Leading a project at Community Day is a wonderful opportunity to engage with doc
 {% if community_day.url %}[Submit projects]({{ community_day.url }}){% else %}Project submissions will open closer to the conference.{% endif %}
 
 Walk-on projects are always welcome. You are still more than welcome to bring a project the day of and announce it during the actual Community Day.
-
-{% if community_day.url %}
-```{button-link} {{ community_day.url }}
-:year: {{ year }}
-Submit your Community Day project
-```
-{% endif %}
 
 **Tips to create and lead a new project effectively:**
 
@@ -80,7 +72,7 @@ Submit your Community Day project
 
 These are suggestions and not requirements. It is perfectly valid to show up to Community Day the day of, tell us about your project, and ask for volunteers. It has been done before and it will be done again.
 
-### Contribute to a Project
+### Contribute to a project
 
 Community Day is the perfect opportunity to participate and learn about new projects and technologies. You are welcome to stay with one project all day or project hop.
 
@@ -93,7 +85,15 @@ Some projects also request project assistants to help answer questions. Serving 
 - **Ask questions.** If you encounter challenges with new concepts and tools, you are in a room surrounded by friendly people from diverse backgrounds and experiences. You can always ask the Welcome Wagon or Registration staff and volunteers. We will help you connect with the right person.
 - **View the project list.** Check out the projects that have been submitted in advance. This will be shared in April. Reminder that some projects are submitted day of.
 
-## Project List
+## How to prepare
+
+**Come prepared with the following tools:**
+
+- Laptop, tablet, or other device
+- [GitHub](https://github.com/) account (or an account on another git-based platform)
+- Text editor of your choice for coding or content creation
+
+## Project list
 
 Projects for {{year}} will be listed here as they are submitted.
 
@@ -112,9 +112,5 @@ We always accept day-of project submissions, too, so you may see projects like a
 - The Documentarian Manifesto
 
 Find specific examples on the [Portland {{year-1}} project list](https://www.writethedocs.org/conf/portland/{{year-1}}/writing-day/#project-list).
-
-## Contact us
-
-Email us at {{ email }} with any questions.
 
 
