@@ -13,21 +13,6 @@
 {{ price(ticket) }}{% if flagearlybird and ticket.early_price %} until {{ tickets.early_bird_ends|without_year }}, then {{ ticket.price }}{% endif %}
 {%- endmacro -%}
 
-{#- A price in a ticket box heading: the early bird price, with the regular
-    price crossed out before it while early bird is on. -#}
-{%- macro heading_price(ticket) -%}
-{% if flagearlybird and ticket.early_price %}<s>{{ ticket.price }}</s> {% endif %}<em>{{ price(ticket) }}</em>
-{%- endmacro -%}
-
-{#- The line under a ticket box heading while early bird is on. It names the
-    ticket that goes up when only one of the two does. -#}
-{%- macro early_bird_line(ticket, virtual=None) -%}
-{%- set both = ticket.early_price and virtual and virtual.early_price -%}
-{%- if flagearlybird and (ticket.early_price or (virtual and virtual.early_price)) -%}
-<p><strong>Early bird price.</strong> {% if both or not virtual %}Goes{% elif ticket.early_price %}In-person goes{% else %}Virtual goes{% endif %} up on {{ tickets.early_bird_ends|without_year }}.</p>
-{%- endif -%}
-{%- endmacro -%}
-
 {#- Every price in one table, early bird and regular, for the record. It
     stays the same after early bird ends. -#}
 {%- macro full_price_table() -%}
@@ -62,4 +47,30 @@
 </tbody>
 {%- endfor %}
 </table>
+{%- endmacro -%}
+
+{#- One row of the ticket table: the ticket's name and who it is for in the
+    first cell, then its prices (early bird and regular in their own columns
+    while early bird is on, otherwise one in-person column) and the virtual
+    price, and a Buy button while tickets are on sale. The description is the
+    call block. -#}
+{%- macro ticket_row(id, name, ticket, virtual) -%}
+<tr id="{{ id }}">
+  <th scope="row">
+    <strong>{{ name }}</strong>
+    <p>{{ caller() }}</p>
+  </th>
+  {%- if flagticketsonsale or flagsoldout %}
+  {%- if flagearlybird %}
+  <td>{{ ticket.early_price or ticket.price }} <span class="unit">early bird</span></td>
+  <td>{{ ticket.price }} <span class="unit">from {{ tickets.early_bird_ends|without_year }}</span></td>
+  {%- else %}
+  <td>{{ ticket.price }} <span class="unit">in-person</span></td>
+  {%- endif %}
+  <td>{{ virtual.price }} <span class="unit">virtual</span></td>
+  {%- if flagticketsonsale %}
+  <td class="buy">{{ button_link('https://ti.to/writethedocs/write-the-docs-' ~ shortcode ~ '-' ~ year, 'Buy', year, wrap=False) }}</td>
+  {%- endif %}
+  {%- endif %}
+</tr>
 {%- endmacro -%}

@@ -4,7 +4,7 @@ og:image: _static/conf/images/headers/{{shortcode}}-{{year}}-opengraph.jpg
 banner: _static/conf/images/photos/auditorium-day-1-55249270408.jpg
 ---
 
-{% from "include/ticket-price.html" import price, heading_price, early_bird_line, price_until with context %}
+{% from "include/ticket-price.html" import ticket_row with context %}
 
 # Tickets
 
@@ -80,70 +80,45 @@ All attendees, in person or virtual, are required to abide by our [Code of Condu
 
 ## Ticket types
 
-
-<div class="ticket" id="student-unemployed">
-  <h2>
-    <strong>Student/Unemployed{% if flagticketsonsale or flagsoldout %}:{% endif %}</strong>{% if flagticketsonsale or flagsoldout %} <span class="ticket-price">{{ heading_price(tickets.student) }} in-person</span> <span class="ticket-price">{{ heading_price(tickets.virtual_student) }} virtual</span>{% endif %}
-  </h2>
-  {% if flagticketsonsale or flagsoldout %}
-  {{ early_bird_line(tickets.student, tickets.virtual_student) }}
-  {% endif %}
-  <p>
-    Purchase this ticket if you are currently enrolled as a student, or don't currently have a source of income.
-  </p>
-  {% if flagticketsonsale %}
-  <p>{{ button_link('https://ti.to/writethedocs/write-the-docs-' ~ shortcode ~ '-' ~ year, 'Buy Student or Unemployed Ticket', year, wrap=False) }}</p>
-  {% endif %}
-</div>
-
-<div class="ticket" id="independent">
-  <h2>
-    <strong>Independent{% if flagticketsonsale or flagsoldout %}:{% endif %}</strong>{% if flagticketsonsale or flagsoldout %} <span class="ticket-price">{{ heading_price(tickets.independent) }} in-person</span> <span class="ticket-price">{{ heading_price(tickets.virtual_independent) }} virtual</span>{% endif %}
-  </h2>
-  {% if flagticketsonsale or flagsoldout %}
-  {{ early_bird_line(tickets.independent, tickets.virtual_independent) }}
-  {% endif %}
-  <p>
-    Purchase this ticket if you are paying for yourself, or if you work at a non-profit, a government, or a company with fewer than 10 employees.
-  </p>
-  {% if flagticketsonsale %}
-  <p>{{ button_link('https://ti.to/writethedocs/write-the-docs-' ~ shortcode ~ '-' ~ year, 'Buy Independent Ticket', year, wrap=False) }}</p>
-  {% endif %}
-</div>
-
-<div class="ticket" id="corporate">
-  <h2>
-    <strong>Corporate{% if flagticketsonsale or flagsoldout %}:{% endif %}</strong>{% if flagticketsonsale or flagsoldout %} <span class="ticket-price">{{ heading_price(tickets.corporate) }} in-person</span> <span class="ticket-price">{{ heading_price(tickets.virtual_corporate) }} virtual</span>{% endif %}
-  </h2>
-  {% if flagticketsonsale or flagsoldout %}
-  {{ early_bird_line(tickets.corporate, tickets.virtual_corporate) }}
-  {% endif %}
-  <p>
-    Purchase this ticket if a company is paying for your attendance. Companies interested in sponsorship can also receive tickets to the conference with a sponsorship package.
-    If your company needs to pay by invoice or purchase order, see <a href="/conf/{{shortcode}}/{{year}}/convince-your-manager/#paying-by-invoice-or-purchase-order">how to buy tickets as a company</a>.
-  </p>
-  {% if flagticketsonsale %}
-  <p>{{ button_link('https://ti.to/writethedocs/write-the-docs-' ~ shortcode ~ '-' ~ year, 'Buy Corporate Ticket', year, wrap=False) }}</p>
-  {% endif %}
-</div>
-
-<div class="ticket">
-  <h2>
+{% set price_columns = 3 if flagearlybird else 2 %}
+<table class="benefit-matrix ticket-table">
+{% if flagticketsonsale or flagsoldout %}
+<thead>
+  <tr>
+    <th scope="col">Ticket</th>
+    {% if flagearlybird %}<th scope="col">Early bird</th><th scope="col">From {{ tickets.early_bird_ends|without_year }}</th>{% else %}<th scope="col">In-person</th>{% endif %}
+    <th scope="col">Virtual</th>
+    {% if flagticketsonsale %}<th scope="col"></th>{% endif %}
+  </tr>
+</thead>
+{% endif %}
+<tbody>
+{% call ticket_row('student-unemployed', 'Student/Unemployed', tickets.student, tickets.virtual_student) %}
+Purchase this ticket if you are currently enrolled as a student, or don't currently have a source of income.
+{% endcall %}
+{% call ticket_row('independent', 'Independent', tickets.independent, tickets.virtual_independent) %}
+Purchase this ticket if you are paying for yourself, or if you work at a non-profit, a government, or a company with fewer than 10 employees.
+{% endcall %}
+{% call ticket_row('corporate', 'Corporate', tickets.corporate, tickets.virtual_corporate) %}
+Purchase this ticket if a company is paying for your attendance. Companies interested in sponsorship can also receive tickets to the conference with a sponsorship package.
+If your company needs to pay by invoice or purchase order, see <a href="/conf/{{shortcode}}/{{year}}/convince-your-manager/#paying-by-invoice-or-purchase-order">how to buy tickets as a company</a>.
+{% endcall %}
+<tr id="opportunity-grants">
+  <th scope="row">
     <strong>Opportunity Grants</strong>
-  </h2>
-  <p>
-    If you need support in paying for your ticket, travel or other costs, you can apply to our Opportunity Grant program.
-  </p>
+    <p>If you need support in paying for your ticket, travel or other costs, you can apply to our Opportunity Grant program.</p>
+  </th>
+  {% if flagticketsonsale or flagsoldout %}
   {% if grants and grants.ends and grants.url %}
-  <p>
-    You can apply until <strong>{{ grants.ends }}, 11:59 PM {{ tz }}</strong> on <a href="https://www.writethedocs.org/conf/{{ shortcode }}/{{ year }}/opportunity-grants/">our website</a>.
-  </p>
+  <td class="apply" colspan="{{ price_columns }}">You can apply until <strong>{{ grants.ends }}, 11:59 PM {{ tz }}</strong>.</td>
+  {% if flagticketsonsale %}<td class="buy">{{ button_link('/conf/' ~ shortcode ~ '/' ~ year ~ '/opportunity-grants/', 'Apply', year, wrap=False, new_tab=False) }}</td>{% endif %}
   {% else %}
-  <p>
-    Grant applications will open soon.
-  </p>
+  <td class="apply" colspan="{{ price_columns + (1 if flagticketsonsale else 0) }}">Grant applications will open soon.</td>
   {% endif %}
-</div>
+  {% endif %}
+</tr>
+</tbody>
+</table>
 
 {% if shirts and flaghasshirts %}
 

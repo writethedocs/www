@@ -380,17 +380,6 @@ body .page-content {
                 color: #333333;
             }
 
-            // The regular price, crossed out next to the early bird price.
-            s {
-                color: #6b6b6b;
-            }
-
-            // Each price in a ticket heading stays on one line.
-            .ticket-price {
-                display: block;
-                white-space: nowrap;
-            }
-
             // a.headerlink {}
          }
 
@@ -1246,19 +1235,6 @@ footer {
     }
 }
 
-// The ticket name, in-person price and virtual price sit in columns that line
-// up from one ticket box to the next. On narrower screens each price gets its
-// own line.
-@media (min-width: 1200px) {
-    #tickets .ticket h2 {
-        display: grid;
-        grid-template-columns: 11em 10em auto;
-        justify-content: start;
-        justify-items: start;
-        align-items: baseline;
-    }
-}
-
 @media (min-width: 640px) {
 
     .uk-container, .schedule-overview .uk-container {
@@ -1960,6 +1936,129 @@ body .page-content table.benefit-matrix.fits-phone {
         }
         thead th:first-child {
             width: 40%;
+        }
+    }
+}
+
+// The tickets page's ticket table: each ticket's name and who it is for in
+// the first column, its prices at heading size, and a Buy button. Below the
+// 720px content column the rows stack, with what each price is for after it.
+body .page-content table.benefit-matrix.ticket-table {
+    font-size: 1em;
+    table-layout: auto;
+
+    th, td {
+        padding: 20px 12px;
+        text-align: left;
+        vertical-align: top;
+    }
+    th:first-child, td:first-child {
+        padding-left: 20px;
+    }
+    th:last-child, td:last-child {
+        padding-right: 20px;
+    }
+    thead th {
+        width: auto;
+        padding-top: 12px;
+        padding-bottom: 12px;
+        white-space: nowrap;
+    }
+    thead th:first-child,
+    tbody th[scope="row"] {
+        width: 42%;
+    }
+    tbody th[scope="row"] {
+        font-weight: $semi-bold;
+        background-color: transparent;
+
+        strong {
+            font-family: $secondary-font-family;
+            font-size: 24px;
+            line-height: 1.2;
+            color: #333333;
+        }
+        p {
+            margin: 8px 0 0;
+            font-size: 16px;
+            line-height: 1.5;
+            color: $copy-color;
+        }
+    }
+    td {
+        font-family: $secondary-font-family;
+        font-size: 24px;
+        line-height: 1.2;
+        white-space: nowrap;
+        color: #333333;
+
+        .unit {
+            display: none;
+        }
+    }
+    td.buy {
+        padding-top: 16px;
+        text-align: right;
+
+        a {
+            padding-left: 16px !important;
+            padding-right: 16px !important;
+        }
+    }
+    td.apply {
+        font-family: $base-body-font-family;
+        font-size: 16px;
+        line-height: 1.5;
+        white-space: normal;
+        color: $copy-color;
+    }
+
+    @media (max-width: 1023px) {
+        display: block;
+        box-shadow: none;
+        border-radius: 0;
+
+        thead {
+            display: none;
+        }
+        tbody, tr, th, td {
+            display: block;
+            width: auto;
+            min-width: 0;
+        }
+        tr {
+            padding: 20px 0;
+            border-bottom: 1px solid #ececea;
+        }
+        tr:last-child {
+            border-bottom: none;
+        }
+        // The base benefit matrix makes the first column sticky on narrow
+        // screens; stacked rows don't want that.
+        th, td,
+        th:first-child, td:first-child,
+        th:last-child, td:last-child,
+        tbody th[scope="row"] {
+            padding: 0;
+            border-bottom: none;
+            position: static;
+            box-shadow: none;
+        }
+        tbody th[scope="row"] {
+            width: auto;
+            margin-bottom: 12px;
+        }
+        td {
+            margin-bottom: 4px;
+            white-space: normal;
+
+            .unit {
+                display: inline;
+            }
+        }
+        td.buy {
+            margin-top: 16px;
+            text-align: left;
         }
     }
 }
