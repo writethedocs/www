@@ -31,10 +31,10 @@ Is this your first time at Write the Docs? Join us for an informal Introduction 
 
 <hr>
 
-## {{date.day_one.dotw}}, {{date.day_one.date}}
+## {{date.talk_days[0].dotw}}, {{date.talk_days[0].date}}
 
 <p>
-{{ date.day_one.summary }}
+{{ date.talk_days[0].summary }}
 </p>
 
 - Conference talks are held in {{about.venue}}
@@ -49,7 +49,7 @@ Is this your first time at Write the Docs? Join us for an informal Introduction 
 {% if flaghasschedule %}
 
 ```{raw} html
-{% with day_schedule=schedule.talks_day1 %}
+{% with day_schedule=date.talk_days[0].sessions %}
 {% include "include/schedule2026.md" %}
 {% endwith %}
 ```
@@ -69,15 +69,15 @@ Snacks and drinks (non-alcoholic & alcoholic) will be provided.
 
 * **Where**: {{ about.social_venue }}
 {% if not flaghasschedule %}
-* **When**: **{{ date.day_one.social_time }} {{ tz }}**
+* **When**: **{{ date.talk_days[0].social }} {{ tz }}**
 {% endif %}
 
 <hr>
 
-## {{date.day_two.dotw}}, {{date.day_two.date}}
+## {{date.talk_days[1].dotw}}, {{date.talk_days[1].date}}
 
 <p>
-{{ date.day_two.summary }}
+{{ date.talk_days[1].summary }}
 </p>
 
 - Conference talks are held in {{about.venue}}
@@ -92,7 +92,7 @@ Snacks and drinks (non-alcoholic & alcoholic) will be provided.
 {% if flaghasschedule %}
 
 ```{raw} html
-{% with day_schedule=schedule.talks_day2 %}
+{% with day_schedule=date.talk_days[1].sessions %}
 {% include "include/schedule2026.md" %}
 {% endwith %}
 ```

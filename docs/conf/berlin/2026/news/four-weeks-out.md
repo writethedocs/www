@@ -50,7 +50,7 @@ View our [Schedule](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/sch
 
 ## Welcome Reception and Night Social
 
-We have two evening events this year. On {{ date.day_two.dotw }} we're hosting a Welcome Reception at {{ about.venue }} from {{ date.day_two.reception_time }} {{ tz }}, right after Writing Day. On {{ date.day_three.dotw }} evening we're hosting an off-site social at Straßenbräu Ausschank 2 from {{ date.day_three.social_time }} {{ tz }}. Drinks and snacks are provided at both events, with non-alcoholic options available.
+We have two evening events this year. On {{ date.writing_day.dotw }} we're hosting a Welcome Reception at {{ about.venue }} from {{ date.writing_day.reception }} {{ tz }}, right after Writing Day. On {{ date.talk_days[0].dotw }} evening we're hosting an off-site social at Straßenbräu Ausschank 2 from {{ date.talk_days[0].social }} {{ tz }}. Drinks and snacks are provided at both events, with non-alcoholic options available.
 
 ## Planning your trip to Berlin
 

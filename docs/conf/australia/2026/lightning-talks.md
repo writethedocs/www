@@ -19,7 +19,7 @@ Our goal is to have a balance between first-time and experienced speakers.
 
 ## Schedule and Logistics
 
-**Date: {{date.day_one.dotw}}, {{date.day_one.date}} and {{date.day_two.dotw}}, {{date.day_two.date}} after lunch**
+**Date: {{date.talk_days[0].dotw}}, {{date.talk_days[0].date}} and {{date.talk_days[1].dotw}}, {{date.talk_days[1].date}} after lunch**
 
 Lightning Talks can be submitted through an online form only. 
 

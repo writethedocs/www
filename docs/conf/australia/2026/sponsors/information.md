@@ -17,14 +17,14 @@ Hi sponsors! We're excited to have you join us for Write the Docs {{ name }} {{ 
 
 The [full schedule](/conf/{{ shortcode }}/{{ year }}/schedule/) will be available around a month before the conference. Times below are approximate and not fully confirmed until it goes live.
 
-**{{ date.day_one.dotw | upper }}, {{ date.day_one.date | upper }}**:
+**{{ date.talk_days[0].dotw | upper }}, {{ date.talk_days[0].date | upper }}**:
 
 * 08:00: Arrival and booth setup for Keystone/Patron sponsors
 * 09:00: Doors to venue/sponsor booths open
 * 10:00–17:00: Speaker Talks and Unconference
 * 17:00–19:30: Social event
 
-**{{ date.day_two.dotw | upper }}, {{ date.day_two.date | upper }}**:
+**{{ date.talk_days[1].dotw | upper }}, {{ date.talk_days[1].date | upper }}**:
 
 * 09:00: Keystone/Patron sponsor arrival
 * 09:30: Doors to venue/sponsor booths open
@@ -34,9 +34,9 @@ The [full schedule](/conf/{{ shortcode }}/{{ year }}/schedule/) will be availabl
 
 ## Conference Overview
 
-* **{{ date.day_one.dotw | upper }}**: Day 1 of Speaker Talks and Unconference. Keystone and Patron sponsors set up their booths before doors open, and are introduced on the main stage after the lightning talks. There are seven speakers, with a short break after each talk. An offsite social gathering follows in the evening.
+* **{{ date.talk_days[0].dotw | upper }}**: Day 1 of Speaker Talks and Unconference. Keystone and Patron sponsors set up their booths before doors open, and are introduced on the main stage after the lightning talks. There are seven speakers, with a short break after each talk. An offsite social gathering follows in the evening.
 
-* **{{ date.day_two.dotw | upper }}**: Day 2 of Speaker Talks and Unconference. There are six speakers this day, leading to an earlier wrap up so people can travel. Schedule reflects {{ date.day_one.dotw }} with slight adjustments to beginning and end times. All materials must be removed from the venue on the last day of the conference.
+* **{{ date.talk_days[1].dotw | upper }}**: Day 2 of Speaker Talks and Unconference. There are six speakers this day, leading to an earlier wrap up so people can travel. Schedule reflects {{ date.talk_days[0].dotw }} with slight adjustments to beginning and end times. All materials must be removed from the venue on the last day of the conference.
 
 ### Venue layout
 
@@ -53,7 +53,7 @@ Each sponsorship includes different opportunities to engage with our attendees. 
 Attendees are always looking for great products to use in their day-to-day workflows, and are curious to learn more about your company.
 
 * **Location:** Main hallway, outside the auditorium
-* **Availability:** {{ date.day_one.dotw }} and {{ date.day_two.dotw }}, full conference hours
+* **Availability:** {{ date.talk_days[0].dotw }} and {{ date.talk_days[1].dotw }}, full conference hours
 
 #### What Write the Docs provides
 
@@ -70,9 +70,9 @@ Attendees are always looking for great products to use in their day-to-day workf
 
 #### Booth logistics
 
-* **Setup:** Sponsor arrival is 08:00 on {{ date.day_one.dotw }}; the venue opens to attendees at 09:00. Arrive on time so your booth is ready before then. Check in with the Sponsorship Coordinator for specific setup questions.
+* **Setup:** Sponsor arrival is 08:00 on {{ date.talk_days[0].dotw }}; the venue opens to attendees at 09:00. Arrive on time so your booth is ready before then. Check in with the Sponsorship Coordinator for specific setup questions.
 * **Presence:** The most important times to staff your booth are during breaks and at the start of lunch, when attendees are most engaged and free to chat.
-* **Load-out:** You are responsible for loading in and out your entire booth setup. All materials must be out of the venue by 17:30 on {{ date.day_two.dotw }}.
+* **Load-out:** You are responsible for loading in and out your entire booth setup. All materials must be out of the venue by 17:30 on {{ date.talk_days[1].dotw }}.
 * **Tips:** Engage with folks as both a sponsor and attendee. QR codes are a great way to get people to a website quickly — we recommend a service like <https://www.qr-code-generator.com/> to create these.
 
 ### Sponsor introduction
@@ -81,13 +81,13 @@ If you have a sponsorship booth, you will have time on the main stage to introdu
 
 **Logistics**:
 
-* Sponsor introductions happen after the lightning talks on {{ date.day_one.dotw }}.
+* Sponsor introductions happen after the lightning talks on {{ date.talk_days[0].dotw }}.
 * Keystone sponsors have 60 seconds and Patron sponsors have 30 seconds, to ensure all sponsors have equal time.
 * You will have a slide on the stage with your company logo. Let us know if you'd like a custom one with more detail, such as a QR code.
 
 ### Lightning Talk Sponsor
 
-If you are sponsoring a Lightning Talk, you will be given 60 seconds to share about your company. This will occur on {{ date.day_one.dotw }} OR {{ date.day_two.dotw }} after lunch. If you want to use a slide for your introduction, let us know. Otherwise, we will create a slide with your logo.
+If you are sponsoring a Lightning Talk, you will be given 60 seconds to share about your company. This will occur on {{ date.talk_days[0].dotw }} OR {{ date.talk_days[1].dotw }} after lunch. If you want to use a slide for your introduction, let us know. Otherwise, we will create a slide with your logo.
 
 ### Participate in Writing Day
 
@@ -102,7 +102,7 @@ Host an Unconference session. This is a wonderful opportunity to lead, contribut
 
 **Logistics**:
 
-* Sessions are 40 minutes in length on {{ date.day_one.dotw }} and {{ date.day_two.dotw }}.
+* Sessions are 40 minutes in length on {{ date.talk_days[0].dotw }} and {{ date.talk_days[1].dotw }}.
 * Let us know in advance if you plan to run an unconference session so we can confirm a suitable timeslot for you.
 * View more on how to Lead a Session on our [Unconference](/conf/{{ shortcode }}/{{ year }}/unconference/) page.
 
@@ -129,6 +129,6 @@ You should have received a unique URL with a discount code for your sponsorship 
 * Sponsors are responsible for all sponsorship materials after they arrive at the venue.
 * Sponsors are responsible for mailing all materials after the conference.
 * Please print your return shipping labels prior to coming to the venue to send your materials back.
-* **All materials must be out of the venue by 17:30 on {{ date.day_two.dotw }}.**
+* **All materials must be out of the venue by 17:30 on {{ date.talk_days[1].dotw }}.**
 
 If you have any further questions, reach out to Eric Holscher or <sponsorship@writethedocs.org>.

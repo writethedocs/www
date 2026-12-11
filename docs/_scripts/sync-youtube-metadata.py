@@ -594,7 +594,8 @@ def cmd_lt(args):
 def build_playlist_order(schedule_path, sessions_path, lt_yaml_path):
     """Return a list of (video_id, label) in conference-schedule order.
 
-    Walks ``talks_day1`` then ``talks_day2`` in the schedule YAML. Each entry
+    Walks the talk days in the schedule YAML: the ``talks`` days of its
+    ``days`` list, or ``talks_day1`` and ``talks_day2`` in 2025 and earlier. Each entry
     with a ``slug`` is looked up in the sessions YAML for its ``youtubeId``.
     Entries whose ``title`` contains "Lightning Talks" pull the matching day's
     video from the LT YAML.
@@ -610,9 +611,13 @@ def build_playlist_order(schedule_path, sessions_path, lt_yaml_path):
     lt_days = lt_data.get("days", [])
 
     order = []
-    for day_key, lt_day in (("talks_day1", lt_days[0] if len(lt_days) > 0 else None),
-                            ("talks_day2", lt_days[1] if len(lt_days) > 1 else None)):
-        for item in schedule.get(day_key, []) or []:
+    if "days" in schedule:
+        talk_days = [day["sessions"] for day in schedule["days"] if day["kind"] == "talks"]
+    else:
+        talk_days = [schedule.get(key) or [] for key in ("talks_day1", "talks_day2")]
+    for number, day_schedule in enumerate(talk_days[:2]):
+        lt_day = lt_days[number] if len(lt_days) > number else None
+        for item in day_schedule:
             slug = item.get("slug")
             title = item.get("title", "") or ""
             if slug:

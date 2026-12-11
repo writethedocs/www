@@ -26,41 +26,41 @@ The website is full of useful information about the conference, venue, and {{ ci
 
 ## How to Participate in the Conference
 
-- **Writing Day:** Join us on {{ date.day_two.dotw }} to collaborate with fellow documentarians on a project. We've already shared the full schedule, and it's all on the [Writing Day page](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/writing-day/). If you'd like to join the **New to Git** workshop, [sign up soon]({{ writing_day.git_signup_url }}), since space is limited. Everything else is drop-in, and you're welcome to bring your own project.
-- **Welcome Reception:** Do not miss our {{ date.day_two.dotw }} evening reception at {{ about.venue }}! Everyone with a conference ticket is welcome, whether or not you join Writing Day. Pick up your badge, meet other attendees, and enjoy drinks and snacks on us.
+- **Writing Day:** Join us on {{ date.writing_day.dotw }} to collaborate with fellow documentarians on a project. We've already shared the full schedule, and it's all on the [Writing Day page](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/writing-day/). If you'd like to join the **New to Git** workshop, [sign up soon]({{ writing_day.git_signup_url }}), since space is limited. Everything else is drop-in, and you're welcome to bring your own project.
+- **Welcome Reception:** Do not miss our {{ date.writing_day.dotw }} evening reception at {{ about.venue }}! Everyone with a conference ticket is welcome, whether or not you join Writing Day. Pick up your badge, meet other attendees, and enjoy drinks and snacks on us.
 - **Speaker Talks:** Take a look at our schedule and pick the talks you want to attend. [View our lineup here](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/schedule/#monday-september-7).
-- **Unconference:** Lead or attend a session so you can connect with like-minded folks about topics you care about. We're accepting sign-ups for {{ date.day_three.dotw }} morning sessions now. [Learn more about signing up](#monday-unconference-sessions-open).
-- **Lightning Talks:** Do you have an idea, concept, or topic you'd like to share with our community in five minutes? We're now accepting {{ date.day_three.dotw }} submissions. [Learn more about submitting a talk](#monday-lightning-talk-submissions-open).
-- **{{ date.day_three.dotw }} Night Social:** Our offsite gathering is an informal way to relax with fellow attendees, and again enjoy some drinks and snacks on us! Held at {{ about.social_venue }}.
+- **Unconference:** Lead or attend a session so you can connect with like-minded folks about topics you care about. We're accepting sign-ups for {{ date.talk_days[0].dotw }} morning sessions now. [Learn more about signing up](#monday-unconference-sessions-open).
+- **Lightning Talks:** Do you have an idea, concept, or topic you'd like to share with our community in five minutes? We're now accepting {{ date.talk_days[0].dotw }} submissions. [Learn more about submitting a talk](#monday-lightning-talk-submissions-open).
+- **{{ date.talk_days[0].dotw }} Night Social:** Our offsite gathering is an informal way to relax with fellow attendees, and again enjoy some drinks and snacks on us! Held at {{ about.social_venue }}.
 - **Virtually:** Want to stream speaker talks and Q&As from the comfort of your own home? [Attend the conference virtually](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/virtual/).
 
 There are still [a few tickets available](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/tickets/). Virtual registration will close on September 6.
 
-## {{ date.day_three.dotw }} Unconference Sessions Open
+## {{ date.talk_days[0].dotw }} Unconference Sessions Open
 
-We've already opened up the {{ date.day_three.dotw }} morning Unconference sign-ups! Unconferences are amazing ways to foster connection within our community, and we hope this gives more visibility to the earlier {{ date.day_three.dotw }} slots. [Learn more about the Unconference here](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/unconference/).
+We've already opened up the {{ date.talk_days[0].dotw }} morning Unconference sign-ups! Unconferences are amazing ways to foster connection within our community, and we hope this gives more visibility to the earlier {{ date.talk_days[0].dotw }} slots. [Learn more about the Unconference here](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/unconference/).
 
 {% if unconf.url %}
 ```{button-link} {{ unconf.url }}
 :year: {{ year }}
-Sign up to Lead a {{ date.day_three.dotw }} Morning Unconference Session
+Sign up to Lead a {{ date.talk_days[0].dotw }} Morning Unconference Session
 ```
 {% endif %}
 
 And as always, sign-ups are also welcome during the conference.
 
-## {{ date.day_three.dotw }} Lightning Talk Submissions Open
+## {{ date.talk_days[0].dotw }} Lightning Talk Submissions Open
 
-We have opened up {{ date.day_three.dotw }} Lightning Talk submissions. Lightning Talks are a wonderful way to share an idea, concept, or piece of information you find interesting, in an informal five-minute talk. [Learn more about giving a Lightning Talk here.](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/lightning-talks/)
+We have opened up {{ date.talk_days[0].dotw }} Lightning Talk submissions. Lightning Talks are a wonderful way to share an idea, concept, or piece of information you find interesting, in an informal five-minute talk. [Learn more about giving a Lightning Talk here.](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/lightning-talks/)
 
 {% if lightning_talks.signup_url %}
 ```{button-link} {{ lightning_talks.signup_url }}
 :year: {{ year }}
-Submit your {{ date.day_three.dotw }} Lightning Talk
+Submit your {{ date.talk_days[0].dotw }} Lightning Talk
 ```
 {% endif %}
 
-{{ date.day_four.dotw }} Lightning Talk sign-ups will open later.
+{{ date.talk_days[1].dotw }} Lightning Talk sign-ups will open later.
 
 ## Access to the Virtual Platform
 
@@ -82,7 +82,7 @@ We'll be posting announcements in that channel throughout the conference, and we
 
 **Where do I check in?**
 
-Registration opens on {{ date.day_two.dotw }} morning for Writing Day, and is open for the entire conference on {{ date.day_three.dotw }} and {{ date.day_four.dotw }}. It is located at the entrance of {{ about.venue }}.
+Registration opens on {{ date.writing_day.dotw }} morning for Writing Day, and is open for the entire conference on {{ date.talk_days[0].dotw }} and {{ date.talk_days[1].dotw }}. It is located at the entrance of {{ about.venue }}.
 
 **How can I stream talks?**
 
@@ -107,7 +107,7 @@ Writing Day and Unconference sessions are not recorded.
 
 ## Thanks To Our Sponsors
 
-Thanks to our sponsors for supporting the conference this year. A number of them will be present on {{ date.day_three.dotw }} and {{ date.day_four.dotw }}. We hope you get a chance to talk with them while you're here.
+Thanks to our sponsors for supporting the conference this year. A number of them will be present on {{ date.talk_days[0].dotw }} and {{ date.talk_days[1].dotw }}. We hope you get a chance to talk with them while you're here.
 
 A message from Mintlify:
 

@@ -22,14 +22,14 @@ All times are in [{{ tz }}](https://time.is/{{ tz }}).
 
 <hr>
 
-## {{date.day_one.dotw}}, {{date.day_one.date}}
+## {{date.talk_days[0].dotw}}, {{date.talk_days[0].date}}
 
-{{ date.day_one.summary }}
+{{ date.talk_days[0].summary }}
 
 {% if flaghasschedule %}
 
 ```{raw} html
-{% with day_schedule=schedule.talks_day1 %}
+{% with day_schedule=date.talk_days[0].sessions %}
 {% include "include/schedule2026.md" %}
 {% endwith %}
 ```
@@ -45,7 +45,7 @@ Talks are around 30 minutes, with moderated 10 minute Q&A.
 
 - **Where**: Venueless virtual platform
 {% if not flaghasschedule %}
-- **When**: **{{ date.day_one.talk_time }} {{ tz }}**
+- **When**: **{{ date.talk_days[0].hours }} {{ tz }}**
 {% endif %}
 - **Details**: [Speakers and talks](/conf/{{shortcode}}/{{year}}/speakers/)
 
@@ -53,14 +53,14 @@ Talks are around 30 minutes, with moderated 10 minute Q&A.
 
 You can socialize with other virtual attendees in the various hallway channels.
 
-## {{date.day_two.dotw}}, {{date.day_two.date}}
+## {{date.talk_days[1].dotw}}, {{date.talk_days[1].date}}
 
-{{ date.day_two.summary }}
+{{ date.talk_days[1].summary }}
 
 {% if flaghasschedule %}
 
 ```{raw} html
-{% with day_schedule=schedule.talks_day2 %}
+{% with day_schedule=date.talk_days[1].sessions %}
 {% include "include/schedule2026.md" %}
 {% endwith %}
 ```
@@ -76,7 +76,7 @@ Talks are around 30 minutes, with moderated 10 minute Q&A.
 
 - **Where**: Venueless virtual platform
 {% if not flaghasschedule %}
-- **When**: **{{ date.day_two.talk_time }} {{ tz }}**
+- **When**: **{{ date.talk_days[1].hours }} {{ tz }}**
 {% endif %}
 - **Details**: [Speakers and talks](/conf/{{shortcode}}/{{year}}/speakers/)
 

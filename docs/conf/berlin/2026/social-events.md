@@ -13,23 +13,23 @@ we will have social events planned to help you connect with other attendees.
 
 ## Welcome Reception
 
-New this year, we are hosting our Welcome Reception on {{date.day_two.dotw}} evening.
+New this year, we are hosting our Welcome Reception on {{date.writing_day.dotw}} evening.
 This is a great chance to get your badge, meet other attendees,
 and make sure you know your way around the conference venue.
 
 **Where**: {{about.venue}}
 
-**When**: {{date.day_two.dotw}}, {{date.day_two.reception_time}} {{tz}}
+**When**: {{date.writing_day.dotw}}, {{date.writing_day.reception}} {{tz}}
 
 Both alcoholic and non-alcoholic drinks and snacks will be provided.
 
-## {{date.day_three.dotw}} Night Social
+## {{date.talk_days[0].dotw}} Night Social
 
-Join us for our {{date.day_three.dotw}} night social event! This is a great chance to meet more of your fellow documentarians
+Join us for our {{date.talk_days[0].dotw}} night social event! This is a great chance to meet more of your fellow documentarians
 and chat about the conference in a relaxed atmosphere.
 
 **Where**: {{about.social_venue}}
 
-**When**: {{date.day_three.dotw}}, {{date.day_three.social_time}} {{tz}}
+**When**: {{date.talk_days[0].dotw}}, {{date.talk_days[0].social}} {{tz}}
 
 Both alcoholic and non-alcoholic drinks and snacks will be provided.

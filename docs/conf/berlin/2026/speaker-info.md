@@ -63,11 +63,11 @@ Folks start giving talks on stage!
 
 ## Conference Schedule
 
-### {{ date.day_two.dotw | upper }}
+### {{ date.writing_day.dotw | upper }}
 
 There are no speaker-specific requirements this day but we encourage you to join us for Writing Day and our Welcome Reception.
 
-### {{ date.day_three.dotw | upper }}
+### {{ date.talk_days[0].dotw | upper }}
 
 - 09:00-09:30: Morning Speaker tech checks at main stage
 - 10:00-12:05: Speaker Talks
@@ -76,7 +76,7 @@ There are no speaker-specific requirements this day but we encourage you to join
 - 17:20-17:25: Speaker photo for all speakers
 
 
-### {{ date.day_four.dotw | upper }}
+### {{ date.talk_days[1].dotw | upper }}
 
 - 09:00-09:30: Morning Speaker tech checks at main stage
 - 10:00-12:05: Speaker Talks
