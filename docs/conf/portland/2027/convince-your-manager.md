@@ -68,12 +68,6 @@ When discussing how to pitch the conference, a few generally helpful tips emerge
 - Establishes your team's reputation for caring about their docs.
 - Share info about previous conferences. View the [main page overview](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/) explaining Write the Docs, history, and schedule overview.
 
-### Paying by invoice or purchase order
-
-We offer a corporate concierge service if your company is unable to follow our regular ticket sales process through the website. We can offer payment by invoice, process purchase orders, bank transfers, fill in supplier registration forms, and offer other support. Your tickets will be issued after we have received payment.
-
-The minimum purchase is three tickets{% if flagticketsonsale or flagsoldout %}, at {{ price_until(tickets.concierge) }} per ticket{% endif %}. Contact us at [{{email}}](mailto:{{email}}) for this service.
-
 ## Sample email #2
 
 ### Convince your manager or community to participate in Community Day
@@ -128,3 +122,7 @@ When discussing how to pitch Community Day, a few helpful tips emerged:
 - Establishes your team's reputation for caring about their docs.
 - Review the [tips for leading a project](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/community-day/#lead-a-project) at Community Day.
 - Share info about previous conferences. View the [main page overview](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/) explaining Write the Docs, history, and schedule overview.
+
+## Paying by invoice or purchase order
+
+We offer a corporate concierge service if your company is unable to follow our regular ticket sales process through the website. We can offer payment by invoice, process purchase orders, bank transfers, fill in supplier registration forms, and offer other support. The minimum purchase is three tickets{% if flagticketsonsale or flagsoldout %}, at {{ price_until(tickets.concierge) }} per ticket{% endif %}. Your tickets will be issued after we have received payment. Contact us at [{{email}}](mailto:{{email}}) for this service.
