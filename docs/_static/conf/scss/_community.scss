@@ -1334,22 +1334,6 @@ p.home-section-more {
     }
 }
 
-// A short note at the top of the front page, such as the welcome to the
-// new website: smaller than the sections below it.
-.home-welcome {
-    padding: 40px 0;
-    text-align: center;
-
-    > h2 {
-        margin-bottom: 12px;
-        font-size: 26px;
-    }
-
-    p {
-        margin-bottom: 0;
-    }
-}
-
 // Upcoming conference cards, with each conference's logo, on the front page
 // and the conferences page (_templates/community/conference-cards.html).
 ul.conference-cards {
