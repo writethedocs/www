@@ -219,10 +219,11 @@ sponsors:
     - name: mintlify
       link: https://mintlify.com/?utm_source=writethedocs&utm_medium=referral
       brand: Mintlify
-      width: 220px  # match Nytril's width under the patron logo height
+      width: 370px  # the wordmark after the icon then matches the width of Nytril's
     - name: nytril
       link: https://www.nytril.com?utm_source=wtd
       brand: Nytril
+      height: 117px  # the wordmark is squat; this makes it 300px wide
   publisher: []
   second:  # Supporter
     - name: buttondown

@@ -228,6 +228,7 @@ sponsor-detail:
   text: str(required=False)
   width: str(required=False)
   min_width: str(required=False)
+  height: str(required=False)  # overrides the tier's logo height, for squat wordmarks
 
 about-details:
   summary: str(required=False)
