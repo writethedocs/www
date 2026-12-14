@@ -244,7 +244,7 @@ The **Supporter** package gives you visibility on the conference website and in 
 <details class="package" id="addon-lightning-talks">
 <summary><span class="name">Lightning Talks</span><span class="price">{{sponsorship.lightning_talks.price}}</span><span class="limit">Limit 2</span></summary>
 
-Sponsor one day of Lightning Talks, where attendees have 5 minutes to share something they are excited about working on. You will have 60 seconds at the start to introduce your company. Requires a Supporter package or higher.
+Sponsor one day of Lightning Talks, where attendees have 5 minutes to share something they are excited about working on. You will have 60 seconds at the start to introduce your company.
 
 <h4>Benefits</h4>
 

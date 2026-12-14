@@ -154,6 +154,9 @@ unconf:
 
 lightning_talks:
   signup_url: ""
+  sponsors:
+    - day: Monday
+      sponsor: expert-support
 
 # Each is the name of an entry in the sponsors block, shown on the social events page.
 social_events:
@@ -215,7 +218,15 @@ sponsors:
         <p>
         Join the growing number of writers using Promptless to stay ahead.
         </p>
-  patron: []
+  patron:
+    - name: mintlify
+      link: https://mintlify.com/?utm_source=writethedocs&utm_medium=referral
+      brand: Mintlify
+      width: 370px  # the wordmark after the icon then matches the width of Nytril's
+    - name: nytril
+      link: https://www.nytril.com?utm_source=wtd
+      brand: Nytril
+      height: 117px  # the wordmark is squat; this makes it 300px wide
   publisher: []
   second:  # Supporter
     - name: buttondown
@@ -225,6 +236,9 @@ sponsors:
       link: https://about.readthedocs.com/?ref=writethedocs
       brand: Read the Docs
       text: "Read the Docs simplifies software documentation by building, versioning, and hosting of your docs, automatically. Treating documentation like code keeps your team in the same tools, and your documentation up to date."
+    - name: expert-support
+      link: https://expertsupport.com/?ref=writethedocs
+      brand: Expert Support
   first: []
   in_kind: []
 
