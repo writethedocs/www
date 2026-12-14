@@ -29,7 +29,7 @@ Due to the ongoing issues with the Meetup.com platform, Rose Williams has been w
 
 **Community project proposals**
 
-For community members who might not have the option or desire to join our community via a conference volunteer or contributor role, we want to create clearer ways for online and regional involvment. To help with this, we're exploring an open "call for proposals" grant framework, where community members can pitch their own local events or community initiatives and receive financial backing, mentorship, and marketing support from WTD.
+For community members who might not have the option or desire to join our community via a conference volunteer or contributor role, we want to create clearer ways for online and regional involvement. To help with this, we're exploring an open "call for proposals" grant framework, where community members can pitch their own local events or community initiatives and receive financial backing, mentorship, and marketing support from WTD.
 
 **Research collaboration exploration**
 
