@@ -3,6 +3,8 @@
 tags: community-board, news, report
 author: Mikey Ariel
 ---
+```
+
 # Write the Docs community board quarterly update Q4-2026
 
 Greetings, documentarians! Mikey Ariel here, chairperson of the WTD community board. As we head towards the end of 2026, I'm happy to share our final update for this year.
