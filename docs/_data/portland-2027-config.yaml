@@ -154,6 +154,9 @@ unconf:
 
 lightning_talks:
   signup_url: ""
+  sponsors:
+    - day: Monday
+      sponsor: expert-support
 
 # Each is the name of an entry in the sponsors block, shown on the social events page.
 social_events:
@@ -233,6 +236,9 @@ sponsors:
       link: https://about.readthedocs.com/?ref=writethedocs
       brand: Read the Docs
       text: "Read the Docs simplifies software documentation by building, versioning, and hosting of your docs, automatically. Treating documentation like code keeps your team in the same tools, and your documentation up to date."
+    - name: expert-support
+      link: https://expertsupport.com/?ref=writethedocs
+      brand: Expert Support
   first: []
   in_kind: []
 
