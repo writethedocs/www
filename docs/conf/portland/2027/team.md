@@ -1,7 +1,7 @@
 ---
 template: {{year}}/generic.html
 og:image: _static/conf/images/headers/{{shortcode}}-{{year}}-opengraph.jpg
-banner: _static/conf/images/photos/team-2026-55266368424.jpg
+banner: _static/conf/images/photos/team-on-stage-55259584253.jpg
 ---
 
 % Use this comment to resize images: sips -Z 250 *.jpg

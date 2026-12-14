@@ -1,7 +1,7 @@
 ---
 template: {{year}}/generic.html
 og:image: _static/conf/images/headers/{{shortcode}}-{{year}}-opengraph.jpg
-banner: _static/conf/images/photos/auditorium-day-1-55249270408.jpg
+banner: _static/conf/images/photos/badge-pickup-55245739972.jpg
 ---
 
 {% from "include/ticket-price.html" import price, heading_price, early_bird_line, price_until with context %}

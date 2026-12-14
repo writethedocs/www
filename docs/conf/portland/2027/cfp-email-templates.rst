@@ -1,4 +1,5 @@
 :template: {{year}}/generic.html
+:banner: _static/conf/images/photos/pens-55246762140.jpg
 :orphan:
 
 Speaker email templates

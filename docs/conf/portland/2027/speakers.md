@@ -1,6 +1,6 @@
 ---
 template: {{year}}/generic.html
-banner: _static/conf/images/photos/talk-stage-chart-55259717770.jpg
+banner: _static/conf/images/photos/speakers-2026-55315975500.jpg
 og:image: _static/conf/images/headers/{{shortcode}}-{{year}}-opengraph.jpg
 ---
 
