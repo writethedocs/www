@@ -9,7 +9,7 @@ author: Mikey Ariel
 
 Greetings, documentarians! Mikey Ariel here, chairperson of the WTD community board. As we head towards the end of 2026, I'm happy to share our final update for this year.
 
-To catch up on previous quarterly updates, check out the `community board blog posts <https://www.writethedocs.org/blog/archive/tag/community-board/>`_ archive.
+To catch up on previous quarterly updates, check out the [community board blog posts](https://www.writethedocs.org/blog/archive/tag/community-board/) archive.
 
 ## Q4-2026 meeting highlights
 
@@ -21,11 +21,11 @@ We've kicked off a brand analysis and refresh project with an external design ve
 
 **Community website redesign**
 
-Eric Holscher led a redesign of the `main community website <https://writethedocs.org/>`_, which now has a layout that more closely aligns with our conference sites and highlights clear calls to action, such as joining Slack and subscribing to the newsletter. This is an important step towards our long-term brand refresh, and should support a more streamlined rollout once the updated brand is ready to launch.
+Eric Holscher led a redesign of the [main community website](https://writethedocs.org/), which now has a layout that more closely aligns with our conference sites and highlights clear calls to action, such as joining Slack and subscribing to the newsletter. This is an important step towards our long-term brand refresh, and should support a more streamlined rollout once the updated brand is ready to launch.
 
 **Community group transition**
 
-Due to the ongoing issues with the Meetup.com platform, Rose Williams has been working on transitioning community groups onto our new `Write the Docs Luma Calendar <https://luma.com/write-the-docs>`_ by the end of the year. She's also been updating the content on the website and Slack platform, and will soon announce a more streamlined submission form for local organizers to share event recaps and artifacts with the community through the WTD newsletter or social media. 
+Due to the ongoing issues with the Meetup.com platform, Rose Williams has been working on transitioning community groups onto our new [Write the Docs Luma Calendar](https://luma.com/write-the-docs) by the end of the year. She's also been updating the content on the website and Slack platform, and will soon announce a more streamlined submission form for local organizers to share event recaps and artifacts with the community through the WTD newsletter or social media. 
 
 **Community project proposals**
 
@@ -37,7 +37,7 @@ Eric Holscher shared that he has been discussing a potential partnership with Vi
 
 ## What is the community board
 
-The `community board <https://www.writethedocs.org/team/#community-board>`_ exists to curate the overall strategic direction of the community teams.
+The [community board](https://www.writethedocs.org/team/#community-board) exists to curate the overall strategic direction of the community teams.
 
 The board members are team leads for each WTD team, as well as the conference chairs of our main conferences:
 
@@ -55,7 +55,7 @@ The community board meets quarterly to share what they're working on and request
 Thank you 
 ---------
 
-Thanks again to the team leads that participate in the community board, and to all the team members (mostly volunteers!) who work diligently to support the community and each other. If you want to join any of the WTD community teams, check out the `Team page <https://www.writethedocs.org/team/>`_ for team descriptions and contacts.
+Thanks again to the team leads that participate in the community board, and to all the team members (mostly volunteers!) who work diligently to support the community and each other. If you want to join any of the WTD community teams, check out the [Team page](https://www.writethedocs.org/team/) for team descriptions and contacts.
 
 See you next year!
 
