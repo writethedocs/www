@@ -3,14 +3,14 @@
 tags: community-board, news, report
 author: Mikey Ariel
 ---
-=======================================================
+
+# Write the Docs community board quarterly update Q4-2026
 
 Greetings, documentarians! Mikey Ariel here, chairperson of the WTD community board. As we head towards the end of 2026, I'm happy to share our final update for this year.
 
 To catch up on previous quarterly updates, check out the `community board blog posts <https://www.writethedocs.org/blog/archive/tag/community-board/>`_ archive.
 
-Q4-2026 meeting highlights
---------------------------
+## Q4-2026 meeting highlights
 
 Our October meeting was our first meeting under the new format, where we moved away from a roundtable-style status updates to a more flexible discussion on community-related topics that folks might want to bring to the call. 
 
@@ -34,8 +34,7 @@ For community members who might not have the option or desire to join our commun
 
 Eric Holscher shared that he has been discussing a potential partnership with Virginia Tech university on a National Science Foundation (NSF) grant application focused on AI research experiments. While grant timelines mean any active projects wouldn't kick off until mid-to-late next year, we're excited about the potential to connect academic research with real-world documentation practice.
 
-What is the community board
----------------------------
+## What is the community board
 
 The `community board <https://www.writethedocs.org/team/#community-board>`_ exists to curate the overall strategic direction of the community teams.
 
