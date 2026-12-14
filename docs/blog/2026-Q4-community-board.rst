@@ -1,6 +1,8 @@
-.. post:: Dec 7, 2026
-   :tags: community board, news, report
-   :author: Mikey Ariel
+```{post} Dec 14, 2026
+---
+tags: community-board, news, report
+author: Mikey Ariel
+---
 
 Write the Docs community board quarterly update Q4-2026
 =======================================================
