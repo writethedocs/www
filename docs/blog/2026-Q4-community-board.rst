@@ -1,4 +1,3 @@
-```rst
 .. post:: Dec 7, 2026
    :tags: community board, news, report
    :author: Mikey Ariel
