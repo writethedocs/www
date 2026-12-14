@@ -60,5 +60,3 @@ Thanks again to the team leads that participate in the community board, and to a
 See you next year!
 
 Mikey and the community board
-
-```
