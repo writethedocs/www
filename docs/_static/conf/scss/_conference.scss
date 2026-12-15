@@ -380,17 +380,6 @@ body .page-content {
                 color: #333333;
             }
 
-            // The regular price, crossed out next to the early bird price.
-            s {
-                color: #6b6b6b;
-            }
-
-            // Each price in a ticket heading stays on one line.
-            .ticket-price {
-                display: block;
-                white-space: nowrap;
-            }
-
             // a.headerlink {}
          }
 
@@ -1246,19 +1235,6 @@ footer {
     }
 }
 
-// The ticket name, in-person price and virtual price sit in columns that line
-// up from one ticket box to the next. On narrower screens each price gets its
-// own line.
-@media (min-width: 1200px) {
-    #tickets .ticket h2 {
-        display: grid;
-        grid-template-columns: 11em 10em auto;
-        justify-content: start;
-        justify-items: start;
-        align-items: baseline;
-    }
-}
-
 @media (min-width: 640px) {
 
     .uk-container, .schedule-overview .uk-container {
@@ -1960,6 +1936,123 @@ body .page-content table.benefit-matrix.fits-phone {
         }
         thead th:first-child {
             width: 40%;
+        }
+    }
+}
+
+// The tickets page's ticket table: each ticket's name and who it is for in
+// the first column and its prices at heading size. Below the
+// 720px content column the rows stack, with what each price is for after it.
+body .page-content table.benefit-matrix.ticket-table {
+    font-size: 1em;
+    table-layout: auto;
+
+    th, td {
+        padding: 20px 12px;
+        text-align: left;
+        vertical-align: top;
+    }
+    th:first-child, td:first-child {
+        padding-left: 20px;
+    }
+    th:last-child, td:last-child {
+        padding-right: 20px;
+    }
+    thead th {
+        width: auto;
+        padding-top: 12px;
+        padding-bottom: 12px;
+        white-space: nowrap;
+    }
+    thead th:first-child,
+    tbody th[scope="row"] {
+        width: 50%;
+    }
+    tbody th[scope="row"] {
+        font-weight: $semi-bold;
+        background-color: transparent;
+
+        strong {
+            font-family: $secondary-font-family;
+            font-size: 24px;
+            line-height: 1.2;
+            color: #333333;
+        }
+        p {
+            margin: 8px 0 0;
+            font-size: 16px;
+            line-height: 1.5;
+            color: $copy-color;
+        }
+    }
+    td {
+        font-family: $secondary-font-family;
+        font-size: 24px;
+        line-height: 1.2;
+        white-space: nowrap;
+        color: #333333;
+
+        .unit {
+            display: none;
+        }
+    }
+    td.apply {
+        font-family: $base-body-font-family;
+        font-size: 16px;
+        line-height: 1.5;
+        white-space: normal;
+        color: $copy-color;
+    }
+
+    // Below the 720px content column the table keeps its three price
+    // columns and header, and each ticket's name and description span the
+    // row above its prices.
+    @media (max-width: 1023px) {
+        display: block;
+
+        thead, tbody {
+            display: block;
+        }
+        tr {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr 1fr;
+        }
+        // The base benefit matrix makes the first column sticky on narrow
+        // screens; these rows don't want that.
+        th, td,
+        th:first-child, td:first-child,
+        th:last-child, td:last-child,
+        tbody th[scope="row"] {
+            width: auto;
+            min-width: 0;
+            padding: 0 12px 16px;
+            position: static;
+            box-shadow: none;
+        }
+        thead th,
+        thead th:last-child {
+            padding: 10px 12px;
+            font-size: 1em;
+        }
+        thead th:first-child {
+            display: none;
+        }
+        thead th:nth-child(2) {
+            border-top-left-radius: 6px;
+        }
+        tbody th[scope="row"],
+        td.apply {
+            grid-column: 1 / -1;
+            border-bottom: none;
+        }
+        tbody th[scope="row"] {
+            padding: 16px 12px 12px;
+        }
+        tbody tr:last-child td {
+            border-bottom: none;
+        }
+        td .unit {
+            display: none;
         }
     }
 }
