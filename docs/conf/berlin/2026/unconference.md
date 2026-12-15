@@ -44,7 +44,7 @@ See the Unconference sessions or lead a session
 
 ## Virtual Sessions
 
-[Virtual attendees](/conf/{{shortcode}}/{{year}}/virtual/) have their own Unconference track on {{ date.day_three.dotw }}, {{ date.day_three.date }} and {{ date.day_four.dotw }}, {{ date.day_four.date }}.
+[Virtual attendees](/conf/{{shortcode}}/{{year}}/virtual/) have their own Unconference track on {{ date.talk_days[0].dotw }}, {{ date.talk_days[0].date }} and {{ date.talk_days[1].dotw }}, {{ date.talk_days[1].date }}.
 
 - Runs as a second track, alongside the talks
 - Each session is 35 minutes in length
