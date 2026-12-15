@@ -63,14 +63,14 @@ Folks start giving talks on stage!
 
 ## Conference Schedule
 
-### {{ date.day_one.dotw | upper }}
+### {{ date.talk_days[0].dotw | upper }}
 
 - 08:30-09:30: Morning Speaker tech checks at main stage
 - 10:00-13:00: Speaker Talks
 - 13:00-13:30: Afternoon Speaker tech checks at main stage
 - 14:30-17:00: Speaker Talks
 
-### {{ date.day_two.dotw | upper }}
+### {{ date.talk_days[1].dotw | upper }}
 
 - 08:30-09:30: Morning Speaker tech checks at main stage
 - 10:00-13:00: Speaker Talks

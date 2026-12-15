@@ -9,7 +9,7 @@ og:image: _static/conf/images/headers/{{shortcode}}-{{year}}-opengraph.jpg
 
 # Conference is 2 Months Away!
 
-Write the Docs {{ city }} is just two months away, on **{{ date.short }}**. This year, we've added Writing Day back in, on {{ date.day_two.dotw }}. If you have not grabbed your ticket yet, now is a great time. Check out our [speaker lineup](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/speakers/), or read on to learn about our Attendee Guide, Writing Day, our Welcome Reception, T-shirts, and tips for planning your trip to Berlin.
+Write the Docs {{ city }} is just two months away, on **{{ date.short }}**. This year, we've added Writing Day back in, on {{ date.writing_day.dotw }}. If you have not grabbed your ticket yet, now is a great time. Check out our [speaker lineup](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/speakers/), or read on to learn about our Attendee Guide, Writing Day, our Welcome Reception, T-shirts, and tips for planning your trip to Berlin.
 
 ```{button-link} https://ti.to/writethedocs/write-the-docs-{{shortcode}}-{{year}}
 :year: {{ year }}
@@ -22,9 +22,9 @@ Wondering where to ask questions, where to get food, or how to get the most out 
 
 ## Writing Day kicks off the conference
 
-Writing Day is on **{{ date.day_two.dotw }}, {{ date.day_two.date }}** at [bUm](https://www.bum.berlin/), and is included with every in-person ticket. It is a full day for documentarians to work together on real projects, whether that is open-source documentation, community content, or something you bring yourself.
+Writing Day is on **{{ date.writing_day.dotw }}, {{ date.writing_day.date }}** at [bUm](https://www.bum.berlin/), and is included with every in-person ticket. It is a full day for documentarians to work together on real projects, whether that is open-source documentation, community content, or something you bring yourself.
 
-**{{ date.day_two.dotw }}, {{ date.day_two.date }}, {{ date.day_two.writing_day_time }} {{ tz }}**
+**{{ date.writing_day.dotw }}, {{ date.writing_day.date }}, {{ date.writing_day.hours }} {{ tz }}**
 
 - **Morning Session**
   - Welcome and overview
@@ -50,9 +50,9 @@ Volunteers help the conference run smoothly and receive a **free ticket** in exc
 
 ## Welcome Reception
 
-New this year, we are hosting our Welcome Reception on {{ date.day_two.dotw }} evening. This is a great chance to get your badge and meet other attendees.
+New this year, we are hosting our Welcome Reception on {{ date.writing_day.dotw }} evening. This is a great chance to get your badge and meet other attendees.
 
-**When**: {{ date.day_two.dotw }}, {{ date.day_two.reception_time }} {{ tz }}
+**When**: {{ date.writing_day.dotw }}, {{ date.writing_day.reception }} {{ tz }}
 
 Both alcoholic and non-alcoholic drinks and snacks will be provided.
 
