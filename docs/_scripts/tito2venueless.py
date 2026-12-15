@@ -1,14 +1,14 @@
 # This script does the following:
 # - Find all attendees in tito (any state), with their ticket type and activities
 # - Filter for ones that attend onsite or virtually, have a name and email (their own, or
-#   those of the order that bought them), and have no current venueless link
+#   the buyer's when it is the only ticket on the order), and have no current venueless link
 # - Connect and auth to the venueless websockets API
 # - For each of those tickets:
 #   - Determine traits based on ticket type and activities
 #   - Also set the tito ticket reference as a trait to allow permission finetuning later
 #   - Get a login link from Venueless for these traits
-#   - Save the link and its traits in tito
-# - Warn about tickets whose traits changed since their link was made
+#   - Save the link, its traits and the email it was made for in tito
+# - Warn about tickets whose traits or email changed since their link was made
 #
 # To use:
 # - Set VENUELESS_JWT env to your venueless JWT token (get from `curl -D - your-login-URL`, or browser)
@@ -134,21 +134,33 @@ for ticket in tito_tickets:
     # Tickets that are neither onsite nor virtual, e.g. workshop only, get no venueless access
     is_attending = "onsite" in traits or "virtual" in traits
     # A name and email are enough to assign a link and mail it, even if tito marks the
-    # ticket incomplete. A ticket nobody has filled in yet has neither, so fall back to
-    # whoever placed the order: they can forward the link, or assign the ticket later.
+    # ticket incomplete. A ticket nobody has filled in yet has neither. When it is the only
+    # ticket on the order, the buyer is almost always the attendee, so use their details.
+    # Tickets from a bigger order stay skipped: the buyer would get a link per ticket, and
+    # a link sent to the buyer would be sent again to whoever the ticket is assigned to.
     registration = ticket["registration"]
-    name = ticket.get("name") or registration["name"]
-    email = ticket.get("email") or registration["email"]
+    name = ticket.get("name")
+    email = ticket.get("email")
+    from_order = not email and registration["tickets_count"] == 1
+    if from_order:
+        name = name or registration["name"]
+        email = registration["email"]
     has_details = bool(name and email)
     if not is_attending:
         print(f"NOTE: ticket {ticket_reference} is neither onsite nor virtual, so gets no venueless link")
     elif not has_details:
-        print(f"NOTE: ticket {ticket_reference} and its order have no name or email yet, so gets no venueless link")
-    elif not ticket.get("email"):
+        print(f"NOTE: ticket {ticket_reference} has no name or email yet, so gets no venueless link")
+        if not ticket.get("email"):
+            print(f'      It is one of {registration["tickets_count"]} on its order, so ask {registration["email"]} to assign it')
+    elif from_order:
         print(f"NOTE: ticket {ticket_reference} has no email, so its link goes to the order email {email} ({name})")
     print(f'Found ticket {name}: {ticket_reference=} {traits=} {venueless_meta=} {is_attending=} {has_details=}')
     if not venueless_meta and is_attending and has_details:
-        pending_tickets.append((ticket, traits))
+        pending_tickets.append((ticket, traits, email))
+    # The email the link was mailed to may not be the one on the ticket any more, e.g. when a
+    # buyer assigns the ticket after getting the link; then both of them have it.
+    if (link_email := metadata.get("venueless_email")) and link_email.lower() != (email or "").lower():
+        print(f"WARNING: link for {ticket_reference} was made for {link_email}, the ticket now has {email}")
     # Traits can change after a link was made, e.g. when someone switches to onsite. Links
     # made before we started storing traits have none, so there is nothing to compare there.
     if (link_traits := metadata.get("venueless_traits")) and sorted(link_traits) != sorted(traits):
@@ -162,7 +174,7 @@ with connect(VENUELESS_WSS_URL) as ws_client:
     message = json.loads(ws_client.recv())
     assert message[1]["user.config"], message
 
-    for ticket, traits in pending_tickets:
+    for ticket, traits, email in pending_tickets:
         ticket_slug = ticket["slug"]
         ticket_reference = ticket["reference"]
         ws_client.send(
@@ -176,8 +188,14 @@ with connect(VENUELESS_WSS_URL) as ws_client:
         venueless_rq_count += 1
 
         # Tito replaces the whole metadata object, so keep any keys we did not set. The traits
-        # are stored to spot later changes, and to see what a link grants without decoding it.
-        metadata = {**(ticket["metadata"] or {}), "venueless": venueless_url, "venueless_traits": traits}
+        # and email are stored to spot later changes, and to see what a link grants without
+        # decoding it.
+        metadata = {
+            **(ticket["metadata"] or {}),
+            "venueless": venueless_url,
+            "venueless_traits": traits,
+            "venueless_email": email,
+        }
         tickets_update_response = requests.patch(
             f"https://api.tito.io/v3/writethedocs/{TITO_EVENT}/tickets/{ticket_slug}",
             json={"metadata": json.dumps(metadata)},
