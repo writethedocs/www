@@ -21,6 +21,7 @@ You can find the link to your community group's Luma calendar in our Community g
 group to get future event invites.
 ```
 
+(current-meetups)=
 ## Community groups
 
 Anyone is welcome to join a local or virtual Write the Docs community group. You're encouraged to attend
