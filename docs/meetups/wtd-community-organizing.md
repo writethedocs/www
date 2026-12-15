@@ -1,6 +1,6 @@
 # Volunteer to become a Write the Docs community organizer!
 
-Volunteering as a Write the Docs group organizer to empowers your local community and helps us make a global impact!
+Volunteering as a Write the Docs group organizer empowers your local community and helps us make a global impact!
 
 ## Who are Write the Docs community organizers?
 
@@ -39,7 +39,7 @@ Besides the support of the WTD organization and networking opportunities that or
 
 ### What does the community organizer role include?
 
-Write the Docs community prganizers plan, schedule, and run a minimum of four events per year for their groups. Our expectation is that you will run the group in compliance with our code of conduct and that you will act in the best interest of the group.
+Write the Docs community organizers plan, schedule, and run a minimum of four events per year for their groups. Our expectation is that you will run the group in compliance with our code of conduct and that you will act in the best interest of the group.
 
 You are responsible for:
 
@@ -113,7 +113,7 @@ If you're having trouble finding a speaker, consider a more free-form event such
 
 ### Where can I find venues?
 
-The best place to start your venue hunt is with what you have: Does your office allow you to book a meeting room after hours? If not, is there someone in community who's able to reserve an office space for you?
+The best place to start your venue hunt is with what you have: Does your office allow you to book a meeting room after hours? If not, is there someone in the community who's able to reserve an office space for you?
 
 If you don’t find any offices within your network, a great next step is to check out your local library, which often has a community room available you can reserve for free.
 
@@ -121,13 +121,13 @@ Another option is to see if a local restaurant or brewery has a quiet section wh
 
 If you can't find a physical venue, you are welcome to use the Write the Docs Zoom account to host your event virtually.
 
-### How can I schedule events Luma?
+### How can I schedule events on Luma?
 
-Luma.com has resources to help you with running a successful group! Here's their guide to [creating events](https://help.luma.com/p/creating-an-event), they also a 
+Luma.com has resources to help you with running a successful group! Here's their guide to [creating events](https://help.luma.com/p/creating-an-event).
 
-### Do you cover the cost for Luma plus?
+### Do you cover the cost for Luma Plus?
 
-No, WTD does not pay for Luma Plus. Based on the available features, we feel that Luma's free tier meets our organizerss needs.
+No, WTD does not pay for Luma Plus. Based on the available features, we feel that Luma's free tier meets our organizers' needs.
 
 ### Can a company sponsor a community event?
 
@@ -137,7 +137,7 @@ Yes, as long as the sponsoring company or organization adheres to the following 
 - We recommend that companies handle their sponsorship contributions directly. For example, if a company wishes to sponsor equipment for streaming or recording talks, we advise that the company maintain the equipment and operate it during each event.
 - Sponsorship contributions should be directly proportionate to the needs of the event. Our community groups should follow a not-for-profit model. Aggressive recruitment techniques and other marketing-heavy actions during the event may be considered a violation of our [Code of Conduct](/code-of-conduct/). However, an intro slide mentioning the sponsors, signs near refreshments or a mention by the organizer are all fine.
 
-If you have any questions regarding a specific sponsorship offer or request, ask in the organizer Slack channel or contact the [Community Group Coordinator](/team/#meetup-team).
+If you have any questions regarding a specific sponsorship offer or request, ask in the organizer Slack channel or contact the [Community Groups Coordinator](/team/#meetup-team).
 
 ### How do I keep my group going?
 

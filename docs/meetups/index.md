@@ -8,7 +8,7 @@ Local and virtual community groups encourage Write the Docs enthusiasts to parti
 documentarians outside of the conferences. These groups are a great way to network and stay up
 to date with the documentation world.
 
-Each of our community group has its own unique style that varies based on the organizers and the locale it represents.
+Each of our community groups has its own unique style that varies based on the organizers and the locale it represents.
 Community groups are run by volunteer organizers. The type and frequency of events depend on the organizers,
 their schedule, as well as group engagement.
 
@@ -16,7 +16,7 @@ their schedule, as well as group engagement.
 Starting in January 2027 Write the Docs is using Luma as our community/events platform and will no longer
 sponsor groups on Meetup.com.
 
-To continue connecting with your local WTD community, sign up for a free [Luma.com][https://luma.com/home] account.
+To continue connecting with your local WTD community, sign up for a free [Luma.com](https://luma.com/home) account.
 You can find the link to your community group's Luma calendar in our Community groups list. Follow your local
 group to get future event invites.
 ```
