@@ -1,6 +1,6 @@
 ---
 template: {{year}}/generic.html
-banner: _static/conf/images/photos/pronoun-stickers-55245740087.jpg
+banner: _static/conf/images/photos/welcome-sign-55246081956.jpg
 ---
 
 # Code of Conduct

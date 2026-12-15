@@ -1,6 +1,5 @@
 ---
 template: {{year}}/generic.html
-banner: _static/conf/images/photos/talk-stage-audience-55256461217.jpg
 ---
 
 # Example talk proposal title

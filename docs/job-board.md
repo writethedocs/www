@@ -1,5 +1,5 @@
 ---
-banner: _static/conf/images/photos/resume-review-note-55246725771.jpg
+banner: _static/conf/images/photos/unconference-board-55266138806.jpg
 ---
 
 # Job board

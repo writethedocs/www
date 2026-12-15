@@ -1,6 +1,5 @@
 ---
 template: {{year}}/generic.html
-banner: _static/conf/images/photos/talk-stage-wide-audience-55256460097.jpg
 ---
 
 # Guidelines for recording talks

@@ -1,6 +1,5 @@
 ---
 template: {{year}}/generic.html
-banner: _static/conf/images/photos/auditorium-55248225117.jpg
 og:image: _static/conf/images/headers/{{shortcode}}-{{year}}-opengraph.jpg
 ---
 
