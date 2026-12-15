@@ -19,7 +19,7 @@ Include a list of takeaways that our audience can learn from your talk, such as:
 
 Avoid walls of text. The ideal length for an abstract is between 100 and 300 words.
 
-## Who and Why
+## Who and why
 
 Use this section to show the *selection committee* that you understand and empathize with your audience. Help them think: "Oh yes, this talk could help me when I do X in my work!"
 
@@ -57,6 +57,6 @@ Please include:
 
 We’d love to see how your talk will deliver real value to our audience. The more specific you can be about your content here, the better we’ll be able to assess whether it will resonate with our attendees.
 
-## Other Information
+## Other information
 
 Based on your background, use this section to describe your qualifications to the selection committee, especially including community activities.

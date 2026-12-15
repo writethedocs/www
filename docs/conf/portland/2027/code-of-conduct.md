@@ -9,7 +9,7 @@ template: {{year}}/generic.html
 :end-before: "## Portland Code of Conduct Team"
 ```
 
-## Portland Code of Conduct Team
+## Portland Code of Conduct team
 
 ```{eval-rst}
 .. include:: /include/conf/coc/na-coc.rst

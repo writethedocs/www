@@ -4,12 +4,14 @@ og:image: _static/conf/images/headers/{{shortcode}}-{{year}}-opengraph.jpg
 banner: _static/conf/images/photos/auditorium-day-1-55249270408.jpg
 ---
 
+{% from "include/ticket-price.html" import price, heading_price, early_bird_line, price_until with context %}
+
 # Tickets
 
 {% if flagticketsonsale %}
 
 {.ticket-status}
-Tickets are on sale now! We're excited to invite you to our {{ year }} conference in {{ city }}, on {{ date.main }}.
+Tickets are on sale now! We're excited to invite you to our {{ year }} conference in {{ city }}, on {{ date.main }}.{% if flagearlybird %} Early bird prices go up on {{ tickets.early_bird_ends|without_year }}.{% endif %} Virtual tickets are always the same price.
 
 ```{button-link} https://ti.to/writethedocs/write-the-docs-{{shortcode}}-{{year}}
 :year: {{ year }}
@@ -18,7 +20,7 @@ Buy your ticket
 
 {% if shirts and flaghasshirts %}
 
-Conference shirts are also available. See the [Official Conference Shirts](#official-conference-shirts) section below for details.
+Conference shirts are also available. See the [Official conference shirts](#official-conference-shirts) section below for details.
 
 {% endif %}
 
@@ -76,54 +78,52 @@ All attendees, in person or virtual, are required to abide by our [Code of Condu
 **Tickets will be available in {{ date.tickets_live }}.**
 {% endif %}
 
-## Ticket Types
+## Ticket types
 
-<div class="ticket">
+
+<div class="ticket" id="student-unemployed">
   <h2>
-    <strong>Student/Unemployed</strong>{% if flagticketsonsale or flagsoldout %}: <em>{{tickets.student.price}}</em> in-person / <em>{{tickets.virtual_student.price}}</em> virtual{% endif %}
+    <strong>Student/Unemployed{% if flagticketsonsale or flagsoldout %}:{% endif %}</strong>{% if flagticketsonsale or flagsoldout %} <span class="ticket-price">{{ heading_price(tickets.student) }} in-person</span> <span class="ticket-price">{{ heading_price(tickets.virtual_student) }} virtual</span>{% endif %}
   </h2>
+  {% if flagticketsonsale or flagsoldout %}
+  {{ early_bird_line(tickets.student, tickets.virtual_student) }}
+  {% endif %}
   <p>
     Purchase this ticket if you are currently enrolled as a student, or don't currently have a source of income.
   </p>
   {% if flagticketsonsale %}
-  <ul>
-    <li>
-      <a href="https://ti.to/writethedocs/write-the-docs-{{shortcode}}-{{year}}">Buy Student or Unemployed Ticket</a>
-    </li>
-  </ul>
+  <p>{{ button_link('https://ti.to/writethedocs/write-the-docs-' ~ shortcode ~ '-' ~ year, 'Buy Student or Unemployed Ticket', year, wrap=False) }}</p>
   {% endif %}
 </div>
 
-<div class="ticket">
+<div class="ticket" id="independent">
   <h2>
-    <strong>Independent</strong>{% if flagticketsonsale or flagsoldout %}: <em>{{tickets.independent.price}}</em> in-person / <em>{{tickets.virtual_independent.price}}</em> virtual{% endif %}
+    <strong>Independent{% if flagticketsonsale or flagsoldout %}:{% endif %}</strong>{% if flagticketsonsale or flagsoldout %} <span class="ticket-price">{{ heading_price(tickets.independent) }} in-person</span> <span class="ticket-price">{{ heading_price(tickets.virtual_independent) }} virtual</span>{% endif %}
   </h2>
+  {% if flagticketsonsale or flagsoldout %}
+  {{ early_bird_line(tickets.independent, tickets.virtual_independent) }}
+  {% endif %}
   <p>
     Purchase this ticket if you are paying for yourself, or if you work at a non-profit, a government, or a company with fewer than 10 employees.
   </p>
   {% if flagticketsonsale %}
-  <ul>
-    <li>
-      <a href="https://ti.to/writethedocs/write-the-docs-{{shortcode}}-{{year}}">Buy Independent Ticket</a>
-    </li>
-  </ul>
+  <p>{{ button_link('https://ti.to/writethedocs/write-the-docs-' ~ shortcode ~ '-' ~ year, 'Buy Independent Ticket', year, wrap=False) }}</p>
   {% endif %}
 </div>
 
-<div class="ticket">
+<div class="ticket" id="corporate">
   <h2>
-    <strong>Corporate</strong>{% if flagticketsonsale or flagsoldout %}: <em>{{tickets.corporate.price}}</em> in-person / <em>{{tickets.virtual_corporate.price}}</em> virtual{% endif %}
+    <strong>Corporate{% if flagticketsonsale or flagsoldout %}:{% endif %}</strong>{% if flagticketsonsale or flagsoldout %} <span class="ticket-price">{{ heading_price(tickets.corporate) }} in-person</span> <span class="ticket-price">{{ heading_price(tickets.virtual_corporate) }} virtual</span>{% endif %}
   </h2>
+  {% if flagticketsonsale or flagsoldout %}
+  {{ early_bird_line(tickets.corporate, tickets.virtual_corporate) }}
+  {% endif %}
   <p>
     Purchase this ticket if a company is paying for your attendance. Companies interested in sponsorship can also receive tickets to the conference with a sponsorship package.
     If your company needs to pay by invoice or purchase order, see <a href="/conf/{{shortcode}}/{{year}}/convince-your-manager/#paying-by-invoice-or-purchase-order">how to buy tickets as a company</a>.
   </p>
   {% if flagticketsonsale %}
-  <ul>
-    <li>
-      <a href="https://ti.to/writethedocs/write-the-docs-{{shortcode}}-{{year}}">Buy Corporate Ticket</a>
-    </li>
-  </ul>
+  <p>{{ button_link('https://ti.to/writethedocs/write-the-docs-' ~ shortcode ~ '-' ~ year, 'Buy Corporate Ticket', year, wrap=False) }}</p>
   {% endif %}
 </div>
 
@@ -149,20 +149,16 @@ All attendees, in person or virtual, are required to abide by our [Code of Condu
 
 <div class="ticket" id="official-conference-shirts">
   <h2>
-    <strong>Official Conference Shirts</strong>
+    <strong>Official conference shirts</strong>
   </h2>
   <p>
     You can now visit our Write the Docs {{ name }} {{ year }} Pop-Up Shop and order this year's branded shirt. The campaign will run until <strong>{{ shirts.ends }}</strong>.
   </p>
-  <ul>
-    <li>
-      <a href="{{ shirts.url }}">Buy {{ name }} {{ year }} Shirt</a>
-    </li>
-  </ul>
+  <p>{{ button_link(shirts.url, 'Buy ' ~ name ~ ' ' ~ year ~ ' Shirt', year, wrap=False) }}</p>
 </div>
 {% endif %}
 
-## Refund Policy
+## Refund policy
 
 Refunds are offered with a 10% processing fee, up to 2 weeks before the conference.
 This includes changing your in-person ticket to virtual, where we will refund the price difference,
@@ -170,7 +166,7 @@ minus the processing fee.
 
 If you need to cancel your ticket for health or visa reasons, we will offer a 100% refund.
 
-## Frequently Asked Questions
+## Frequently asked questions
 
 ### Can I transfer my ticket to someone else?
 

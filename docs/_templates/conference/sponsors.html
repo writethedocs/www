@@ -27,7 +27,7 @@
     {% for sponsor in sponsors.patron %}
     <div class="uk-width-1-1 uk-width-1-1@s" id="{{ sponsor.name }}">
       <a href="{{ sponsor.link }}">
-        <img src="{{ sponsor.name|sponsor_photo }}" alt="{{ sponsor.brand }}" style="max-width: {{ sponsor.width|default("400px", true) }};" />
+        <img src="{{ sponsor.name|sponsor_photo }}" alt="{{ sponsor.brand }}" style="max-width: {{ sponsor.width|default("400px", true) }};{% if sponsor.height %} height: {{ sponsor.height }};{% endif %}" />
       </a>
     </div>
       {% if include_text and sponsor.text %}

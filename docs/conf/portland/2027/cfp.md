@@ -6,7 +6,7 @@ banner: _static/conf/images/photos/talk-stage-chart-55259717770.jpg
 
 # Call for Proposals
 
-It's that time of year again: We're now accepting talk proposals for our next **in-person** {{ city }} conference, on {{date.main}}. Like last year, we're also accepting a few pre-recorded talks by remote speakers.
+{% if flagcfpclosed and not flagcfp %}The call for proposals for our {{ year }} **in-person** {{ city }} conference, on {{date.main}}, closed on {{ cfp.ends }}. Thanks to everyone who submitted a talk! We'll let speakers know by {{ cfp.notification }}, and announce the schedule in {{ cfp.schedule_announced }}.{% else %}It's that time of year again: We're now accepting talk proposals for our next **in-person** {{ city }} conference, on {{date.main}}. Like last year, we're also accepting a few pre-recorded talks by remote speakers.{% endif %}
 
 Every year, Write the Docs invites people from all across our community to come up on stage to share their insights and experience. Whether you've worked on documentation for decades or you've just started this year, we want to hear from you! Read on to learn more about the goals of the conference and what we look for in talk proposals.
 
@@ -65,7 +65,11 @@ Mark your calendars:
   </ol>
 </div>
 
-{% else %} We will announce the CFP dates soon. {% endif %}
+{% elif not flagcfpclosed %}
+
+We will announce the CFP dates soon.
+
+{% endif %}
 
 ## Conference goals
 

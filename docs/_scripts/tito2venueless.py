@@ -1,6 +1,6 @@
 # This script does the following:
-# - Find all completed attendees in tito, with their ticket type and activities
-# - Filter for ones that attend onsite or virtually and have no current venueless link
+# - Find all attendees in tito (any state), with their ticket type and activities
+# - Filter for ones that attend onsite or virtually, have a name and email, and have no current venueless link
 # - Connect and auth to the venueless websockets API
 # - For each of those tickets:
 #   - Determine traits based on ticket type and activities
@@ -30,16 +30,16 @@ sys.path.append(docs_root)
 ###############################################################################
 # Settings
 
-TITO_EVENT = "write-the-docs-berlin-2026"
+TITO_EVENT = "write-the-docs-australia-2026"
 VENUELESS_PUBLIC_URL = "https://writethedocs.venueless.events/"  # include trailing /
 # Pull this from the websocket path in a browser
-VENUELESS_EVENT_SLUG = "wtdberlin26"
+VENUELESS_EVENT_SLUG = "wtdaustralia26"
 # Activity names differ per event, check them in the tito UI. Unlisted names abort the
 # run, so list one with no traits to record that it intentionally grants none.
 ACTIVITY_NAME_TO_TRAIT = {
-    "in-person conference": ["onsite"],
+    "conference": ["onsite"],
     "virtual conference": ["virtual"],
-    "in-person paid tickets": [],
+    "wtd australia social event": [],
 }
 # Ticket types that get more than DEFAULT_TRAITS. Names that match no ticket are reported.
 TICKET_NAME_TO_TRAIT = {
@@ -75,6 +75,8 @@ pending_tickets = []
 # The expand parameter only works from API version 3.1, and tokens default to 3.0, where
 # it is ignored and tickets come back without activities. 3.1 also returns leaner tickets,
 # which is why the ticket type is read from the expanded release below.
+# All states are fetched, not just complete: a ticket with a name and email is usable for
+# a link and an email even while tito still marks it incomplete (filtered below).
 tito_tickets = []
 page = 1
 while page:
@@ -84,7 +86,6 @@ while page:
             "version": "3.1",
             "page[number]": page,
             "page[size]": 100,
-            "search[states][]": "complete",
             "expand": "release,activities",
         },
         headers=headers,
@@ -112,7 +113,7 @@ if unknown_activities := activity_names - set(ACTIVITY_NAME_TO_TRAIT):
 # Only a note, because comped tickets stay incomplete until the recipient fills them in
 release_titles = {ticket["release"]["title"].lower() for ticket in tito_tickets}
 if unmatched_tickets := set(TICKET_NAME_TO_TRAIT) - release_titles:
-    print(f"NOTE: no completed tickets for {sorted(unmatched_tickets)}, check they were not renamed in tito")
+    print(f"NOTE: no tickets for {sorted(unmatched_tickets)}, check they were not renamed in tito")
 # A new privileged ticket type that nobody added to the settings shows up here
 print(f"Ticket types without special roles: {sorted(release_titles - set(TICKET_NAME_TO_TRAIT))}")
 
@@ -130,10 +131,15 @@ for ticket in tito_tickets:
 
     # Tickets that are neither onsite nor virtual, e.g. workshop only, get no venueless access
     is_attending = "onsite" in traits or "virtual" in traits
+    # A name and email are enough to assign a link and mail it, even if tito marks the
+    # ticket incomplete; without them there is nobody to send it to
+    has_details = bool(ticket.get("name") and ticket.get("email"))
     if not is_attending:
         print(f"NOTE: ticket {ticket_reference} is neither onsite nor virtual, so gets no venueless link")
-    print(f'Found ticket {ticket["name"]}: {ticket_reference=} {traits=} {venueless_meta=} {is_attending=}')
-    if not venueless_meta and is_attending:
+    elif not has_details:
+        print(f"NOTE: ticket {ticket_reference} has no name or email yet, so gets no venueless link")
+    print(f'Found ticket {ticket["name"]}: {ticket_reference=} {traits=} {venueless_meta=} {is_attending=} {has_details=}')
+    if not venueless_meta and is_attending and has_details:
         pending_tickets.append((ticket, traits))
     # Traits can change after a link was made, e.g. when someone switches to onsite. Links
     # made before we started storing traits have none, so there is nothing to compare there.
