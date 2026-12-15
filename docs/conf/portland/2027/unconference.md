@@ -1,7 +1,7 @@
 ---
 template: {{year}}/generic.html
 og:image: _static/conf/images/headers/{{shortcode}}-{{year}}-opengraph.jpg
-banner: _static/conf/images/photos/unconference-circle-55273867859.jpg
+banner: _static/conf/images/photos/unconference-board-55266138806.jpg
 ---
 
 # Unconference
@@ -64,7 +64,7 @@ In-person sessions take place at tables and focus on small group interaction. Th
       <p>Sessions take place at tables and focus on small group interaction. There is no stage or slides.</p>
     </li>
     <li>
-      <img src="/_static/conf/images/photos/unconference-circle-55273867859.jpg" alt="">
+      <img src="/_static/conf/images/photos/sponsor-session-55273824819.jpg" alt="">
       <span class="step-number">Step 4</span>
       <h4>Join the discussion</h4>
       <p>Sessions run for 35 minutes, at the same time as the talks. Listen or contribute. You can join mid-session, and change sessions mid-slot.</p>
