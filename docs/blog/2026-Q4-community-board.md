@@ -44,7 +44,7 @@ The board members are team leads for each WTD team, as well as the conference ch
 * Mikey Ariel (CoreOps, brand and design, board chair)
 * Eric Holscher (CoreOps, Portland chair)
 * Samuel Wright (CoreOps, infrastructure)
-* Sasha Romijn (CoreOps, support, Atlantic chair)
+* Sasha Romijn (CoreOps, support, Berlin chair)
 * Rose Williams (community groups)
 * Janine Chan (Slack moderation)
 * Aaron Collier (newsletter)
@@ -52,8 +52,7 @@ The board members are team leads for each WTD team, as well as the conference ch
 
 The community board meets quarterly to share what they're working on and request any help to keep the various teams functioning effectively.
 
-Thank you 
----------
+## Thank you 
 
 Thanks again to the team leads that participate in the community board, and to all the team members (mostly volunteers!) who work diligently to support the community and each other. If you want to join any of the WTD community teams, check out the [Team page](https://www.writethedocs.org/team/) for team descriptions and contacts.
 
