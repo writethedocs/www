@@ -11,7 +11,7 @@ This doc explains how to gather and select Community Showcase work for publicati
 
 ## Review and rate submissions (1-2 weeks before shipping)
 
-Each submission is read and rated independently by the editor and a second reviewer, against the [editorial guidelines](/editorial-guidelines/).
+Each submission is read and rated independently by the editor and a second reviewer, against the [editorial guidelines](/organizer-guide/showcase/editorial-guidelines/).
 
 Score each submission on a 1 to 5 grading scale:
 
@@ -52,4 +52,4 @@ We don't notify people if their nomination was successful or not. They find out 
 
 ## Promote it
 
-Post a congratulations message about the selections in the #community-showcase channel, and creat a carousel to share on the WTD LinkedIn page.
+Post a congratulations message about the selections in the #community-showcase channel, and create a carousel to share on the WTD LinkedIn page.
