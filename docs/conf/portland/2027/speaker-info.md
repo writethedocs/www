@@ -10,7 +10,7 @@ og:image: _static/conf/images/headers/{{shortcode}}-{{year}}-opengraph.jpg
 ## Essential info
 
 **Location**  
-{{ about.venue }}, {{ about.venue_address }}
+{{ about.venue }}, [{{ about.venue_address }}]({{ about.venue_map_url }})
 
 **Date**  
 {{ date.short }}
@@ -36,7 +36,7 @@ There will be a monitor downstage left that displays what the audience sees on t
 **What to wear**  
 We encourage you to wear clothing that you feel comfortable in. Consider the over-ear microphone when selecting your clothing; make sure there's something for the transmitter to clip onto.
 
-## Pre-conference Schedule
+## Pre-conference schedule
 
 **{{cfp.ends}}**  
 Call for Proposal ends.
@@ -55,20 +55,20 @@ Upload a copy of your slides so our human captioners can prepare for your talk. 
 **{{date.short}}**  
 Folks start giving talks on stage!
 
-## Conference Schedule
+## Conference schedule
 
-### {{ date.day_two.dotw | upper }}
+### {{ date.community_day.dotw | upper }}
 
-There are no speaker-specific requirements this day but we encourage you to join us for Writing Day and our Welcome Reception.
+There are no speaker-specific requirements this day but we encourage you to join us for Community Day and our Welcome Reception.
 
-### {{ date.day_three.dotw | upper }}
+### {{ date.talk_days[0].dotw | upper }}
 
 - 8:00-8:30am: Morning Speaker tech checks at main stage
 - 9:00am-11:50am: Speaker Talks
 - 11:50am-12:30pm: Afternoon Speaker tech checks at main stage
 - 2:00pm-4:50pm: Speaker Talks
 
-### {{ date.day_four.dotw | upper }}
+### {{ date.talk_days[1].dotw | upper }}
 
 - 8:30-9:00am: Morning Speaker tech checks at main stage
 - 9:20-11:50am: Speaker Talks
@@ -81,13 +81,13 @@ For example, if you speak Tuesday afternoon, your tech will be during the lunch 
 
 View the full [attendee schedule](/conf/{{shortcode}}/{{year}}/schedule/).
 
-## Speaking Tips
+## Speaking tips
 
 ```{eval-rst}
 {% include "conf/portland/speaking-tips-2025.rst" %}
 ```
 
-## Media Kit
+## Media kit
 
 Share with your communities that you are speaking at the conference.  
 Download copy and graphics from our [Speaker Media Kit](https://drive.google.com/drive/folders/1hujeKUlasLw3xqnEb0EoUbJ18RANN3e_?usp=sharing).

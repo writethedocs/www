@@ -6,7 +6,7 @@ banner: _static/conf/images/photos/talk-stage-chart-55259717770.jpg
 
 # Call for Proposals
 
-It's that time of year again: We're now accepting talk proposals for our next **in-person** {{ city }} conference, on {{date.main}}. Like last year, we're also accepting a few pre-recorded talks by remote speakers.
+{% if flagcfpclosed and not flagcfp %}The call for proposals for our {{ year }} **in-person** {{ city }} conference, on {{date.main}}, closed on {{ cfp.ends }}. Thanks to everyone who submitted a talk! We'll let speakers know by {{ cfp.notification }}, and announce the schedule in {{ cfp.schedule_announced }}.{% else %}It's that time of year again: We're now accepting talk proposals for our next **in-person** {{ city }} conference, on {{date.main}}. Like last year, we're also accepting a few pre-recorded talks by remote speakers.{% endif %}
 
 Every year, Write the Docs invites people from all across our community to come up on stage to share their insights and experience. Whether you've worked on documentation for decades or you've just started this year, we want to hear from you! Read on to learn more about the goals of the conference and what we look for in talk proposals.
 
@@ -65,13 +65,17 @@ Mark your calendars:
   </ol>
 </div>
 
-{% else %} We will announce the CFP dates soon. {% endif %}
+{% elif not flagcfpclosed %}
+
+We will announce the CFP dates soon.
+
+{% endif %}
 
 ## Conference goals
 
 Write the Docs conferences are our opportunity to get together to explore and celebrate the craft of documentation in a positive, inclusive environment. **Our goal is to give documentarians a chance to connect and learn from each other.**
 
-Between the talks on stage, the discussions in the Unconference, the collaboration on Writing Day and other conversations, 100% of the content for our conferences comes from our community! Your perspective on what makes good docs is what this conference is all about. You'll have the chance to compare notes on what's happening in the industry, dig into questions of convention and good practice, and generally nerd out about all the things we love about documentation.
+Between the talks on stage, the discussions in the Unconference, the collaboration on Community Day and other conversations, 100% of the content for our conferences comes from our community! Your perspective on what makes good docs is what this conference is all about. You'll have the chance to compare notes on what's happening in the industry, dig into questions of convention and good practice, and generally nerd out about all the things we love about documentation.
 
 ## Who we're looking for
 

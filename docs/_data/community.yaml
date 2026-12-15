@@ -6,7 +6,6 @@
 # header menu, soonest first. Each is the <shortcode>-<year>
 # of a conference config file in this directory.
 upcoming_conferences:
-  - australia-2026
   - portland-2027
 
 # The header menu. Each item links to its section's page, which lists all of
@@ -33,7 +32,7 @@ nav:
         link: /guide/
       - text: Hiring guide
         link: /hiring-guide/
-      - text: Content by topic
+      - text: Topic index
         link: /topics/
       - text: Salary survey
         link: /surveys/

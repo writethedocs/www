@@ -763,6 +763,21 @@ body.community {
         margin: 4px 0 8px;
     }
 
+    // reStructuredText turns an item followed by a nested list with no blank
+    // line between them into a definition list. Show it as a plain item.
+    li > dl {
+        margin: 0;
+    }
+
+    li > dl > dt {
+        color: inherit;
+        font-weight: inherit;
+    }
+
+    li > dl > dd {
+        margin-left: 0;
+    }
+
     dl {
         margin: 0 0 20px;
     }
@@ -1316,22 +1331,6 @@ p.home-section-more {
         text-decoration-color: $main-color;
         text-decoration-thickness: 2px;
         text-underline-offset: 4px;
-    }
-}
-
-// A short note at the top of the front page, such as the welcome to the
-// new website: smaller than the sections below it.
-.home-welcome {
-    padding: 40px 0;
-    text-align: center;
-
-    > h2 {
-        margin-bottom: 12px;
-        font-size: 26px;
-    }
-
-    p {
-        margin-bottom: 0;
     }
 }
 

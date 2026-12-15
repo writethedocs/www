@@ -18,16 +18,19 @@ time_format: 12h
 videos:
   playlist: ""  # YouTube playlist, once the videos are up
 
-# Ticket prices carried over from 2026 until the 2027 prices are confirmed.
 tickets:
+  early_bird_ends: "February 1, 2027"  # prices go up on this day
   concierge:
-    price: $750
+    price: $850
   corporate:
-    price: $650
+    price: $750
+    early_price: $650
   independent:
-    price: $350
+    price: $400
+    early_price: $350
   student:
-    price: $100
+    price: $120
+    early_price: $100
   virtual_corporate:
     price: $175
   virtual_independent:
@@ -59,8 +62,9 @@ sponsorship:
 
 # Provisional dates below mirror the 2026 timeline shifted to the 2027 conference dates.
 grants:
-  url: ""
-  ends: 'February 4, 2027'
+  url: "https://docs.google.com/forms/d/e/1FAIpQLSdHbn-q-PotOj243Fr8TDbKcEjx5wx6pMLzkhC0IJi1nTZvsQ/viewform"
+  opens: 'December 2026'
+  ends: 'February 5, 2027'
   notification: 'February 13, 2027'
 
 shirts:
@@ -72,50 +76,33 @@ date: # how do we handle these? human readable would be nice.
   short: May 2-4, 2027
   tickets_live: "December 2026"
   month: May
-  ends: 2027-05-04  # Last day; the site switches to post-conference the day after
 
-  # Conference is special for the index to show the combined conference days
-  conference:
-    event: Speaker Talks
-    date: May 3-4
-    summary: The main days of the conference. Listen to a diverse panel of speakers share their insights and experience.
-    icon: conference
-
-  # These are listed in the schedule
-  day_one:
-    event: Hike
-    date: May 1
-    summary: If you're in town early, join us for the Hike. Portland has excellent access to the woods right in the city.
-    icon: hike
-    dotw: Saturday
-  day_two:
-    event: Writing Day
-    date: May 2
-    summary: Kick off the conference with Writing Day and work with fellow documentarians on a project. Followed by the opening reception.
-    icon: writing
-    dotw: Sunday
-    writing_day_time: 9 AM-5 PM
-    reception_time: 5-7 PM
-  day_three:
-    event: Conference Day 1
-    date: May 3
-    summary: This is the main event! Hear from lots of interesting folks about all things documentation. We will have talks all day, and unconference sessions running in parallel.
-    dotw: Monday
-    talk_time: 9 AM-5 PM
-    unconference_time: 9:45 AM-5 PM
-    social_time: 7-9 PM
-    icon: conference
-  day_four:
-    event: Conference Day 2
-    date: May 4
-    summary: And the conference goes on! More talks and unconference today!
-    dotw: Tuesday
-    talk_time: 9 AM-4 PM
-    unconference_time: 9:45 AM-4 PM
-    icon: conversation
-  total_talk_days: 2
+  # The conference days in order, one per calendar day from starts. The
+  # dates, weekdays, titles and icons are derived, so only the
+  # summary and the times shown before the full schedule is published are
+  # written here.
+  starts: 2027-05-01
+  days:
+    - kind: hike
+      summary: If you're in town early, join us for the Hike. Portland has excellent access to the woods right in the city.
+    - kind: community_day
+      icon: writing
+      summary: Kick off the conference with Community Day. Work with fellow documentarians on a project, join a workshop or a discussion. Followed by the opening reception.
+      hours: 9 AM-5 PM
+      reception: 5-7 PM
+    - kind: talks
+      summary: This is the main event! Hear from lots of interesting folks about all things documentation. We will have talks all day, and unconference sessions running in parallel.
+      hours: 9 AM-5 PM
+      unconference: 9:45 AM-5 PM
+      social: 7-9 PM
+    - kind: talks
+      summary: And the conference goes on! More talks and unconference today!
+      hours: 9 AM-4 PM
+      unconference: 9:45 AM-4 PM
+      icon: conversation
 
 about:
+  summary: Write the Docs Portland 2027 is a 3-day conference in Portland, Oregon. The program includes a Community Day with collaborative documentation projects, two days of speaker talks, lightning talks, and an attendee-led unconference. It also features a sponsor expo, a pre-conference hike, and social events.
   attendees: 400
   social_venue: TBD
   venue: Revolution Hall
@@ -163,26 +150,44 @@ cfp:
 
 unconf:
   url: ""
-  date: "All day, Monday, May 3 and Tuesday, May 4"
+  sponsor: ""  # name of an entry in the sponsors block
 
 lightning_talks:
   signup_url: ""
+  sponsors:
+    - day: Monday
+      sponsor: expert-support
+
+# Each is the name of an entry in the sponsors block, shown on the social events page.
+social_events:
+  reception_sponsor: ""
+  social_sponsor: ""
+
+# Each is the name of an entry in the sponsors block, shown on the attendee guide.
+attendee_guide:
+  lounge_sponsor: ""
+  headshots_sponsor: ""
 
 qa:
   event_id: ""
 
-writing_day:
+community_day:
   url: ""
   date: Sunday, May 2, 9 AM - 5 PM
   project_deadline: "April 21, 2027"
 
 volunteer:
+  form_url: "https://docs.google.com/forms/d/e/1FAIpQLSfg4roGlnq-ekmzISy8Kea25gfL_psmgF8adLrGAidHuEn7Rw/viewform?usp=dialog"
+  opens: "December 2026"
   applications_close: "February 12"
   schedule_signup_close: "March 26"
 
 hike:
   date: Saturday, May 1
-  register_url: "https://ti.to/writethedocs/write-the-docs-portland-2027/with/hike-ticket"
+  time: ""  # e.g. 2 PM, once the hike lead confirms
+  register_url: ""  # Tito release slug: hike-ticket, once it is on sale
+  walk_time: ""
+  walk_register_url: ""  # Tito release slug: urban-walk-ticket-rose-garden-tour
 
 sponsors:
   keystone:
@@ -213,7 +218,15 @@ sponsors:
         <p>
         Join the growing number of writers using Promptless to stay ahead.
         </p>
-  patron: []
+  patron:
+    - name: mintlify
+      link: https://mintlify.com/?utm_source=writethedocs&utm_medium=referral
+      brand: Mintlify
+      width: 370px  # the wordmark after the icon then matches the width of Nytril's
+    - name: nytril
+      link: https://www.nytril.com?utm_source=wtd
+      brand: Nytril
+      height: 117px  # the wordmark is squat; this makes it 300px wide
   publisher: []
   second:  # Supporter
     - name: buttondown
@@ -223,6 +236,9 @@ sponsors:
       link: https://about.readthedocs.com/?ref=writethedocs
       brand: Read the Docs
       text: "Read the Docs simplifies software documentation by building, versioning, and hosting of your docs, automatically. Treating documentation like code keeps your team in the same tools, and your documentation up to date."
+    - name: expert-support
+      link: https://expertsupport.com/?ref=writethedocs
+      brand: Expert Support
   first: []
   in_kind: []
 
@@ -242,12 +258,13 @@ photos:
 
 
 # Things that change over time, listed in order of change
-flaglanding: True
+flaglanding: False
 flaghassponsors: True
 flagcfp: True
-flagticketsonsale: False
+flagticketsonsale: True
 flagsoldout: False
 flagscheduleincomplete: True
+flaghasprogram: True  # show the Program menu before speakers and schedule
 flagspeakersannounced: False
 flagrunofshow: False
 flaghasschedule: False
@@ -260,7 +277,7 @@ flagvideos: False
 flaghasunconf: True
 flaghashike: True
 flaghasfood: True
-flaghaswritingday: True
+flaghascommunityday: True
 flaghaslightningtalks: True
 flaghassponsorexpo: True
 flaghasboat: False
@@ -270,3 +287,4 @@ flaghasvisiting: False
 flaghasteam: False
 flaghasattendeeguide: False
 flaghasbadgeflair: False
+flaghashealth: True

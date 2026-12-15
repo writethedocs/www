@@ -10,7 +10,7 @@ Welcome to Portland, the largest city in the state of Oregon with a population o
 
 "Portland is perhaps best known for being a sustainability-minded, bike-friendly city with easy access to nature; plentiful coffee, art, craft beer, delicious food, and live music; and crafty people who celebrate individuality and creativity," writes [Travel Portland](https://www.travelportland.com/).
 
-## Where to Stay
+## Where to stay
 
 ![Hotel Lucia King Bed](/_static/conf/images/photos/hotel-lucia-king-bed.jpg)
 
@@ -18,36 +18,32 @@ The venue is located in the historic Buckman neighborhood. It is surrounded by a
 
 There are wonderful hotels located within two miles of the venue. Many of these are within walking distance or a short rideshare trip. Please note that our beloved city has experienced an increase in unhoused residents in the past few years, and you may see this.
 
-### Hotel Recommendations
+### Hotel recommendations
 
 [Jupiter Hotel](https://www.jupiterhotel.com/)
 
-- **15% Off Discount Code: THEDOCS**
 - Offers two hotel options
   - NEXT has newer rooms
   - The Original, boutique hotel, has more street noise
 - [Hey Love](https://www.heylovepdx.com/) restaurant/bar in the lobby (won Best U.S. Hotel Bar 2023)
-- We're having our Monday evening social here
 - 0.6 miles to the venue
 
-[Hotel Lucia](https://be.synxis.com/?adult=1&arrive=2026-04-30&chain=22402&child=0&currency=USD&depart=2026-05-07&group=GRWRDO&hotel=49677&level=hotel&locale=en-US&productcurrency=USD&rooms=1&src=24C)
+[Hotel Lucia](https://www.hotellucia.com/)
 
 - Downtown boutique hotel
-- $139 + 13% tax
 - Close to Powell's bookstore and the Pearl District
 - Nightly beer hour from 5-6pm
 - 1.8 miles to the venue
 
-[Sentinel Hotel](https://be.synxis.com/?adult=1&arrive=2026-04-30&chain=21123&child=0&currency=USD&depart=2026-05-07&group=1529821&hotel=76781&level=hotel&locale=en-US&productcurrency=USD&rooms=1)
+[Sentinel Hotel](https://www.sentinelhotel.com/)
 
 - Luxury downtown boutique hotel
-- $159 + 16% tax
 - featuring [Fortune](https://www.fortune.bar/) bar and lounge with plant-based food
 - Close to Powell's bookstore and the Pearl District
 - Nightly wine hour from 5-6pm
 - 1.8 miles to the venue
 
-## Food and Beverages
+## Food and beverages
 
 ![Photo of people on the venue roof deck](/_static/conf/images/photos/roof-deck-chat-55245881952.jpg)
 
@@ -55,14 +51,7 @@ Snacks and beverages are included in the conference with your ticket.
 
 Lunch and dinners are on your own and an opportunity to connect with attendees. For those with specific dietary needs, Portland has inclusive and accommodating options.
 
-### Food Carts at Revolution Hall
-
-**Lunch only (Monday and Tuesday 11:30am-2pm)**
-
-- Let's Roll
-- Nacho's House
-
-### Food and Drinks near Revolution Hall (within a 10-minute walk)
+### Food and drinks near Revolution Hall (within a 10-minute walk)
 
 **Breakfast and Lunch**
 
@@ -102,7 +91,7 @@ Lunch and dinners are on your own and an opportunity to connect with attendees. 
 - [Dimo's Apizza](https://www.dimosapizza.com/) - casual pizzeria, dinner only on Mon/Tues
 - [MidCity Smashburger](https://midcitysmashedburger.com/mcsb-level-beer-3) - conventional, vegetarian, and vegan
 
-#### Drinks Nearby
+#### Drinks nearby
 
 - [Push X Pull](https://pushxpullcoffee.com/) - coffee
 - [Good Coffee](https://goodwith.us/) - also a good tea selection
@@ -124,26 +113,26 @@ Lunch and dinners are on your own and an opportunity to connect with attendees. 
 - [Evasion Brewing](https://www.evasionbrewing.com/) - tasting room of a local gluten-free brewery (closed Tuesday)
 - [Level Beer](https://www.levelbeer.com/level3) - tasting room for a renowned local brewery with outdoor seating, pinball machines, and classic video games
 
-### Other Food Attractions
+### Other food attractions
 - [Voodoo Doughnuts](https://www.voodoodoughnut.com/) - a local legend, can't miss the pink boxes
 - [Sweet and Salty PDX Snack Shop](https://sweetandsaltypdx.com/) - delicious cookies, closed Mon
 - [Tsuki](https://www.tsukipdx.com/) - dessert shop featuring Korean bingsu and Japanese taiyaki
 
-### Grocery and Convenience Stores
+### Grocery and convenience stores
 
 - [Market of Choice](https://www.marketofchoice.com/locations-belmont/) grocery store
 - [Plaid Pantry](https://www.plaidpantry.com/store/buckman/) convenience store
 
-### Additional Resources
+### Additional resources
 
 - [The 50 Best Restaurants in Portland Right Now](https://www.pdxmonthly.com/eat-and-drink/best-restaurants-portland)
 - [Where to Eat and Drink in Central Eastside](https://www.travelportland.com/neighborhoods/central-eastside/) (scroll down)
 
-## Getting Around
+## Getting around
 
 Portland is an accessible city with many transportation options available, public and otherwise. Portland is divided into six quadrants (with Burnside Avenue delineating north and south sections, and the Willamette River separating west and east sections). It is a city of neighborhoods, and each has its own distinct personality. We encourage you to connect with other documentarians and explore our unique neighborhoods during your stay.
 
-### Public Transportation
+### Public transportation
 
 Portland has bus, MAX light rail, and streetcar lines to get around the city. Check the [TriMet Trip Planner](https://trimet.org/home/) for more information.
 
@@ -176,11 +165,11 @@ If you are planning on using the MAX or Portland Streetcar, purchase at the plat
 
 Use the [TriMet Trip Planner](https://trimet.org/home/) to plan your trip!
 
-### Rideshare and Taxi
+### Rideshare and taxi
 
 We recommend using **Lyft** or **Uber** to get around Portland.
 
-### Bike and Scooter Rentals
+### Bike and scooter rentals
 
 There are bikeshare and scooter rental programs as well as a bike rental company in downtown Portland if you want to experience Portland by bike.
 

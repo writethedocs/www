@@ -1,12 +1,19 @@
 # Note that this only covers 2020 and newer schedules
 outing: include('day-details', required=False)
 writing_day: include('day-details', required=False)
-talks_day1: include('day-details')
+community_day: include('day-details', required=False)
+talks_day1: include('day-details', required=False)
 talks_day2: include('day-details', required=False)
 talks_day3: include('day-details', required=False)
 talks_day4: include('day-details', required=False)
+# From 2027: the same days as date.days in the config, in the same order.
+days: list(include('schedule-day'), required=False)
 
 ---
+
+schedule-day:
+  kind: str()
+  sessions: include('day-details')
 
 day-details: list(include('day-detail'))
 

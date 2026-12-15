@@ -48,6 +48,11 @@ body .page-content ul {
     padding-left: 1em;
     margin: 0;
 
+    // A nested list sits inside its item, so no gap after it.
+    ul, ol {
+        padding-bottom: 0;
+    }
+
     li {
         color: $copy-color;
 
@@ -285,6 +290,8 @@ body .page-banner {
 
 body .page-content {
     padding-top: 36px;
+    // Long URLs in the text wrap instead of widening the page on phones.
+    overflow-wrap: break-word;
 
     a:not(.headerlink), a:active:not(.headerlink), a:visited:not(.headerlink), a:link:not(.headerlink) {
         border-bottom: 1px dashed $header-color;
@@ -615,6 +622,25 @@ body .page-content {
 
     h2 {
         text-align: left;
+    }
+
+    .testimonial-photo {
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        object-fit: cover;
+        vertical-align: middle;
+        margin-right: 8px;
+    }
+
+    // The testimonials stand alone, with no photo beside them, so the
+    // column sits in the middle and gets a little more room.
+    &.testimonials .uk-container {
+        justify-content: center;
+
+        .about-content {
+            max-width: 720px;
+        }
     }
 
 }
