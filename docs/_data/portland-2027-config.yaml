@@ -227,6 +227,9 @@ sponsors:
       link: https://www.nytril.com?utm_source=wtd
       brand: Nytril
       height: 117px  # the wordmark is squat; this makes it 300px wide
+    - name: gitbook
+      link: https://www.gitbook.com/?ref=writethedocs
+      brand: GitBook
   publisher: []
   second:  # Supporter
     - name: buttondown
