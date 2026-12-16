@@ -1,6 +1,6 @@
 ---
 template: {{year}}/generic.html
-banner: _static/conf/images/photos/talk-stage-podium-55257879930.jpg
+banner: _static/conf/images/photos/remote-speaker-screen-55259274451.jpg
 ---
 
 # Virtual Attendance
