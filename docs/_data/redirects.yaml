@@ -54,6 +54,11 @@
   from_url: /conf/portland/2027/writing-day
   to_url: /conf/portland/2027/community-day/
 
+# Portland 2027 has no badge flair contest.
+- type: exact
+  from_url: /conf/portland/2027/badge-flair
+  to_url: /conf/portland/2027/
+
 # Short links.
 - type: exact
   from_url: /speaker-invite
