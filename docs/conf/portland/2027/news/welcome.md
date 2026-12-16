@@ -48,6 +48,16 @@ Want to find out what's happening with the conference, or enjoy our monthly comm
 
 Want to connect with other documentarians in real-time? Join our [Slack](/slack/), and get excited with other attendees in the `#wtd-conferences` channel.
 
+## Thanks to our sponsors
+
+We appreciate the support of our sponsors. Thank you to the following companies:
+
+```{eval-rst}
+.. datatemplate::
+   :source: /_data/{{shortcode}}-{{year}}-config.yaml
+   :template: {{year}}/sponsors-simplelist.rst
+```
+
 ## See you in {{ city }}
 
 We hope you will join us in {{ city }} for the 15th (!!) annual Write the Docs {{ city }} conference. Whether as a speaker, attendee, or sponsor, you can bet it will be another delightful year. In the meantime, mark your calendars and start getting excited!
