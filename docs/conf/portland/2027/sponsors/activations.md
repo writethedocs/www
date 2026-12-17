@@ -1,7 +1,7 @@
 ---
 template: {{year}}/generic.html
 og:image: _static/conf/images/headers/{{ shortcode }}-{{year}}-opengraph.jpg
-banner: _static/conf/images/photos/sponsor-area-55315792369.jpg
+banner: _static/conf/images/photos/sponsor-session-55273824819.jpg
 orphan: true
 ---
 

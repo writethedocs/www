@@ -1,9 +1,13 @@
 region: Asia
 country: India
 city: Bangalore
-meetup: Write-the-Docs-India
+website: https://luma.com/write-the-docs-india
+links:
+  Chapter website: https://write-the-docs-india.github.io/
 organizers:
-   - name: Hari
-     link: https://www.meetup.com/members/476499879/
-   - name: Rajakavitha Kodhandapani
-     link: https://www.meetup.com/Write-the-Docs-India/members/11352773/
+   - name: Agriya Khetarpal
+     link: https://www.linkedin.com/in/agriyakhetarpal
+   - name: Srihari Thyagarajan
+     link: https://www.linkedin.com/in/srihari-thyagarajan
+   - name: Sujatha Mohan
+     link: https://www.linkedin.com/in/sujatharamakrishnan/

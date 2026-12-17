@@ -33,11 +33,11 @@ Interested in listening to the Speaker Talks in real time but unable to attend i
 
 We're bringing writing day back to {{ city }}!
 
-[Writing Day](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/writing-day/) happens on {{ date.day_two.dotw }}, the opening day of the conference. It's a valuable opportunity to bring interested individuals into the same room, sharing their passions and aspirations while collaborating to develop creative solutions to solve a problem or issue.
+[Writing Day](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/writing-day/) happens on {{ date.writing_day.dotw }}, the opening day of the conference. It's a valuable opportunity to bring interested individuals into the same room, sharing their passions and aspirations while collaborating to develop creative solutions to solve a problem or issue.
 
 **Writing Day project** (half-day or full-day): attendees can lead a project or join and contribute to a project.
 
-Are you interested in leading a Writing Day project? We highly encourage you to [submit your project here]({{writing_day.url}}). As always, you are welcome to show up on {{ date.day_two.dotw }} and introduce your project then!
+Are you interested in leading a Writing Day project? We highly encourage you to [submit your project here]({{writing_day.url}}). As always, you are welcome to show up on {{ date.writing_day.dotw }} and introduce your project then!
 
 In the afternoon, we're also hosting [Roundtable Discussions](https://www.writethedocs.org/conf/{{shortcode}}/{{year}}/writing-day/#roundtable-discussions): pre-scheduled, facilitated conversations on focused topics like AI in documentation and API docs.
 
@@ -45,8 +45,8 @@ In the afternoon, we're also hosting [Roundtable Discussions](https://www.writet
 
 Write the Docs is more than a conference. In addition to Speaker Talks, Writing Day, Unconference, and Lightning Talks, we offer additional activities for our attendees to enjoy, connect, engage in discussions, and meet new people.
 
-* **{{ date.day_two.dotw }} Welcome Reception:** New this year, we are hosting a Welcome Reception at {{ about.venue }} from {{ date.day_two.reception_time }} {{ tz }}. Come pick up your badge, meet other attendees, and get familiar with the venue.
-* **{{ date.day_three.dotw }} Night Social:** On {{ date.day_three.dotw }} evening we're hosting an off-site social event from {{ date.day_three.social_time }} {{ tz }}. This is a great chance to get to know more folks in the community and have a drink or two on us.
+* **{{ date.writing_day.dotw }} Welcome Reception:** New this year, we are hosting a Welcome Reception at {{ about.venue }} from {{ date.writing_day.reception }} {{ tz }}. Come pick up your badge, meet other attendees, and get familiar with the venue.
+* **{{ date.talk_days[0].dotw }} Night Social:** On {{ date.talk_days[0].dotw }} evening we're hosting an off-site social event from {{ date.talk_days[0].social }} {{ tz }}. This is a great chance to get to know more folks in the community and have a drink or two on us.
 
 Drinks and snacks are provided at both events, with non-alcoholic options available.
 
@@ -62,7 +62,7 @@ View our [Attendee Guide](https://www.writethedocs.org/conf/{{shortcode}}/{{year
 
 ## Thanks To Our Sponsors
 
-Thanks to our sponsors for supporting the conference this year. A number of them will be tabling on {{ date.day_three.dotw }} and {{ date.day_four.dotw }}. We hope you get a chance to talk with them while you're here.
+Thanks to our sponsors for supporting the conference this year. A number of them will be tabling on {{ date.talk_days[0].dotw }} and {{ date.talk_days[1].dotw }}. We hope you get a chance to talk with them while you're here.
 
 ```{eval-rst}
 .. datatemplate::
