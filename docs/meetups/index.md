@@ -8,19 +8,21 @@ Local and virtual community groups encourage Write the Docs enthusiasts to parti
 documentarians outside of the conferences. These groups are a great way to network and stay up
 to date with the documentation world.
 
-Each community group has its own unique style that varies based on the organizers and the locale it represents.
+Each of our community groups has its own unique style that varies based on the organizers and the locale it represents.
+Community groups are run by volunteer organizers. The type and frequency of events depend on the organizers,
+their schedule, as well as group engagement.
 
-The most active group platform is Meetup, which supports in-person and virtual events. While not required, the majority
-of our community groups opt to use the Meetup platform. Many groups also create a LinkedIn page/group or other
-group-specific social media to share their events.
+```{important}
+Starting in January 2027 Write the Docs is using Luma as our community/events platform and will no longer
+sponsor groups on Meetup.com.
 
-```{note}
-Community groups are run by volunteer organizers. The type and frequency of
-events depend on the organizers, their schedule, as well as group engagement.
-Learn more about organizing in the [Organize a community group](#organize-a-community-group) section below.
+To continue connecting with your local WTD community, sign up for a free [Luma.com](https://luma.com/home) account.
+You can find the link to your community group's Luma calendar in our Community groups list. Follow your local
+group to get future event invites.
 ```
 
-## Current meetups
+(current-meetups)=
+## Community groups
 
 Anyone is welcome to join a local or virtual Write the Docs community group. You're encouraged to attend
 events that work for your schedule and time zone.
@@ -70,19 +72,16 @@ events that work for your schedule and time zone.
 If your local community isn't listed here, let us know or [add it on GitHub](https://github.com/writethedocs/www/tree/main/docs/_data/meetups).
 We would love to add your group to our list of active meetups.
 
-```{note}
-We are removing inactive Meetup groups from this page. For record
-keeping purposes we created a [Meetup group archive](/meetups/inactive/) page.
-You can find a list of paused, inactive, and archived groups there.
-```
-
 ## Organize a community group
 
 All of our community groups are locally or virtually organized by volunteers. If you are interested in starting a new community group
-or volunteering with an existing group, read our [community organizing guide](/meetups/wtd-community-organizing/), then reach out:
+or volunteering with an existing group, start by reading our [community organizing guide](/meetups/wtd-community-organizing/).
 
-* [Start a new Meetup group](https://forms.gle/Jx9CniuwEcLrEYPJ7)
-* [Volunteer for an existing Meetup group](https://forms.gle/DG8FagKdNgAFtEb47)
+```{note}
+While we transition to Luma we have temporarily removed the community group volunteering forms.
+Thank you for your understanding, the forms will return in early 2027.
+```
+
 
 ```{toctree}
 :maxdepth: 1
