@@ -27,7 +27,7 @@ Eric Holscher led a redesign of the [main community website](https://writethedoc
 
 One of our initiatives for this year was to give our community members more platforms to showcase their content. We're happy to close out the year by announcing the launch of a new section to the Write the Docs newsletter: Community Showcase picks.
 
-Our community members produce a lot of great writing. Much of it gets shared in our [#community-showcase](https://writethedocs.slack.com/archives/CLMSZGGK1) Slack channel, but most of it never finds the audience it deserves. Sharing the best of it in the newsletter is our attempt to fix that. Each month, our editors will hand pick a few pieces to feature.
+Our community members produce a lot of great writing. Much of it gets shared in our [#community-showcase](https://writethedocs.slack.com/archives/CLMSZGGK1) Slack channel, but most of it never finds the audience it deserves. Sharing the best of it in the newsletter is our attempt to fix that. 
 
 If you’ve written about documentation in the last three months, or read something that deserves a wider audience, we’d love to see it. We’re especially keen on pieces about process, people, and the hard problems of docs. Personal writing gets priority over company blog posts, and you don’t need to be a polished writer to be featured. Follow us on social media to get the nomination link when it's live!
 
