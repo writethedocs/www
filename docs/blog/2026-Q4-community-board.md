@@ -22,6 +22,7 @@ We've kicked off a brand analysis and refresh project with an external design ve
 **Community website redesign**
 
 Eric Holscher led a redesign of the [main community website](https://writethedocs.org/), which now has a layout that more closely aligns with our conference sites and highlights clear calls to action, such as joining Slack and subscribing to the newsletter. This is an important step towards our long-term brand refresh, and should support a more streamlined rollout once the updated brand is ready to launch.
+
 **Community Showcase project launch**
 
 One of our initiatives for this year was to give our community members more platforms to showcase their content. We're happy to close out the year by announcing the launch of a new section to the Write the Docs newsletter: Community Showcase picks.
