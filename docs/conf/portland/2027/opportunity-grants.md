@@ -6,7 +6,7 @@ banner: _static/conf/images/photos/group-2026-55264515839.jpg
 
 # Opportunity Grants
 
-The Grant program for Write the Docs {{ city }} {{ year }} supports people who would otherwise not be able to attend the conference by covering ticket and/or attendance costs.
+The Grant program for Write the Docs {{ city }} {{ year }} supports people who would otherwise not be able to attend the conference by covering ticket and/or other attendance costs.
 If you need support in paying for your ticket, travel or other costs, you can apply to our Opportunity Grant program.
 
 All grants include a free conference ticket, and we can also help with typical costs such as travel and accommodation.
@@ -46,7 +46,7 @@ You are welcome to apply regardless of your experience level, background, or rea
 
 You are welcome to apply, even if you have received a grant before from our conferences or any others.
 
-We prioritize applications based on the overall impact that granting an application will have on the applicant, the Write the Docs community, and the applicant’s wider community and country. However, there are no requirements for you to meet. In other words, if you’re unsure, please apply.
+We prioritize applications based on the overall impact that granting an application will have on the applicant, the Write the Docs community, and the applicant’s wider community and country. We encourage applications from people who are part of a marginalized or underrepresented group in tech. However, there are no requirements for you to meet. In other words, if you’re unsure, please apply.
 
 Grant applicants, like all other participants in the Write the Docs community, are required to follow the [Code of Conduct](/conf/{{shortcode}}/{{year}}/code-of-conduct/).
 
@@ -57,7 +57,7 @@ Apply for an Opportunity Grant
 ```
 {% endif %}
 
-## What is Covered
+## What is covered
 
 **All grants include a free conference ticket.** This is the most common and possible grant for us to award. View our [ticket page](/conf/{{shortcode}}/{{year}}/tickets/) for what is included with a conference ticket.
 
@@ -68,13 +68,13 @@ This list can include, but is not limited to:
 - Travel (flights, gas, rideshare, etc.)
 - Accommodations
 - Meals
-- Additional expenses (childcare, loss of wages, etc.)
+- Other costs (childcare, loss of wages, etc.)
 
-The application form will ask for an estimate of your costs.
+The application form will ask for an itemized estimate of your costs (in USD), not including the cost of your ticket.
 
-## Grant Amounts
+## Grant amounts
 
-The total amount of grant funds to be distributed is based upon sponsors and number of tickets sold. We will not know the full amount until we near the deadline. {% if grants.total %}For {{ year }}, we have {{ grants.total }} total to distribute for grant funds.{% else %}We'll announce the {{ year }} total closer to the deadline.{% endif %} There is no limit on the amount you request, but please consider this amount when making your request. We rarely fund only one individual and aim to use our budget for two or more people. We do not award partial grants.
+We can cover a maximum of $500 per recipient in cost reimbursement. The cost of your ticket is not included in this limit. This limit allows us to set clear expectations, and distribute our grant budget optimally. If your costs exceed this amount, you are responsible for covering those yourself.
 
 ## Are you part of a marginalized or underrepresented group in tech?
 

@@ -191,6 +191,17 @@ The items in the general conference config file are:
       student:
         price: $100
 
+  For early bird pricing, add ``early_bird_ends`` (the day the regular prices
+  start) and an ``early_price`` on each ticket that goes up. Until that day
+  the pages show the early price and say when prices go up; from then on
+  they show the regular price, with no further change::
+
+    tickets:
+      early_bird_ends: "February 1, 2027"
+      corporate:
+        price: $750
+        early_price: $650
+
 * ``sponsorship``: the conference sponsorship prices. The keys are fixed and
   referred to in other places. Example::
 
@@ -265,9 +276,9 @@ The items in the general conference config file are:
       ``include/schedule-days.md`` and ``include/schedule-days-virtual.md``,
       which render every day from this list.
 
-      Conferences up to 2026 used positional ``day_one`` to ``day_four``
+      Conferences up to 2025 used positional ``day_one`` to ``day_four``
       keys, a hand-written ``conference`` entry and ``total_talk_days``
-      instead; from 2027 on, ``days`` is required.
+      instead; from 2026 on, ``days`` is required.
 * ``about``: general conference background. Contains:
     * ``attendees``: the number of attendees.
     * ``summary``: a summary text for the conference.
@@ -300,8 +311,12 @@ Others will change over time:
 * ``flaglanding``: is the conference website only a landing page?
   Typically used for an early announcement of conference dates.
 * ``flagticketsonsale``: are tickets on sale at this time?
+* ``flagearlybird``: set from ``tickets.early_bird_ends`` at build time; set it
+  here to override.
 * ``flagsoldout``: is the conference sold out?
 * ``flagcfp``: is the CFP currently open?
+* ``flagcfpclosed``: set from ``cfp.ends`` at build time, so the CFP page says
+  the call has closed once ``flagcfp`` is turned off; set it here to override.
 * ``flagspeakersannounced``: have speakers been announced?
   This flag requires the ``_data/<shortcode>-<year>-sessions.yaml``
   file to exist, which lists the speakers/sessions.
@@ -350,7 +365,7 @@ If you're writing a new conference schedule, it may be easier to start from
 a copy of the schedule file of the same conference as last year, as they tend
 to be quite similar.
 
-From 2027 the file has one ``days`` list: the same days as ``date.days`` in
+From 2026 the file has one ``days`` list: the same days as ``date.days`` in
 the config, in the same order, each with its ``kind`` and its ``sessions``:
 
 .. code-block:: yaml
@@ -365,7 +380,7 @@ the config, in the same order, each with its ``kind`` and its ``sessions``:
          - time: "09:00"
            title: Welcome
 
-Up to 2026, for conferences with a writing day, you must add a
+Up to 2025, for conferences with a writing day, you must add a
 ``writing_day`` key. Then, a schedule for each main conference day, in the
 form of ``talks_day1``, ``talks_day2``, and more if needed. There must be
 one for each of the ``date.total_talk_days``.

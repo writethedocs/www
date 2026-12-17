@@ -108,7 +108,7 @@ This is our main social event of the conference. Drinks and snacks provided by u
 
 **Where**: {{about.social_venue}}
 
-**When**: {{date.day_three.dotw}}, {{date.day_three.social_time}} {{tz}}
+**When**: {{date.talk_days[0].dotw}}, {{date.talk_days[0].social}} {{tz}}
 
 ## Did We Miss Anything?
 Is there anything that would make your attendance possible or improve your experience? Please email us at <{{email}}>, and we’ll do what we can to provide it.

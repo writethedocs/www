@@ -1,5 +1,5 @@
 ---
-banner: _static/conf/images/photos/reception-patio-55248833655.jpg
+banner: _static/conf/images/photos/meetup-organizers-stage-55250224762.jpg
 ---
 
 # Local and virtual community groups

@@ -1,5 +1,6 @@
 ---
 template: {{year}}/generic.html
+banner: _static/conf/images/photos/welcome-sign-55246081956.jpg
 ---
 
 # Code of Conduct
@@ -9,7 +10,7 @@ template: {{year}}/generic.html
 :end-before: "## Portland Code of Conduct Team"
 ```
 
-## Portland Code of Conduct Team
+## Portland Code of Conduct team
 
 ```{eval-rst}
 .. include:: /include/conf/coc/na-coc.rst
