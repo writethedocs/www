@@ -2,7 +2,7 @@
 
 The Write the Docs community produces a lot of great writing, and the Community Showcase is a way to help it find the audience it deserves.
 
-Anyone can share work they're proud of in the [#community-showcase](https://writethedocs.slack.com/archives/CLMSZGGK1) channel in our [Slack network](/slack/). Each month, we feature standout items that have been nominated by the community to feature in the [newsletter](/newsletter/).
+Anyone can share work they're proud of in the [#community-showcase](https://writethedocs.slack.com/archives/CLMSZGGK1) channel in our [Slack network](/slack/). Each quarter, we feature standout items that have been nominated by the community to feature in the [newsletter](/newsletter/).
 
 If you care about documentation and you've written something great or read something that made you stop and think, we want to hear about it.
 
@@ -16,7 +16,7 @@ We feature blog posts or articles about software documentation and related topic
 
 See the full [editorial guidelines](/organizer-guide/showcase/editorial-guidelines/) for the complete rules, including how we handle employer-written content.
 
-Not everything gets featured. Each month, the team reviews the nominations and picks what we think is most worth sharing.
+Not everything gets featured. Each quarter, the team reviews the nominations and picks what we think is most worth sharing.
 
 ## Nominate something
 
@@ -36,7 +36,7 @@ See something great in the channel? Tag it with the :showcase-this: emoji. The '
 
 ## Read what's been featured
 
-The Community Showcase selections are included in each monthly newsletter. [Subscribe](/newsletter/) or browse the [newsletter archive](/blog/archive/tag/newsletter/).
+The Community Showcase selections appear in the newsletter once a quarter. [Subscribe](/newsletter/) or browse the [newsletter archive](/blog/archive/tag/newsletter/).
 
 ## Get in touch
 
