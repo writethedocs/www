@@ -1,7 +1,7 @@
 ---
 template: {{year}}/generic.html
 og:image: _static/conf/images/headers/{{shortcode}}-{{year}}-opengraph.jpg
-banner: _static/conf/images/photos/unconference-circle-55273867859.jpg
+banner: _static/conf/images/photos/unconference-board-55266138806.jpg
 ---
 
 # Unconference
@@ -37,24 +37,40 @@ View the Unconference schedule
 {% with sponsored = "The Unconference is" %}{% include "include/sponsored-by.md" %}{% endwith %}
 {% endif %}
 
-## Virtual Unconference
-
-[Virtual attendees](/conf/{{shortcode}}/{{year}}/virtual/) can join and lead sessions in the virtual Unconference. From the Venueless platform, look for the virtual Unconference track. View [Leading a session](#leading-a-session) below for helpful tips on structuring your Unconference.
-
-**Lead a session:**
-
-- **Sign up in advance:** Monday sessions open one week before the conference, or
-- **Sign up during the conference:** Monday and Tuesday sessions are open the entire conference
-- Choose a time slot and type your title and name on the schedule
-
-**Attend a virtual session:**
-
-- View the {% if unconf.url %}[virtual Unconference schedule]({{ unconf.url }}){% else %}virtual Unconference schedule{% endif %}
-- Join the virtual Unconference track in the Venueless platform
-
 ## In-person Unconference
 
 In-person sessions take place at tables and focus on small group interaction. There is no stage or slides at an Unconference session.
+
+### How it works
+
+<div class="steps">
+  <ol class="steps-list">
+    <li>
+      <img src="/_static/conf/images/photos/talk-stage-wide-55259802220.jpg" alt="">
+      <span class="step-number">Step 1</span>
+      <h4>Bring a topic</h4>
+      <p>Anyone can lead a session. Pick up an idea from a talk, or bring anything else you want to discuss.</p>
+    </li>
+    <li>
+      <img src="/_static/conf/images/photos/unconference-board-55266138806.jpg" alt="">
+      <span class="step-number">Step 2</span>
+      <h4>Put it on the schedule</h4>
+      <p>Write your session title and name on a sticky note, choose a time slot and table number, and place the note on the large schedule.</p>
+    </li>
+    <li>
+      <img src="/_static/conf/images/photos/unconference-tables.jpg" alt="">
+      <span class="step-number">Step 3</span>
+      <h4>Find the table</h4>
+      <p>Sessions take place at tables and focus on small group interaction. There is no stage or slides.</p>
+    </li>
+    <li>
+      <img src="/_static/conf/images/photos/sponsor-session-55273824819.jpg" alt="">
+      <span class="step-number">Step 4</span>
+      <h4>Join the discussion</h4>
+      <p>Sessions run for 35 minutes, at the same time as the talks. Listen or contribute. You can join mid-session, and change sessions mid-slot.</p>
+    </li>
+  </ol>
+</div>
 
 **Lead a session:**
 
@@ -94,3 +110,18 @@ These ideas were borrowed from Scott Berkun. Read more of his [post on Unconfere
 - **When it’s over, it’s over.** There are time slots to help organize the sessions but you can finish early or continue the discussion elsewhere.
 
 Enjoy the Unconference!
+
+## Virtual Unconference
+
+[Virtual attendees](/conf/{{shortcode}}/{{year}}/virtual/) can join and lead sessions in the virtual Unconference. From the Venueless platform, look for the virtual Unconference track. View [Leading a session](#leading-a-session) above for helpful tips on structuring your Unconference.
+
+**Lead a session:**
+
+- **Sign up in advance:** Monday sessions open one week before the conference, or
+- **Sign up during the conference:** Monday and Tuesday sessions are open the entire conference
+- Choose a time slot and type your title and name on the schedule
+
+**Attend a virtual session:**
+
+- View the {% if unconf.url %}[virtual Unconference schedule]({{ unconf.url }}){% else %}virtual Unconference schedule{% endif %}
+- Join the virtual Unconference track in the Venueless platform
