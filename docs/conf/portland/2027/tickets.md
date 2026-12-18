@@ -120,7 +120,6 @@ All attendees, in person or virtual, are required to abide by our [Code of Condu
   {% endif %}
   <p>
     Purchase this ticket if a company is paying for your attendance. Companies interested in sponsorship can also receive tickets to the conference with a sponsorship package.
-    If your company needs to pay by invoice or purchase order, see <a href="/conf/{{shortcode}}/{{year}}/convince-your-manager/#paying-by-invoice-or-purchase-order">how to buy tickets as a company</a>.
   </p>
   {% if flagticketsonsale %}
   <p>{{ button_link('https://ti.to/writethedocs/write-the-docs-' ~ shortcode ~ '-' ~ year, 'Buy Corporate Ticket', year, wrap=False) }}</p>
