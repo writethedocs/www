@@ -81,9 +81,9 @@ Between the talks on stage, the discussions in the Unconference, the collaborati
 
 Make sure you read this entire page before putting your proposal together so we can help set you up for success. Resist the urge to keep your main points a surprise! Instead, highlight them for the selection committee, so we know what you're going to talk about and how you're going to fill your 30 minutes onstage. It's much easier to accept a talk when we know what it's going to entail.
 
-```{note}
+:::{note}
 Both the **title** and **abstract** of each talk appear in the conference schedule.
-```
+:::
 
 ### Title
 
@@ -108,8 +108,8 @@ Use this section to show the *selection committee* that you understand and empat
 
 Answer the questions:
 
-- [](who_portland_2027)
-- [](why_portland_2027)
+- [Who is this talk for?](who_portland_2027)
+- [Why is this helpful, applicable, important?](why_portland_2027)
 
 (who_portland_2027)=
 ### Who is this talk for?
@@ -156,7 +156,7 @@ If you need a hand preparing or honing your talk proposal, there are lots of goo
 
 We have a small panel of proposal reviewers. We ensure that the diversity in the panel reflects who we aim to have as speakers. Proposals are rated on a scale of five, after which we meet and discuss the top-rated submissions in detail. To actively promote diversity, we choose not to review talks anonymously, allowing us to intentionally balance various perspectives and backgrounds.
 
-## Who we're looking for
+### Who we're looking for
 
 The short description here is "if you care about documentation and have something to say about it, we want you to speak"! That said, here are some things the selection committee keeps in mind when we're selecting speakers:
 
@@ -167,7 +167,7 @@ The short description here is "if you care about documentation and have somethin
 - **Mix of roles and perspectives**
   Talks from the scientific community, fiction writers, system administrators, and support staff – as well as technical writers and software developers – all are valuable to our attendees.
 
-## What we’re looking for
+### What we’re looking for
 
 - **Broad topics**
   The focus of Write the Docs is software documentation, and we actively seek talks that address a wide range of related subjects, at various levels of expertise. Documentation perspectives from other fields are welcome, as are topics from adjacent fields!
