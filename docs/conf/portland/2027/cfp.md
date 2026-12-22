@@ -81,9 +81,9 @@ Between the talks on stage, the discussions in the Unconference, the collaborati
 
 Make sure you read this entire page before putting your proposal together so we can help set you up for success. Resist the urge to keep your main points a surprise! Instead, highlight them for the selection committee, so we know what you're going to talk about and how you're going to fill your 30 minutes onstage. It's much easier to accept a talk when we know what it's going to entail.
 
-:::{note}
+```{note}
 Both the **title** and **abstract** of each talk appear in the conference schedule.
-:::
+```
 
 ### Title
 
