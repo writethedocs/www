@@ -61,7 +61,7 @@ def without_year(date_str):
 
 
 def add_jinja_filters_to_app(app):
-    if app.builder.format != 'html':
+    if app.builder.format != 'html' and app.builder.name != 'gettext':
         return
 
     from .meetups import state_abbr
