@@ -77,71 +77,72 @@ Write the Docs conferences are our opportunity to get together to explore and ce
 
 Between the talks on stage, the discussions in the Unconference, the collaboration on Community Day and other conversations, 100% of the content for our conferences comes from our community! Your perspective on what makes good docs is what this conference is all about. You'll have the chance to compare notes on what's happening in the industry, dig into questions of convention and good practice, and generally nerd out about all the things we love about documentation.
 
-## Who we're looking for
-
-The short description here is "if you care about documentation and have something to say about it, we want you to speak"! That said, there are some more helpful and concrete pointers below.
-
-### Diverse group of speakers
-
-We welcome first-time speakers, industry experts, and everyone in between. We especially welcome talks from underrepresented groups within the tech community. We want to hear a variety of viewpoints, so we limit speakers to two talks in any four year period at each location.
-
-### Number of speakers
-
-We prefer talks *presented* by one *single speaker*. If you're planning to submit with a co-speaker, please let us know why, and take note that it will affect the chances of your talk being selected. You are of course welcome to write the talk with other people, if only one person is presenting.
-
-### Mix of roles and perspectives
-
-Talks from the scientific community, fiction writers, system administrators, and support staff – as well as technical writers and software developers – all are valuable to our attendees.
-
-## What we’re looking for
-
-### Broad topics
-
-The focus of Write the Docs is software documentation, and we actively seek talks that address a wide range of related subjects, at various levels of expertise. Documentation perspectives from other fields are welcome, as are topics from adjacent fields!
-
-### Practicality and positivity
-
-We prefer talks backed by experience and experimentation to talks about theory, and we definitely don't like talks that bad-mouth technologies or approaches. Don't tell us why you hate something – tell us how you overcame the problems it was causing.
-
-### Process over tooling
-
-We tend to avoid talks about specific tooling, which often turn into marketing pitches or tutorials. We would much rather hear about process, culture, data, people, or the metaphysical side effects of spending your life thinking about docs.
-
-### AI
-
-We're excited to have great AI related talks on the programme, but will be capping the number of talks that focus on AI, to leave space for other topics. While AI is a subject in our community and therefore also at our conferences, we get a huge number of AI proposals. The challenge with those proposals is that the review team aims to select talks that can provide lasting value, but that is inherently difficult with rapidly developing technology. Additionally, we feel we have a responsibility to balance talking about the potential of AI with the very real ethical and environmental concerns that come with it.
-
-For these reasons, submitting about an AI topic without showing us that you have considered these concerns might reduce your chances of being accepted. Conversely, demonstrating a community-centred attitude can help your chances if you choose to submit a talk about AI.
-
-### New ideas
-
-This isn't a hard and fast rule, but we're more likely to include talks on topics that have not been covered before than talks that have been touched on in multiple recent conferences.
-
-### Benefit to the community
-
-How does your talk help improve the quality of documentation everywhere? Are you trying a new approach? Are you solving a known problem? Have you done the research into how folks have tried to solve your issue before?
-
-### Audience awareness
-
-When crafting talk proposals, remember that you're going to be speaking to a mix of levels of expertise, skill sets, and professions. Your talk doesn't have to be relevant to everyone, but it should be relevant to most people and shouldn't make too many assumptions about what people already know. If you are making assumptions about what your audience knows, state them up front explicitly.
-
-Check out topics that might be related to your talk from previous years:
-
-- [Portland {{year-1}}](https://www.writethedocs.org/conf/portland/{{year-1}}/speakers/)
-- [Berlin {{year-1}}](https://www.writethedocs.org/conf/berlin/{{year-1}}/speakers/)
-- [Portland {{year-2}}](https://www.writethedocs.org/conf/portland/{{year-2}}/speakers/)
-- [Berlin {{year-2}}](https://www.writethedocs.org/conf/berlin/{{year-2}}/speakers/)
-
 ## Writing your proposal
 
-Make sure you read this entire page before putting your proposal together, and pay particular attention to the following points:
+Make sure you read this entire page before putting your proposal together so we can help set you up for success. Resist the urge to keep your main points a surprise! Instead, highlight them for the selection committee, so we know what you're going to talk about and how you're going to fill your 30 minutes onstage. It's much easier to accept a talk when we know what it's going to entail.
 
-- **Spoilers** – It's pretty normal not to want to include your main point in your abstract, but please make sure to highlight it for the selection committee!
-- **Research** – We don't need all talks to be about an entirely new topic, but if you're suggesting a talk that looks really similar to one that was given last year, demonstrate that you realize this and mention why yours is different.
-- **Tooling** – We're pretty serious about preferring talks about people, process or principles than talks about tooling. If you are submitting a proposal about tooling, tell us what makes this one special.
-- **Example proposal** – Check out our [example proposal](../example-proposal/) so you know what we expect to see in each field.
+```{note}
+Both the **title** and **abstract** of each talk appear in the conference schedule.
+```
 
-### Unsure about speaking?
+### Title
+
+This is your chance to make a great first impression on both the selection committee and the audience! Keep it simple, memorable, and appropriate. It can be tempting to write something shocking to get people's attention, but make sure you keep it friendly for a broad audience.
+
+### Abstract
+
+It should be publication ready, although conference staff might edit it for brevity and consistency.
+
+Include a brief story, typically two to four paragraphs, describing your personal work experience with the topic. Write to appeal to our audience of documentarians. We work hard to include talks that are well suited to our audience.
+
+Include a list of takeaways that our audience can learn from your talk, such as:
+
+- Lessons the audience can apply in their own work
+- Ideas the audience should research further
+
+Avoid walls of text. The ideal length for an abstract is between 100 and 300 words.
+
+### Who and why
+
+Use this section to show the *selection committee* that you understand and empathize with your audience. Help them think: "Oh yes, this talk could help me when I do X in my work!"
+
+Answer the questions:
+
+- [Who is this talk for?](who_portland_2027)
+- [Why is this helpful, applicable, important?](why_portland_2027)
+
+(who_portland_2027)=
+### Who is this talk for?
+
+Our audience creates documentation primarily for software. Given the variety of tools used for software documentation, we rarely accept talks that focus on a specific software tool or set of tools. If a talk does include tools, you should also discuss the wider context, applications, and implications of implementing the tools.
+
+Our audience goes beyond the technical writing community. Here’s a typical demographic distribution of people who attend our conferences:
+
+- Technical Writers (60%)
+- Developers (10%)
+- Support Staff (10%)
+- Managers (10%)
+- Community Contributors, Enthusiasts, & Other Folks (10%)
+
+(why_portland_2027)=
+### Why is this helpful, applicable, important?
+
+Share specifics about the content of your talk that will give us a better sense of its depth. These spoilers are for the *selection committee only* and won’t be shared publicly, but will help us ensure your session is a good fit.
+
+Please include:
+
+- Specific examples, case studies, or methodologies that you'll cover in your talk.
+- In-depth explanations of technical processes or workflows.
+- Key takeaways that you'll explore in detail, including any particular challenges or outcomes you’ll be addressing.
+- Anything else that will give the selection committee a better understanding of the content you’ll be presenting.
+
+We’d love to see how your talk will deliver real value to our audience. The more specific you can be about your content here, the better we’ll be able to assess whether it will resonate with our attendees.
+
+### Other information
+
+Based on your background, use this section to describe your qualifications to the selection committee, especially including community activities.
+
+## Unsure about speaking?
 
 Don't worry too much about whether we will accept your talk proposal. We encourage you to submit it anyway! You may be unsure if your topic is a good fit, whether you have enough speaking experience, or if someone else might give a better talk on your topic, but that does not mean you don't have valuable and awesome insights to share.
 
@@ -154,6 +155,46 @@ If you need a hand preparing or honing your talk proposal, there are lots of goo
 ## Selection process
 
 We have a small panel of proposal reviewers. We ensure that the diversity in the panel reflects who we aim to have as speakers. Proposals are rated on a scale of five, after which we meet and discuss the top-rated submissions in detail. To actively promote diversity, we choose not to review talks anonymously, allowing us to intentionally balance various perspectives and backgrounds.
+
+### Who we're looking for
+
+The short description here is "if you care about documentation and have something to say about it, we want you to speak"! That said, here are some things the selection committee keeps in mind when we're selecting speakers:
+
+- **Diverse group of speakers**
+  We welcome first-time speakers, industry experts, and everyone in between. We especially welcome talks from underrepresented groups within the tech community. We want to hear a variety of viewpoints, so we limit speakers to two talks in any four year period at each location.
+- **Single-speaker talks**
+  We prefer talks *presented* by one *single speaker*. If you're planning to submit with a co-speaker, please let us know why, and take note that it will affect the chances of your talk being selected. You are of course welcome to write the talk with other people, if only one person is presenting.
+- **Mix of roles and perspectives**
+  Talks from the scientific community, fiction writers, system administrators, and support staff – as well as technical writers and software developers – all are valuable to our attendees.
+
+### What we’re looking for
+
+- **Broad topics**
+  The focus of Write the Docs is software documentation, and we actively seek talks that address a wide range of related subjects, at various levels of expertise. Documentation perspectives from other fields are welcome, as are topics from adjacent fields!
+- **Practicality and positivity**
+  We prefer talks backed by experience and experimentation to talks about theory, and we definitely don't like talks that bad-mouth technologies or approaches. Don't tell us why you hate something – tell us how you overcame the problems it was causing.
+- **Process over tooling**
+  We tend to avoid talks about specific tooling, which often turn into marketing pitches or tutorials. We would much rather hear about process, culture, data, people, or the metaphysical side effects of spending your life thinking about docs.
+- **New ideas**
+  This isn't a hard and fast rule, but we're more likely to include talks on topics that have not been covered before than talks that have been touched on in multiple recent conferences.
+- **Benefit to the community**
+  How does your talk help improve the quality of documentation everywhere? Are you trying a new approach? Are you solving a known problem? Have you done the research into how folks have tried to solve your issue before?
+- **Audience awareness**
+  When crafting talk proposals, remember that you're going to be speaking to a mix of levels of expertise, skill sets, and professions. Your talk doesn't have to be relevant to everyone, but it should be relevant to most people and shouldn't make too many assumptions about what people already know. If you are making assumptions about what your audience knows, state them up front explicitly.
+
+Check out topics that might be related to your talk from previous years:
+
+- [Portland {{year-1}}](https://www.writethedocs.org/conf/portland/{{year-1}}/speakers/)
+- [Berlin {{year-1}}](https://www.writethedocs.org/conf/berlin/{{year-1}}/speakers/)
+- [Portland {{year-2}}](https://www.writethedocs.org/conf/portland/{{year-2}}/speakers/)
+- [Berlin {{year-2}}](https://www.writethedocs.org/conf/berlin/{{year-2}}/speakers/)
+
+### AI
+
+We're excited to have great AI-related talks on the programme, but cap the number of talks that focus on AI, to leave space for other topics. While AI is a subject in our community and therefore also at our conferences, we get a huge number of AI proposals. The challenge with those proposals is that the review team aims to select talks that can provide lasting value, but that is inherently difficult with rapidly developing technology. Additionally, we feel we have a responsibility to balance talking about the potential of AI with the very real ethical and environmental concerns that come with it.
+
+For these reasons, submitting about an AI topic without showing us that you have considered these concerns might reduce your chances of being accepted. Conversely, demonstrating a community-centred attitude can help your chances if you choose to submit a talk about AI.
+
 
 {% if flagcfp %}
 

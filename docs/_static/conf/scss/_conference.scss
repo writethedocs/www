@@ -2336,3 +2336,37 @@ body .page-content .page-toc h2 {
     @include page-toc-label;
     text-align: left;
 }
+
+// Notes, tips and warnings.
+div.admonition {
+    margin: 0 0 24px;
+    padding: 16px 20px;
+    border-left: 3px solid $main-color;
+    border-radius: 0 8px 8px 0;
+    background: $community-tint;
+
+    > :last-child {
+        margin-bottom: 0;
+    }
+
+    &.warning,
+    &.caution,
+    &.attention,
+    &.important {
+        border-left-color: #e0a526;
+    }
+
+    &.danger,
+    &.error {
+        border-left-color: #c94a4a;
+    }
+}
+
+p.admonition-title {
+    @include community-label;
+    margin: 0 0 6px;
+
+    &::after {
+        content: none;
+    }
+}
