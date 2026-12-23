@@ -53,6 +53,10 @@ jobs:
       run: |
         python3 docs/_scripts/lint_frontmatter_images.py docs
 
+    - name: Check that news posts list the sponsors
+      run: |
+        python3 docs/_scripts/lint_news_sponsors.py docs
+
     # Upload performance is awful on the many small files our build generates,
     # so it's compressed locally before uploading.
     # We archive the html and set it as an artifact prior to checking the links.

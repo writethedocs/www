@@ -42,3 +42,9 @@ repos:
         entry: python3 docs/_scripts/check_photo_sizes.py
         language: system
         files: ^docs/_static/conf/images/photos/
+      - id: news-sponsors
+        name: Check that news posts list the sponsors
+        entry: python3 docs/_scripts/lint_news_sponsors.py docs
+        language: system
+        pass_filenames: false
+        files: ^docs/conf/[^/]+/\d+/news/
