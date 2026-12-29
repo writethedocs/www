@@ -357,3 +357,39 @@ We considered that, and decided not to for the following reasons:
 - Migrating platforms is not a priority for the capacity of our small moderation team.
   Our community has a *lot* of people in it - we've got over {{ slack_members }} registered members.
   Moving an active community that large to a different platform requires a lot of attention that we believe is better spent on other tasks to serve the community.
+
+## New rules
+
+### Example rule section
+
+In this introductory section, explain any terms that might need explaining.
+
+(xx-999)=
+
+#### Example rule (XX-999)
+
+A short description of the rule.
+Be succinct.
+Describe the overall gist of the rule and any broadly applicable exceptions or escape hatches.
+Save nuance and specific exceptions for the moderators' handbook.
+
+If there are suggestions for better or alternative behaviors, mention them here, after the rule.
+
+{ref}`handbook_xx-999`
+
+### Self promotion
+
+Self promotion is any post where you stand to benefit from others’ money, personal information, or labor.
+"You" extends to your employer, family, or projects and organizations of which you are closely involved.
+You can share, link to, and mention your own work, including blog posts, social media, events, and paid products or services, but such posts come with higher expectations.
+When you're engaged in self promotion, make sure you follow all the rules closely and especially the ones in this section.
+
+(sp-100)=
+
+#### Surveys need advance permission (SP-100)
+
+Soliciting participation in surveys, focus groups, and research interviews is not allowed without permission from the moderation team.
+If you think your survey should be allowed, ask in the #meta channel for permission.
+**Most survey requests are rejected**, unless they're conducted under the supervision of an accredited school or university or the survey has a history of participation in the community (for example, [Write the Docs salary surveys](https://www.writethedocs.org/surveys/)).
+
+{ref}`handbook_sp-100`
