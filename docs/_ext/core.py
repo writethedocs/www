@@ -355,7 +355,7 @@ def render_rst_with_jinja(app, docname, source):
     Pass our RST files through the jinja parser.
     This allows us to use all jinja features in all RST templates
     """
-    if app.builder.format != 'html':
+    if app.builder.format != 'html' and app.builder.name != 'gettext':
         return
 
     final_context = app.config.html_context.copy()

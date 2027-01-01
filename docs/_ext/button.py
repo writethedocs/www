@@ -90,8 +90,8 @@ def render_button(url, text, year=None, wrap=True, new_tab=True, contrast=False)
 
 
 def add_jinja_globals_to_app(app):
-    """Expose ``button_link(url, text, year)`` to the HTML templates."""
-    if app.builder.format != "html":
+    """Expose ``button_link(url, text, year)`` to rendered content."""
+    if app.builder.format != "html" and app.builder.name != "gettext":
         return
     app.builder.templates.environment.globals["button_link"] = render_button
 
